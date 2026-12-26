@@ -1,0 +1,140 @@
+{
+  "id": "05aedb3e-3655-46e2-be85-ec0aca285211",
+  "flow_id": "a419e966-9ff7-4353-ab46-04fb6b824b23",
+  "kind": "experiment_execution",
+  "agent": "coding",
+  "created_at": "2026-12-23T05:10:36.901538+00:00",
+  "digest": "7a0338a7d42e91abc2bcb3d2285d18bfc46475191dd46b9cad2b03ffdd1fa1da",
+  "decision": null,
+  "payload": {
+    "operations": [
+      {
+        "snapshot_id": "0e51d2cf-8da5-4e57-a57c-1d136b5d042e",
+        "plan_id": "8f22b56f-7cde-436c-97e6-d0cb808003cb",
+        "operation": "reproduction",
+        "role": "baseline",
+        "fingerprint": "91c84f910a256a9c39104268b141a083327d7fcb52d1aafb6aeeae8cdec4ecf5",
+        "validation": {
+          "valid": true,
+          "errors": [],
+          "checks": [
+            "Pydantic settings",
+            "split integrity",
+            "AST",
+            "imports",
+            "template",
+            "Ruff"
+          ],
+          "code_hash": "46e813ce76eeb7608f58ddeba94e3c70815f47b8dde11f1fc31fec1a72ab678f",
+          "template_version": 1
+        },
+        "algorithm": "kmeans",
+        "hyperparameters": {
+          "n_clusters": 2,
+          "init": "k-means++",
+          "n_init": 10,
+          "max_iter": 300,
+          "tol": 0.0001,
+          "algorithm": "lloyd"
+        },
+        "split_hash": "c6ab2867a528766d1a64627261e932fb00b4a92943306950a25eca52b261787f"
+      }
+    ],
+    "objective": "Compare the two K-means research papers, analyze the Iris and Wine datasets, reproduce their experiment configurations, investigate observed differences, identify research gaps and propose a scientifically testable hypothesis.",
+    "dataset": {
+      "id": "7a1bbae2-2085-48a3-8270-c09a28c70fde",
+      "workspace_id": 1,
+      "owner_id": 1,
+      "name": "Iris",
+      "description": "",
+      "archived": false,
+      "version": 1,
+      "version_id": "65de1234-7c92-4707-99ee-3b20cb4db65a",
+      "paper_id": null,
+      "claim_id": null,
+      "created_at": "2026-12-22T09:12:32.653221+00:00",
+      "status": "analyzed",
+      "sha256": "9e9a173037b493d682c174f608f9bbeb86787eb5484c3d917f50a0fefa2231f8",
+      "filename": "Iris.csv",
+      "format": "csv",
+      "bytes": 2470,
+      "table_hash": "39d616cb483f706f6bd3386f2dd6535f84c17cb16db0125b7a2aafce740ec280",
+      "source": {
+        "provider": "upload",
+        "version": "scikit-learn 1.5.2",
+        "license": ""
+      },
+      "task_type": "clustering",
+      "target_column": null,
+      "rows": 150,
+      "features": 4,
+      "warnings": 2
+    },
+    "quality": {
+      "missing_rows": 0,
+      "duplicates": 1,
+      "distribution": {},
+      "quality": [
+        "Redundant features may include petal width (cm) and petal length (cm)"
+      ],
+      "recommendations": [
+        "Verify the unit of observation and any preprocessing done before upload.",
+        "Investigate duplicate records before removal.",
+        "Inspect outliers before choosing robust scaling or training-only clipping."
+      ]
+    },
+    "warnings": [
+      {
+        "title": "Repeated features",
+        "columns": [],
+        "records": 1,
+        "evidence": "Multiple records have identical inputs",
+        "recommendation": "Check source independence before splitting",
+        "basis": "potential",
+        "severity": "warning",
+        "review_status": "pending"
+      }
+    ],
+    "resources": {
+      "image_id": "7640f4bbc5baa2e8c8381bfa7af94cd8028c0f09ce7449533f44a6f95e311b50",
+      "timeout": 90,
+      "memory_mb": 768,
+      "cpus": 1,
+      "pids": 64,
+      "output_bytes": 8388608,
+      "network": "none",
+      "uid": 65534,
+      "extended": true
+    },
+    "budget": {
+      "tool_calls": 300,
+      "steps": 80,
+      "llm_calls": 3,
+      "tokens": 32000,
+      "external": 6,
+      "retrievals": 8,
+      "graph_depth": 1,
+      "repairs": 3,
+      "runs": 20,
+      "trials": 12,
+      "seconds": 2400,
+      "concurrent": 1,
+      "artifact_mb": 512
+    },
+    "resume": "submission",
+    "justification": "Review original evidence, assumptions, validation and fixed limits.",
+    "expected_outputs": [
+      "metrics",
+      "logs",
+      "predictions",
+      "manifest"
+    ],
+    "limitations": [
+      "Floating point libraries, CPU and thread scheduling can affect repeatability.",
+      "Classification reports pool held-out predictions. Scalar metrics use the unweighted fold mean.",
+      "Confirm preprocessing against the cited methods."
+    ],
+    "details": {}
+  },
+  "status": "awaiting_approval"
+}

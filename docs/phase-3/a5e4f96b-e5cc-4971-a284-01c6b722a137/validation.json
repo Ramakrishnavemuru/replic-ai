@@ -1,0 +1,14 @@
+{
+  "valid": true,
+  "errors": [],
+  "checks": [
+    "Pydantic settings",
+    "split integrity",
+    "AST",
+    "imports",
+    "template",
+    "Ruff"
+  ],
+  "code_hash": "7315c03dbfc647bb8e6797f925c8a11b8ebaa495efb2413c731e57f3749e6f3e",
+  "template_version": 1
+}

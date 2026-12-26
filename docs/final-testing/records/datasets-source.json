@@ -1,0 +1,37 @@
+{
+  "Iris": {
+    "rows": 150,
+    "features": [
+      "sepal length (cm)",
+      "sepal width (cm)",
+      "petal length (cm)",
+      "petal width (cm)"
+    ],
+    "missing": 0,
+    "duplicates": 1,
+    "sklearn": "1.5.2",
+    "sha256": "9e9a173037b493d682c174f608f9bbeb86787eb5484c3d917f50a0fefa2231f8"
+  },
+  "Wine": {
+    "rows": 178,
+    "features": [
+      "alcohol",
+      "malic_acid",
+      "ash",
+      "alcalinity_of_ash",
+      "magnesium",
+      "total_phenols",
+      "flavanoids",
+      "nonflavanoid_phenols",
+      "proanthocyanins",
+      "color_intensity",
+      "hue",
+      "od280/od315_of_diluted_wines",
+      "proline"
+    ],
+    "missing": 0,
+    "duplicates": 0,
+    "sklearn": "1.5.2",
+    "sha256": "380c9275f43fdaeada5c66ef9c7a6e70bb36b6516570c81622e4ab99546366af"
+  }
+}

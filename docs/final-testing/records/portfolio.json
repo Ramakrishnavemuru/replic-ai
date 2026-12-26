@@ -1,0 +1,293 @@
+{
+  "total": 32,
+  "items": [
+    {
+      "kind": "hypothesis",
+      "key": "030aa041-669e-4efe-a04d-275693af3d16",
+      "title": "Effect of scaling on silhouette",
+      "at": "2026-12-22T09:24:16.336159+00:00",
+      "workspace_id": 1,
+      "status": "candidate",
+      "paper_id": null
+    },
+    {
+      "kind": "workflow",
+      "key": "a63d28d4-ed68-49a2-860e-8d51321fad91",
+      "title": "Investigate how changing feature scaling changes the rank of K-means cluster counts on Iris and Wine.",
+      "at": "2026-12-22T09:24:14.728888+00:00",
+      "workspace_id": 1,
+      "status": "completed",
+      "paper_id": null
+    },
+    {
+      "kind": "hypothesis",
+      "key": "1d1af8df-2933-4251-9cd5-7435170403a0",
+      "title": "Effect of scaling on silhouette",
+      "at": "2026-12-22T09:23:47.563104+00:00",
+      "workspace_id": 1,
+      "status": "candidate",
+      "paper_id": null
+    },
+    {
+      "kind": "workflow",
+      "key": "212cf721-18d7-4427-b01a-2508604eea1f",
+      "title": "How does standardization change the within-dataset ranking of K-means silhouette for Iris and Wine?",
+      "at": "2026-12-22T09:23:44.311711+00:00",
+      "workspace_id": 1,
+      "status": "completed",
+      "paper_id": null
+    },
+    {
+      "kind": "experiment",
+      "key": "526109f1-1245-4ad7-8e90-9d54613349f2",
+      "title": "Research · final evaluation",
+      "at": "2026-12-22T09:23:00.918147+00:00",
+      "workspace_id": 1,
+      "status": "completed",
+      "paper_id": 2
+    },
+    {
+      "kind": "experiment",
+      "key": "81633690-eff5-44db-b0bf-09281ea8d400",
+      "title": "Research · candidate 3",
+      "at": "2026-12-22T09:20:36.476260+00:00",
+      "workspace_id": 1,
+      "status": "completed",
+      "paper_id": 2
+    },
+    {
+      "kind": "experiment",
+      "key": "2be80059-d8e9-47cf-9c5b-0ca432af00b0",
+      "title": "Research · candidate 1",
+      "at": "2026-12-22T09:20:34.291762+00:00",
+      "workspace_id": 1,
+      "status": "completed",
+      "paper_id": 2
+    },
+    {
+      "kind": "experiment",
+      "key": "08a54879-a955-447f-ae6f-8beda5d0d939",
+      "title": "Research · candidate 4",
+      "at": "2026-12-22T09:20:31.592580+00:00",
+      "workspace_id": 1,
+      "status": "completed",
+      "paper_id": 2
+    },
+    {
+      "kind": "experiment",
+      "key": "12616a7e-ca5a-48ec-8d05-c65aa96e35bb",
+      "title": "Research · candidate 2",
+      "at": "2026-12-22T09:20:28.807458+00:00",
+      "workspace_id": 1,
+      "status": "completed",
+      "paper_id": 2
+    },
+    {
+      "kind": "experiment",
+      "key": "ce05976b-6e3b-4788-a741-4b4d6febff61",
+      "title": "Research · validation control",
+      "at": "2026-12-22T09:20:24.791454+00:00",
+      "workspace_id": 1,
+      "status": "completed",
+      "paper_id": 2
+    },
+    {
+      "kind": "optimization",
+      "key": "100e9531-f679-464a-ac18-349efed223c0",
+      "title": "Explore K-means silhouette on the fixed standardized Wine feature matrix using a bounded validation study.",
+      "at": "2026-12-22T09:17:58.651144+00:00",
+      "workspace_id": 1,
+      "status": "completed",
+      "paper_id": null
+    },
+    {
+      "kind": "workflow",
+      "key": "03d90c57-c2a6-43f0-bc37-2666ff493aa8",
+      "title": "Explore K-means silhouette on the fixed standardized Wine feature matrix using a bounded validation study.",
+      "at": "2026-12-22T09:17:56.791866+00:00",
+      "workspace_id": 1,
+      "status": "completed",
+      "paper_id": null
+    },
+    {
+      "kind": "workflow",
+      "key": "ac1c9cf3-9aa0-46fa-8614-0625879243a6",
+      "title": "Explore K-means silhouette on the fixed raw Iris feature matrix using a bounded validation study.",
+      "at": "2026-12-22T09:17:30.360330+00:00",
+      "workspace_id": 1,
+      "status": "needs_review",
+      "paper_id": null
+    },
+    {
+      "kind": "experiment",
+      "key": "56a95c02-d9b8-4876-a4ed-4ade69de541e",
+      "title": "B-Wine-3",
+      "at": "2026-12-22T09:16:35.195849+00:00",
+      "workspace_id": 1,
+      "status": "completed",
+      "paper_id": 2
+    },
+    {
+      "kind": "experiment",
+      "key": "4e0c5590-c4be-412e-9e6b-eb2c67d4d595",
+      "title": "B-Wine-2",
+      "at": "2026-12-22T09:16:35.099836+00:00",
+      "workspace_id": 1,
+      "status": "completed",
+      "paper_id": 2
+    },
+    {
+      "kind": "experiment",
+      "key": "4e8650ed-1415-45d8-8dd3-0bae111b2a73",
+      "title": "B-Iris-2",
+      "at": "2026-12-22T09:16:35.003607+00:00",
+      "workspace_id": 1,
+      "status": "completed",
+      "paper_id": 2
+    },
+    {
+      "kind": "experiment",
+      "key": "3f6233fb-6daa-4e7a-bd3e-368d7bb7d3f7",
+      "title": "B-Iris-3",
+      "at": "2026-12-22T09:16:34.909966+00:00",
+      "workspace_id": 1,
+      "status": "completed",
+      "paper_id": 2
+    },
+    {
+      "kind": "experiment",
+      "key": "3ded11b9-5e50-482a-a401-4d46e64b2977",
+      "title": "A-Wine-3",
+      "at": "2026-12-22T09:16:34.818284+00:00",
+      "workspace_id": 1,
+      "status": "completed",
+      "paper_id": 1
+    },
+    {
+      "kind": "experiment",
+      "key": "f0454252-c89c-4549-990e-4310b17c4d3d",
+      "title": "A-Wine-2",
+      "at": "2026-12-22T09:16:34.725807+00:00",
+      "workspace_id": 1,
+      "status": "completed",
+      "paper_id": 1
+    },
+    {
+      "kind": "experiment",
+      "key": "57803967-3e6f-4ed9-90cb-33cb3f82e4a0",
+      "title": "A-Iris-2",
+      "at": "2026-12-22T09:16:34.629201+00:00",
+      "workspace_id": 1,
+      "status": "completed",
+      "paper_id": 1
+    },
+    {
+      "kind": "experiment",
+      "key": "eba4db9a-b032-4f03-928c-bacde7034eb9",
+      "title": "A-Iris-3",
+      "at": "2026-12-22T09:16:34.533354+00:00",
+      "workspace_id": 1,
+      "status": "completed",
+      "paper_id": 1
+    },
+    {
+      "kind": "hypothesis",
+      "key": "ee12d98b-a8cd-4dd4-b91b-1203d285b4db",
+      "title": "Effect of scaling on accuracy",
+      "at": "2026-12-22T09:15:28.079175+00:00",
+      "workspace_id": 1,
+      "status": "candidate",
+      "paper_id": null
+    },
+    {
+      "kind": "workflow",
+      "key": "cd59e30e-d9ea-4282-8857-ff9c8a4abc4d",
+      "title": "How does feature standardization affect K-means silhouette on Iris and Wine?",
+      "at": "2026-12-22T09:15:26.164243+00:00",
+      "workspace_id": 1,
+      "status": "completed",
+      "paper_id": null
+    },
+    {
+      "kind": "workflow",
+      "key": "07ebf569-27c8-424e-b659-e9be0c4d3e09",
+      "title": "Review Iris clustering results for cancellation checks",
+      "at": "2026-12-22T09:15:26.128814+00:00",
+      "workspace_id": 1,
+      "status": "cancelled",
+      "paper_id": null
+    },
+    {
+      "kind": "workflow",
+      "key": "8223b4e8-1d0f-4a30-a478-db2174c961d9",
+      "title": "Compare the two K-means research papers, analyze the Iris and Wine datasets, reproduce their experiment configurations, investigate observed differences, identify research gaps and propose a scientifically testable hypothesis.",
+      "at": "2026-12-22T09:15:22.467714+00:00",
+      "workspace_id": 1,
+      "status": "awaiting_approval",
+      "paper_id": null
+    },
+    {
+      "kind": "workflow",
+      "key": "70b01358-17fd-42b7-a188-1671e7d03eba",
+      "title": "Compare the two K-means research papers, analyze the Iris and Wine datasets, reproduce their experiment configurations, investigate observed differences, identify research gaps and propose a scientifically testable hypothesis.",
+      "at": "2026-12-22T09:15:19.348645+00:00",
+      "workspace_id": 1,
+      "status": "completed",
+      "paper_id": null
+    },
+    {
+      "kind": "comparison",
+      "key": "99751e11-8c2d-4e89-80ff-04058c846139",
+      "title": "Comparison 1",
+      "at": "2026-12-22T09:14:53.873200+00:00",
+      "workspace_id": 1,
+      "status": "saved",
+      "paper_id": null
+    },
+    {
+      "kind": "dataset",
+      "key": "25c14bbf-5a3c-414b-af44-0a7b0e7072d0",
+      "title": "issues · v1",
+      "at": "2026-12-22T09:12:35.529433+00:00",
+      "workspace_id": 1,
+      "status": "classification",
+      "paper_id": null
+    },
+    {
+      "kind": "dataset",
+      "key": "1c413fd4-01f9-4d06-9508-0bd0a451ae78",
+      "title": "Wine · v1",
+      "at": "2026-12-22T09:12:34.096370+00:00",
+      "workspace_id": 1,
+      "status": "clustering",
+      "paper_id": null
+    },
+    {
+      "kind": "dataset",
+      "key": "65de1234-7c92-4707-99ee-3b20cb4db65a",
+      "title": "Iris · v1",
+      "at": "2026-12-22T09:12:32.653221+00:00",
+      "workspace_id": 1,
+      "status": "clustering",
+      "paper_id": null
+    },
+    {
+      "kind": "paper",
+      "key": "2",
+      "title": "Feature Standardization and K-Means Clustering on Iris and Wine",
+      "at": "2026-12-22T09:12:25.920089+00:00",
+      "workspace_id": 1,
+      "status": "completed",
+      "paper_id": 2
+    },
+    {
+      "kind": "paper",
+      "key": "1",
+      "title": "K-Means Clustering on Raw Iris and Wine Features",
+      "at": "2026-12-22T09:12:25.800269+00:00",
+      "workspace_id": 1,
+      "status": "completed",
+      "paper_id": 1
+    }
+  ]
+}

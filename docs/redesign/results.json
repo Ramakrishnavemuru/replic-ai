@@ -1,0 +1,302 @@
+{
+  "scope": "Local academic frontend verification. Synthetic inputs and controlled provider responses. Offline embeddings and a real isolated worker in the API suites.",
+  "api_suite": {
+    "summary": [
+      "8 passed (1.7m)"
+    ],
+    "tests": [
+      "✓  1 acceptance/autonomous.spec.ts:3:1 › autonomous studio and reviewer checkpoints (18.1s)",
+      "✓  2 acceptance/cycle.spec.ts:3:1 › real API: synthetic repair, optimization and hypothesis review (40.3s)",
+      "✓  3 acceptance/laboratory.spec.ts:3:1 › reproduction studio with synthetic paper and dataset (10.2s)",
+      "✓  4 acceptance/navigation.spec.ts:3:1 › real API: every workspace navigation entry opens a distinct route (5.5s)",
+      "✓  5 acceptance/phase.spec.ts:3:1 › workspace to source-backed claim review and dashboard (7.0s)",
+      "✓  6 acceptance/research.spec.ts:4:1 › advanced research from PDFs to a saved discovery (9.2s)",
+      "✓  7 tests/workspace.spec.ts:3:1 › real API: create account explains invalid input and signs in (601ms)",
+      "✓  8 tests/workspace.spec.ts:111:1 › real API: register, project, PDF upload, claims, planning, report, persistence and cleanup (4.2s)"
+    ]
+  },
+  "approval_and_navigation_rerun": {
+    "summary": [
+      "2 passed (32.9s)"
+    ],
+    "tests": [
+      "✓  1 acceptance/autonomous.spec.ts:3:1 › autonomous studio and reviewer checkpoints (21.9s)",
+      "✓  2 acceptance/navigation.spec.ts:3:1 › real API: every workspace navigation entry opens a distinct route (5.0s)"
+    ]
+  },
+  "compatibility_suite": {
+    "summary": [
+      "4 skipped",
+      "5 passed (6.5s)"
+    ],
+    "tests": [
+      "✓  1 [chromium] › tests/api.spec.ts:3:1 › API errors, authentication, request headers, and no-content responses (7ms)",
+      "✓  3 [chromium] › tests/api.spec.ts:19:1 › PDF selection rejects wrong types, empty files, and oversized uploads (1ms)",
+      "-  2 [chromium] › tests/workspace.spec.ts:3:1 › real API: create account explains invalid input and signs in",
+      "-  4 [chromium] › tests/workspace.spec.ts:17:1 › real Ollama extraction: assistant saves source-linked candidates",
+      "✓  5 [chromium] › tests/workspace.spec.ts:48:1 › mocked UI: navigation, search, upload errors, approval, reports, and mobile layout (1.7s)",
+      "-  6 [chromium] › tests/workspace.spec.ts:111:1 › real API: register, project, PDF upload, claims, planning, report, persistence and cleanup",
+      "✓  7 [chromium] › tests/workspace.spec.ts:165:1 › mocked assistant: pending state, citations, conversation, extraction review, evaluation, and errors (1.6s)",
+      "✓  8 [chromium] › tests/workspace.spec.ts:218:1 › mocked graph: filters, keyboard node inspection, zoom, source links, refresh and errors (2.0s)",
+      "-  9 [chromium] › tests/workspace.spec.ts:260:1 › real AI services: uploaded paper to GraphRAG answer, source citation, and graph inspection"
+    ]
+  },
+  "unit": [
+    "Test Files  2 passed (2)",
+    "Tests  26 passed (26)",
+    "Duration  1.25s (transform 455ms, setup 0ms, import 1.08s, tests 352ms, environment 744ms)"
+  ],
+  "python_default": [
+    "SKIPPED [1] backend/tests/test_agents.py:142: Rootless VM required",
+    "SKIPPED [1] backend/tests/test_agents.py:527: Rootless VM required",
+    "SKIPPED [1] backend/tests/test_graph_live.py:13: Live Neo4j integration was not requested",
+    "SKIPPED [1] backend/tests/test_graph_live.py:60: Live Neo4j integration was not requested",
+    "SKIPPED [1] backend/tests/test_graph_live.py:83: Live Neo4j integration was not requested",
+    "SKIPPED [20] backend/tests/test_laboratory.py:86: Disposable rootless Podman only",
+    "SKIPPED [1] backend/tests/test_laboratory.py:335: Disposable Podman only",
+    "SKIPPED [1] backend/tests/test_laboratory.py:392: Disposable Podman only",
+    "SKIPPED [1] backend/tests/test_podman.py:55: Set RUN_PODMAN_INTEGRATION=1 for the real engine acceptance test",
+    "SKIPPED [1] backend/tests/test_research.py:410: Live Neo4j disabled",
+    "110 passed, 29 skipped, 5 warnings in 83.41s (0:01:23)"
+  ],
+  "backend_checks": [
+    "All checks passed!",
+    "11 files already formatted",
+    "Verified synthetic workspace and restart"
+  ],
+  "npm_audit": {
+    "vulnerabilities": {
+      "info": 0,
+      "low": 0,
+      "moderate": 0,
+      "high": 0,
+      "critical": 0,
+      "total": 0
+    },
+    "dependencies": {
+      "prod": 146,
+      "dev": 281,
+      "optional": 53,
+      "peer": 9,
+      "peerOptional": 0,
+      "total": 426
+    }
+  },
+  "production_build": [
+    "vite v6.4.6 building for production...",
+    "✓ 2612 modules transformed.",
+    "dist/assets/Autonomous-CmH6YOyc.css                           1.72 kB │ gzip:   0.73 kB",
+    "dist/assets/Portfolio-C5ntHz7q.css                            2.61 kB │ gzip:   0.87 kB",
+    "dist/assets/Laboratory-BRqda6xM.css                           3.13 kB │ gzip:   1.20 kB",
+    "dist/assets/ScientificText-C-EwFotM.css                      30.25 kB │ gzip:   8.11 kB",
+    "dist/assets/index-wQfOag_m.css                               62.41 kB │ gzip:  15.13 kB",
+    "dist/assets/Portfolio-DZNIRZWY.js                            25.05 kB │ gzip:   7.92 kB",
+    "dist/assets/Laboratory-GUduClpX.js                           47.27 kB │ gzip:  13.87 kB",
+    "dist/assets/Autonomous-v9FsUuRV.js                           49.27 kB │ gzip:  15.33 kB",
+    "dist/assets/CodeView-Cln4vYr5.js                            337.92 kB │ gzip: 114.91 kB",
+    "dist/assets/index-D3juK_xe.js                               412.23 kB │ gzip: 125.75 kB",
+    "dist/assets/cytoscape.esm-BLAcgzS2.js                       443.96 kB │ gzip: 141.80 kB",
+    "dist/assets/ScientificText-BnkQBB2V.js                      445.83 kB │ gzip: 133.52 kB",
+    "✓ built in 3.34s"
+  ],
+  "captures": {
+    "activity.png": {
+      "width": 390,
+      "height": 844,
+      "source": "approval_and_navigation_rerun",
+      "sha256": "e84ffdfdb2a43db7fe04198599c9301af4ec9b0c615bdabe96d3963cbf9ceef0"
+    },
+    "agents.png": {
+      "width": 1440,
+      "height": 960,
+      "source": "approval_and_navigation_rerun",
+      "sha256": "78181bde4e3c4837c9e58e32ab49305ca03d417c7fc5e96d7ebec22ab790058b"
+    },
+    "approval.png": {
+      "width": 1440,
+      "height": 960,
+      "source": "approval_and_navigation_rerun",
+      "sha256": "29978b9255200746a08c302002433af3b5c9d60458890524ac41faed5536a65a"
+    },
+    "archive.png": {
+      "width": 1440,
+      "height": 960,
+      "source": "api_suite",
+      "sha256": "3dc06303aece9aa5d4f8e1d0c14d7805312dcabc51b535e9ebc449c1ed4a959a"
+    },
+    "assistant.png": {
+      "width": 1440,
+      "height": 960,
+      "source": "api_suite",
+      "sha256": "305bcceefec701e6ec109834bca569bf8ba7771e484aea817960d7340a5dc9f3"
+    },
+    "citation.png": {
+      "width": 1440,
+      "height": 960,
+      "source": "api_suite",
+      "sha256": "95f9b427b29397feb623d2e04800da7fe75d49a86e1a8c9e4c99ceb03193824f"
+    },
+    "claim.png": {
+      "width": 1440,
+      "height": 1281,
+      "source": "api_suite",
+      "sha256": "8df903f6839d0b28bd3cf1fb41c21ad7b52be7cf4e20a7b0ed375f485ebdf24e"
+    },
+    "code.png": {
+      "width": 1440,
+      "height": 960,
+      "source": "api_suite",
+      "sha256": "455b654cc75bc9156fbc90f76572b341b2a1f96aa46c3d9415f680d116fd7702"
+    },
+    "collection.png": {
+      "width": 1440,
+      "height": 960,
+      "source": "api_suite",
+      "sha256": "455ce693e0a8e167d9674362c437eb9b3bb2582dac4e036619c313d7254e5756"
+    },
+    "comparison.png": {
+      "width": 1440,
+      "height": 960,
+      "source": "api_suite",
+      "sha256": "e19cd59180d5fbf7c4f5a91c1b0d829912aeac8cf0ad4c5a205b5f6289079189"
+    },
+    "dashboard-dark.png": {
+      "width": 1440,
+      "height": 960,
+      "source": "approval_and_navigation_rerun",
+      "sha256": "959c912b5995ad4ad40c289d149259cb30c1d84752ad6ed85292254059ee0524"
+    },
+    "dashboard.png": {
+      "width": 1440,
+      "height": 1326,
+      "source": "api_suite",
+      "sha256": "2fd5053150267fe6c68e7b9c17069040b46922c9ab910a90e9d400c5fa9fc494"
+    },
+    "dataset.png": {
+      "width": 1440,
+      "height": 960,
+      "source": "api_suite",
+      "sha256": "c766ebd27e79b25fa082472403411c366036ed03e8334effee993c147f9d99c3"
+    },
+    "evaluation.png": {
+      "width": 1440,
+      "height": 960,
+      "source": "api_suite",
+      "sha256": "5ae91e9084431c9e47139c66556b38f749981430939f40bb7093ae1b09852417"
+    },
+    "gaps.png": {
+      "width": 1440,
+      "height": 960,
+      "source": "api_suite",
+      "sha256": "5c62dda8d85114047105811a5e346797f9a27fc4e7c755ee210ec97a47415996"
+    },
+    "grid.png": {
+      "width": 1440,
+      "height": 960,
+      "source": "api_suite",
+      "sha256": "740b67d05be9109a26c8a859d8272454f8a80be5e4a7c11ab69ffd4ff5eecf99"
+    },
+    "hypothesis.png": {
+      "width": 1440,
+      "height": 960,
+      "source": "api_suite",
+      "sha256": "b7eb5c5a6edf67b5c19448adc08d0e394f5c48f5dcccd38bc6d068ff4610131a"
+    },
+    "login.png": {
+      "width": 1440,
+      "height": 960,
+      "source": "api_suite",
+      "sha256": "69196975a4c0176890224c9a50a4464363d9d15437a7c352e1ce552030bb09b3"
+    },
+    "mobile-login.png": {
+      "width": 390,
+      "height": 844,
+      "source": "responsive_inspection",
+      "sha256": "a5357406717502a29371e14dd6f8cf9b93f9f9dc4e06b4fd735453383edcfa54"
+    },
+    "network.png": {
+      "width": 1440,
+      "height": 960,
+      "source": "api_suite",
+      "sha256": "f76f4fb537eae0cb3ef672ae98c8b327bc49a775d723f263460ae771229e73f7"
+    },
+    "optimization.png": {
+      "width": 1440,
+      "height": 960,
+      "source": "api_suite",
+      "sha256": "410bc7482bee18c7f5d0908bb9a16a480436de205ef0ebc1cb872c4b38b37691"
+    },
+    "overview.png": {
+      "width": 1440,
+      "height": 1486,
+      "source": "approval_and_navigation_rerun",
+      "sha256": "259f7235b43387a2bbf3891b340a8f87c7b2fd93de6e3a8229429036ccc0cb25"
+    },
+    "palette.png": {
+      "width": 1440,
+      "height": 960,
+      "source": "api_suite",
+      "sha256": "68f784d482e3b97494209fdd9ba59330eab16c2aba45f44ddf1e47ee0fada5d7"
+    },
+    "peek.png": {
+      "width": 1440,
+      "height": 940,
+      "source": "responsive_inspection",
+      "sha256": "b668c7f9c54b09c1ae34eac71377e7e6459e35ac53fd895db76ee108eb99447e"
+    },
+    "phone.png": {
+      "width": 390,
+      "height": 844,
+      "source": "api_suite",
+      "sha256": "71985095814bfd3cc700f184cd36ce9ff4c6b95bd9da31eabf62c4d3ad9dc89c"
+    },
+    "queue.png": {
+      "width": 1440,
+      "height": 960,
+      "source": "approval_and_navigation_rerun",
+      "sha256": "c8822aaa14887af8b86db896ca30157c3521d1585ea70ed3b5a83decdb7a0cf0"
+    },
+    "reader.png": {
+      "width": 1440,
+      "height": 960,
+      "source": "api_suite",
+      "sha256": "d93956646735b8183060cd4aef6a0ec39e6c752cb3f1a4eb369edd2f461d49c9"
+    },
+    "repair.png": {
+      "width": 1440,
+      "height": 960,
+      "source": "api_suite",
+      "sha256": "f3406963a82eac8c3a7b8f69c6e7ee1723c1ab0c10439c068a04e3fd2dc61f27"
+    },
+    "reports.png": {
+      "width": 1440,
+      "height": 960,
+      "source": "approval_and_navigation_rerun",
+      "sha256": "8a77d00aa0f492f019c2e4f7fdf04c8c1eb17248acdb6f118d8c351a96c296f8"
+    },
+    "results.png": {
+      "width": 1440,
+      "height": 960,
+      "source": "api_suite",
+      "sha256": "30d4ca8603d412228348a7917906933e60d10c13a74a05b236a475dec6958f9c"
+    },
+    "studio.png": {
+      "width": 1440,
+      "height": 960,
+      "source": "api_suite",
+      "sha256": "0d34035d2b2d53c12c1954b5ddf0d195411f6adbcc2566820592367b5fb5000c"
+    },
+    "verification-mobile.png": {
+      "width": 390,
+      "height": 844,
+      "source": "api_suite",
+      "sha256": "8278c7bc05b5c0c0508f4e35e28d3e61c11afe08921f96add2ea0ba85ce97b26"
+    },
+    "verification.png": {
+      "width": 1440,
+      "height": 960,
+      "source": "api_suite",
+      "sha256": "1fba9efa2bcce91b330a1111db3b0a984056c3c972ab80de31ed96b9569f4193"
+    }
+  }
+}

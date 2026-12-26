@@ -1,0 +1,41 @@
+[
+  {
+    "name": "Skip link moves focus to page heading",
+    "passed": true,
+    "result": true
+  },
+  {
+    "name": "Command palette opens, closes and restores focus",
+    "passed": false,
+    "error": "Error: expect(locator).toBeFocused() failed\n\nLocator:  getByRole('dialog').getByRole('combobox')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toBeFocused\" getByRole('dialog').getByRole('combobox') with timeout 5000ms\n  - waiting for getByRole('dialog').getByRole('combobox')\n    14 ×"
+  },
+  {
+    "name": "Keyboard scrolls the named results region",
+    "passed": true,
+    "result": {
+      "width": 935,
+      "content": 1888,
+      "moved": 34
+    }
+  },
+  {
+    "name": "Accessibility tree exposes the graph and alternative controls",
+    "passed": true,
+    "result": [
+      "Scientific network",
+      "Inspect entity",
+      "Fit graph",
+      "Graph layout"
+    ]
+  },
+  {
+    "name": "Mobile menu responds to keyboard and Escape",
+    "passed": true,
+    "result": true
+  },
+  {
+    "name": "Narrow forced-colors view has no document overflow",
+    "passed": true,
+    "result": 320
+  }
+]

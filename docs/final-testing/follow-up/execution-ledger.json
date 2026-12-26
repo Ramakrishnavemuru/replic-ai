@@ -1,0 +1,5472 @@
+[
+  {
+    "group": "matrix",
+    "id": "8ca1f953-e224-4b18-bc34-39022ca18dd3",
+    "status": "completed",
+    "plan_id": "0ce67542-e00e-432d-b226-933c92088a83",
+    "vote_id": "70e028c3-9f4c-4ebc-906e-012877145849",
+    "fingerprint": "d961d69ef4a2ad0e9e4ba80942dc30fc558bd8f39e24fa4c023f58f58ff6f254",
+    "seed": 42,
+    "algorithm": "logistic_regression",
+    "task": "classification",
+    "operation": null,
+    "duration_s": 1.44126,
+    "started": "2026-12-23 05:11:10.262868",
+    "ended": "2026-12-23 05:11:11.704128",
+    "metrics": {
+      "accuracy": {
+        "value": 0.3666666666666667,
+        "status": "measured",
+        "folds": [
+          0.4,
+          0.4,
+          0.3
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "stratified_kfold",
+        "definition": "accuracy"
+      },
+      "pr_auc": {
+        "value": 0.4710577840918398,
+        "status": "measured",
+        "folds": [
+          0.5198639758933876,
+          0.42463087866725635,
+          0.4686784977148754
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "stratified_kfold",
+        "definition": "average precision"
+      },
+      "f1_macro": {
+        "value": 0.355976430976431,
+        "status": "measured",
+        "folds": [
+          0.4,
+          0.375,
+          0.29292929292929293
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "stratified_kfold",
+        "definition": "f1 macro"
+      }
+    },
+    "path": "artifacts/matrix/8ca1f953-e224-4b18-bc34-39022ca18dd3",
+    "files": [
+      {
+        "file": "classification_report.json",
+        "sha256": "33d2c1273ad845abd541c137164100c1fed7657172015e7f2fa0709ba4cbb50f",
+        "size": 465
+      },
+      {
+        "file": "confusion_matrix.json",
+        "sha256": "f66f1547b869dcb9f84f21f2c33e83d391168d44a6ed0d3f8986713bdd61ee77",
+        "size": 17
+      },
+      {
+        "file": "execution.log",
+        "sha256": "1788d99c3a22bb8fc0be2db66ca94e23ef73db61021f242d9e427ffe8847aa9e",
+        "size": 202
+      },
+      {
+        "file": "execution_manifest.json",
+        "sha256": "4ce6e3d58ca62f29be43b37a958f6df873388eb0e88052bf923953a0681f32e6",
+        "size": 5388
+      },
+      {
+        "file": "experiment.py.txt",
+        "sha256": "9c49591cf4ebc19231aa2ee3c37bf6fd1b6ad1b1fa3b10b2d3802601a4b949f0",
+        "size": 13197
+      },
+      {
+        "file": "experiment_config.json",
+        "sha256": "f0f49f366d0a35a999c6b7d9e1717124f174f93e4f10655363478932fe726f8d",
+        "size": 9175
+      },
+      {
+        "file": "fit_diagnostics.json",
+        "sha256": "2fe575eb28cc421dd53dea0e98ea6414eecbb38e47407df1f9f8990dae896d3a",
+        "size": 226
+      },
+      {
+        "file": "indices.json",
+        "sha256": "a34679b0f6a0c7c887c4b08447c3abfc2e3545d07402dd19ebbc2b42f4d6797c",
+        "size": 622
+      },
+      {
+        "file": "metrics.json",
+        "sha256": "dcb1b16d62df0d6235dbd32ae4d72beadc53ecd8cbc3e1b0d14503b1b2bd2757",
+        "size": 581
+      },
+      {
+        "file": "pr.json",
+        "sha256": "c4a869af8fe9688e3ebc285a5979be5011a0ca6d7ebe9dbd1389742db203cc5d",
+        "size": 1789
+      },
+      {
+        "file": "predictions.csv",
+        "sha256": "659faff6b367ae0c0f080410b42141b046dec8e1c839d8d5b3427a74d1fe0174",
+        "size": 1786
+      },
+      {
+        "file": "resource_usage.json",
+        "sha256": "e4cef4229c13a1cea7b5493ba91add6e01b327e30a1d8805c09aea0bb0c36155",
+        "size": 155
+      },
+      {
+        "file": "roc.json",
+        "sha256": "c974b63948c16b9b9ef37182edee83a65c04d18c7b3c05314518b0b4007616e4",
+        "size": 921
+      }
+    ]
+  },
+  {
+    "group": "agents",
+    "id": "53c9ddba-e655-436b-8905-eee450450a3e",
+    "status": "failed",
+    "plan_id": "be010bf2-a71f-4764-8d5a-4545335f4677",
+    "vote_id": "4acd0111-186a-4f6a-b014-48ad4b4c0bc9",
+    "fingerprint": "09c7784717ed97b82a27671fe3a177cc77ca6a91e1b01cbffaabbd8f7f52adc8",
+    "seed": 42,
+    "algorithm": "knn",
+    "task": "classification",
+    "operation": "reproduction",
+    "duration_s": 1.419314,
+    "started": "2026-12-23 05:11:17.632699",
+    "ended": "2026-12-23 05:11:19.052013",
+    "metrics": {},
+    "path": "artifacts/agents/53c9ddba-e655-436b-8905-eee450450a3e",
+    "files": [
+      {
+        "file": "execution.log",
+        "sha256": "881b3e7032218851be69dfaec35a86eb841ee2cb9d524675699e9913ad76dc49",
+        "size": 124
+      },
+      {
+        "file": "execution_manifest.json",
+        "sha256": "1e8ad62ce1551fb3ab597e3993aee60dcf7a0fda070611069ce237f81df639e2",
+        "size": 1054
+      },
+      {
+        "file": "experiment.py.txt",
+        "sha256": "11fe321da065b82b5478cd25a469de3e20debfdf8173dce3fa370cf620c3ed46",
+        "size": 13197
+      },
+      {
+        "file": "experiment_config.json",
+        "sha256": "85e5500a93c3c1c0a4853f6e9e361327798ac2cc40ae95ed98e5cb5dc5a396b6",
+        "size": 8268
+      }
+    ]
+  },
+  {
+    "group": "agents",
+    "id": "9619685d-1bca-41cf-9ee6-267db9b64163",
+    "status": "completed",
+    "plan_id": "ee809629-7be5-4402-bc3b-d7ac32ecc570",
+    "vote_id": "18c6446e-b53f-4d8e-b710-1c72e4e34446",
+    "fingerprint": "dce3c8ef20f1b81e864e49d38b015febbecd043ac579b29f15821e8be257c40e",
+    "seed": 42,
+    "algorithm": "knn",
+    "task": "classification",
+    "operation": "repair 1",
+    "duration_s": 1.405198,
+    "started": "2026-12-23 05:11:19.568202",
+    "ended": "2026-12-23 05:11:20.973400",
+    "metrics": {
+      "accuracy": {
+        "value": 1.0,
+        "status": "measured",
+        "folds": [
+          1.0
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "stratified",
+        "definition": "accuracy"
+      },
+      "balanced_accuracy": {
+        "value": 1.0,
+        "status": "measured",
+        "folds": [
+          1.0
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "stratified",
+        "definition": "balanced accuracy"
+      }
+    },
+    "path": "artifacts/agents/9619685d-1bca-41cf-9ee6-267db9b64163",
+    "files": [
+      {
+        "file": "classification_report.json",
+        "sha256": "c2e5a27d127d937b861889774a56e2248f0c921ea0e593df7e81cf940fbdf9cd",
+        "size": 291
+      },
+      {
+        "file": "confusion_matrix.json",
+        "sha256": "a9e99416a1c3cc943f86cd95417c311c99f795e67a3ba9dc6068692184a44eab",
+        "size": 13
+      },
+      {
+        "file": "execution.log",
+        "sha256": "c4f791e1d3c851211c5e38332972f6c9191b42209189003d3a9f9b42f0c9bef4",
+        "size": 100
+      },
+      {
+        "file": "execution_manifest.json",
+        "sha256": "87310314742f413518c55801da073b234b808f754d389fa5bd06e59840652131",
+        "size": 1884
+      },
+      {
+        "file": "experiment.py.txt",
+        "sha256": "60344b83e3511788813294fa33de4722de2a2875077ad2d3a1749d005e3f4256",
+        "size": 13197
+      },
+      {
+        "file": "experiment_config.json",
+        "sha256": "e71caaee26eb070f634fd1ac9f6b7b6b81a7f7f39351a3a25b5016e3534c3ab1",
+        "size": 8343
+      },
+      {
+        "file": "fit_diagnostics.json",
+        "sha256": "6a4be5dbf3b1c23b9d3254eabad4fcd275bcc84b10b48226f540c7394e196b09",
+        "size": 66
+      },
+      {
+        "file": "indices.json",
+        "sha256": "67ef72c8b04fc46f794392b490bf1870cb94f30ed242fe810110c6e40db2e17a",
+        "size": 148
+      },
+      {
+        "file": "metrics.json",
+        "sha256": "8096c7da2032e4684ec8db24d71ac1fda75b30fe519e16fc07c7abbbee660af3",
+        "size": 301
+      },
+      {
+        "file": "pr.json",
+        "sha256": "d4c54bc3fdb5ed3a9d28846f3254814040d145f9d5ccdcc043f22a9303d38e35",
+        "size": 77
+      },
+      {
+        "file": "predictions.csv",
+        "sha256": "85f7259bf9e55936d99b8f9a3ef21c39e8ceeb2ad82f4c3d4297a1201531a5b1",
+        "size": 158
+      },
+      {
+        "file": "resource_usage.json",
+        "sha256": "0ef40b652b6b5c81c4145991022416b2f8c8a7466a263c341467474b0598f00f",
+        "size": 155
+      },
+      {
+        "file": "roc.json",
+        "sha256": "6295db2c7b448fd639c41d87a3a2c7617cd802f7e99c8cf9734d949d1766814c",
+        "size": 66
+      }
+    ]
+  },
+  {
+    "group": "agents",
+    "id": "cbdcaade-d332-48e7-9da0-bf30563e1a78",
+    "status": "completed",
+    "plan_id": "c29baba2-a84c-48fa-a96f-5272b15cd3e2",
+    "vote_id": "ff96d7cd-041e-49a3-b51e-726f250e7150",
+    "fingerprint": "38942abcd1ba4775f6d96fb46d067f0d2f8674307fa8cc4084ac8c5b4f03879c",
+    "seed": 42,
+    "algorithm": "knn",
+    "task": "classification",
+    "operation": "validation control",
+    "duration_s": 1.462545,
+    "started": "2026-12-23 05:11:21.500229",
+    "ended": "2026-12-23 05:11:22.962774",
+    "metrics": {
+      "accuracy": {
+        "value": 0.8571428571428571,
+        "status": "measured",
+        "folds": [
+          0.8571428571428571
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "validation",
+        "definition": "accuracy"
+      },
+      "balanced_accuracy": {
+        "value": 0.9,
+        "status": "measured",
+        "folds": [
+          0.9
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "validation",
+        "definition": "balanced accuracy"
+      }
+    },
+    "path": "artifacts/agents/cbdcaade-d332-48e7-9da0-bf30563e1a78",
+    "files": [
+      {
+        "file": "classification_report.json",
+        "sha256": "551e9430f919792ba65486282d42323d76ee6ac8c47fea4e52316a214c5724e5",
+        "size": 411
+      },
+      {
+        "file": "confusion_matrix.json",
+        "sha256": "60f22bf470f20d1504f21f3718a6703c4ab8de2bb3a2ceb446640a2bf6c99616",
+        "size": 13
+      },
+      {
+        "file": "execution.log",
+        "sha256": "c4f791e1d3c851211c5e38332972f6c9191b42209189003d3a9f9b42f0c9bef4",
+        "size": 100
+      },
+      {
+        "file": "execution_manifest.json",
+        "sha256": "1cf18a5299558057649a7917ab72ab9efe5d04d1e1f3dc5f54efa983e224f368",
+        "size": 1993
+      },
+      {
+        "file": "experiment.py.txt",
+        "sha256": "557b09b6f632131aeb8f1ea44a839a6dade747243f45fbe21c740b28066843d4",
+        "size": 13197
+      },
+      {
+        "file": "experiment_config.json",
+        "sha256": "d701be667e67dc90337f63f7715c1c35d400c626e279ead939acf10e8ec0f5e7",
+        "size": 8701
+      },
+      {
+        "file": "fit_diagnostics.json",
+        "sha256": "2447f4e6904713e5634e30f97109d8c12d323232879ffa5d21a7f7b99cbd4c6c",
+        "size": 66
+      },
+      {
+        "file": "indices.json",
+        "sha256": "f103db57e31bf8880408291b61e9839f63ea31a2e7467a8015741abdeb15114b",
+        "size": 124
+      },
+      {
+        "file": "metrics.json",
+        "sha256": "4e6490aa4d17f251a62f13c978eeec9932a331f68271648ceffed77bda549954",
+        "size": 331
+      },
+      {
+        "file": "pr.json",
+        "sha256": "aa38fdc875c927cf859d0de0eb5a205bdad75bcf4f40f983e4bb57d66e2feb90",
+        "size": 91
+      },
+      {
+        "file": "predictions.csv",
+        "sha256": "55223065cf6a8f90c5053e6b0561f3b219fc5f6e3e38e38d385412de2a7cec28",
+        "size": 144
+      },
+      {
+        "file": "resource_usage.json",
+        "sha256": "c953cc99fc6127684d9822703d69f4cacc8afecf02883abcc374ff08af5945c5",
+        "size": 155
+      },
+      {
+        "file": "roc.json",
+        "sha256": "b021ef7bc83cf250e430f55303ebb26a9f6d616c8612f2754cf0160c8663426f",
+        "size": 41
+      }
+    ]
+  },
+  {
+    "group": "agents",
+    "id": "981b5dd7-3da0-4885-a0e4-dd3d416ff462",
+    "status": "completed",
+    "plan_id": "e39a58de-d08e-46f7-bd87-80a68f2fc5d8",
+    "vote_id": "a97a4de3-9518-48d6-ab67-4bb6b47eb440",
+    "fingerprint": "c09fabd75f41bc7e881f053f6e6affc0bf97727ea857543ff5a93656a387dce2",
+    "seed": 42,
+    "algorithm": "knn",
+    "task": "classification",
+    "operation": "candidate 1",
+    "duration_s": 1.421594,
+    "started": "2026-12-23 05:11:23.053176",
+    "ended": "2026-12-23 05:11:24.474770",
+    "metrics": {
+      "accuracy": {
+        "value": 0.8571428571428571,
+        "status": "measured",
+        "folds": [
+          0.8571428571428571
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "validation",
+        "definition": "accuracy"
+      },
+      "balanced_accuracy": {
+        "value": 0.9,
+        "status": "measured",
+        "folds": [
+          0.9
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "validation",
+        "definition": "balanced accuracy"
+      }
+    },
+    "path": "artifacts/agents/981b5dd7-3da0-4885-a0e4-dd3d416ff462",
+    "files": [
+      {
+        "file": "classification_report.json",
+        "sha256": "551e9430f919792ba65486282d42323d76ee6ac8c47fea4e52316a214c5724e5",
+        "size": 411
+      },
+      {
+        "file": "confusion_matrix.json",
+        "sha256": "60f22bf470f20d1504f21f3718a6703c4ab8de2bb3a2ceb446640a2bf6c99616",
+        "size": 13
+      },
+      {
+        "file": "execution.log",
+        "sha256": "c4f791e1d3c851211c5e38332972f6c9191b42209189003d3a9f9b42f0c9bef4",
+        "size": 100
+      },
+      {
+        "file": "execution_manifest.json",
+        "sha256": "24d3c08c244481c2bfd1a1a4597be69e909421f855e10bd021908daa8e1bdbff",
+        "size": 1964
+      },
+      {
+        "file": "experiment.py.txt",
+        "sha256": "45e801c06ec4e373b8b8d0c7a2b8fbec65ddfd2769ebfb856aa037d731817e2e",
+        "size": 13197
+      },
+      {
+        "file": "experiment_config.json",
+        "sha256": "762bf4db52dd7cd097855b241254df67e60bef926716d892f98da37e4363a73b",
+        "size": 8694
+      },
+      {
+        "file": "fit_diagnostics.json",
+        "sha256": "2447f4e6904713e5634e30f97109d8c12d323232879ffa5d21a7f7b99cbd4c6c",
+        "size": 66
+      },
+      {
+        "file": "indices.json",
+        "sha256": "f103db57e31bf8880408291b61e9839f63ea31a2e7467a8015741abdeb15114b",
+        "size": 124
+      },
+      {
+        "file": "metrics.json",
+        "sha256": "4e6490aa4d17f251a62f13c978eeec9932a331f68271648ceffed77bda549954",
+        "size": 331
+      },
+      {
+        "file": "pr.json",
+        "sha256": "dd572ba56402d3ca2819a98554c4df53228c3dda8d140c77e223f92d0e3ae865",
+        "size": 61
+      },
+      {
+        "file": "predictions.csv",
+        "sha256": "3102d5dd2955b438c439b1fee2e41838ea940541564291f465c1559a33e9a43f",
+        "size": 144
+      },
+      {
+        "file": "resource_usage.json",
+        "sha256": "cc99425f66f811ee2eb4b6b3b6d775beb8ae51774496e8b83d7e0f5014d9cee6",
+        "size": 166
+      },
+      {
+        "file": "roc.json",
+        "sha256": "41249932b102b8fa07db101a8ba06b25aa93612f5eeaaa34e7a73afd67683e3d",
+        "size": 31
+      }
+    ]
+  },
+  {
+    "group": "agents",
+    "id": "b850ef61-7c81-476a-bf7d-dc05c1f3448a",
+    "status": "completed",
+    "plan_id": "b94ce7cd-71f9-4a3f-9ee9-eeadf137d14f",
+    "vote_id": "2644f15d-cf24-4e33-a6b2-25b89fba96a9",
+    "fingerprint": "bc467b32844c7899036e66e8022fd0dbc1c901e8787e0c51f5adf8a638bf9e19",
+    "seed": 42,
+    "algorithm": "knn",
+    "task": "classification",
+    "operation": "candidate 2",
+    "duration_s": 1.420107,
+    "started": "2026-12-23 05:11:24.562489",
+    "ended": "2026-12-23 05:11:25.982596",
+    "metrics": {
+      "accuracy": {
+        "value": 0.8571428571428571,
+        "status": "measured",
+        "folds": [
+          0.8571428571428571
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "validation",
+        "definition": "accuracy"
+      },
+      "balanced_accuracy": {
+        "value": 0.9,
+        "status": "measured",
+        "folds": [
+          0.9
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "validation",
+        "definition": "balanced accuracy"
+      }
+    },
+    "path": "artifacts/agents/b850ef61-7c81-476a-bf7d-dc05c1f3448a",
+    "files": [
+      {
+        "file": "classification_report.json",
+        "sha256": "551e9430f919792ba65486282d42323d76ee6ac8c47fea4e52316a214c5724e5",
+        "size": 411
+      },
+      {
+        "file": "confusion_matrix.json",
+        "sha256": "60f22bf470f20d1504f21f3718a6703c4ab8de2bb3a2ceb446640a2bf6c99616",
+        "size": 13
+      },
+      {
+        "file": "execution.log",
+        "sha256": "c4f791e1d3c851211c5e38332972f6c9191b42209189003d3a9f9b42f0c9bef4",
+        "size": 100
+      },
+      {
+        "file": "execution_manifest.json",
+        "sha256": "c60597a29e519842732a95c43ecd81e95726a8d32eb8c14c25c6c868a92a90ae",
+        "size": 1974
+      },
+      {
+        "file": "experiment.py.txt",
+        "sha256": "cf5a4a2fa6cff95caa78594504833100f2f0ee8b317218cc1236fe861a3e4e65",
+        "size": 13197
+      },
+      {
+        "file": "experiment_config.json",
+        "sha256": "531c0651c36351c478a94de6e39aaef2ec6fa01050ab0117ba6ed677d75b3842",
+        "size": 8694
+      },
+      {
+        "file": "fit_diagnostics.json",
+        "sha256": "2447f4e6904713e5634e30f97109d8c12d323232879ffa5d21a7f7b99cbd4c6c",
+        "size": 66
+      },
+      {
+        "file": "indices.json",
+        "sha256": "f103db57e31bf8880408291b61e9839f63ea31a2e7467a8015741abdeb15114b",
+        "size": 124
+      },
+      {
+        "file": "metrics.json",
+        "sha256": "4e6490aa4d17f251a62f13c978eeec9932a331f68271648ceffed77bda549954",
+        "size": 331
+      },
+      {
+        "file": "pr.json",
+        "sha256": "c1659c7935545997aecd88cdff9db32e840adb1b0f69f2827e8dd0b6e0d13f72",
+        "size": 71
+      },
+      {
+        "file": "predictions.csv",
+        "sha256": "7883ccf66fb5325dc039819e67cb4cb804a72117cdcf779a8c4bfb19bb16f9a5",
+        "size": 204
+      },
+      {
+        "file": "resource_usage.json",
+        "sha256": "153a1f319f52a6d00b3fbcd7d4cce00afd9ca63bb91254a8cbee6fe63b337f7f",
+        "size": 156
+      },
+      {
+        "file": "roc.json",
+        "sha256": "19ec0d7f50d389118f998f363a6b8989e1377f1e9b036ddae215a2490b8a24bf",
+        "size": 41
+      }
+    ]
+  },
+  {
+    "group": "agents",
+    "id": "e89ba032-e912-410a-bd3a-b764130460b3",
+    "status": "completed",
+    "plan_id": "138ea42a-c0b7-4d3c-a4fe-d47bdaeab4f0",
+    "vote_id": "16dbc3f4-f3c3-4d2b-abdb-0f630f1d0a62",
+    "fingerprint": "3367d26e79f07b4647de1b8b1c05f54fe12cb1081ee130afcdd0d2fabcb0d39e",
+    "seed": 42,
+    "algorithm": "knn",
+    "task": "classification",
+    "operation": "candidate 3",
+    "duration_s": 1.424265,
+    "started": "2026-12-23 05:11:26.089567",
+    "ended": "2026-12-23 05:11:27.513832",
+    "metrics": {
+      "accuracy": {
+        "value": 0.8571428571428571,
+        "status": "measured",
+        "folds": [
+          0.8571428571428571
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "validation",
+        "definition": "accuracy"
+      },
+      "balanced_accuracy": {
+        "value": 0.9,
+        "status": "measured",
+        "folds": [
+          0.9
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "validation",
+        "definition": "balanced accuracy"
+      }
+    },
+    "path": "artifacts/agents/e89ba032-e912-410a-bd3a-b764130460b3",
+    "files": [
+      {
+        "file": "classification_report.json",
+        "sha256": "551e9430f919792ba65486282d42323d76ee6ac8c47fea4e52316a214c5724e5",
+        "size": 411
+      },
+      {
+        "file": "confusion_matrix.json",
+        "sha256": "60f22bf470f20d1504f21f3718a6703c4ab8de2bb3a2ceb446640a2bf6c99616",
+        "size": 13
+      },
+      {
+        "file": "execution.log",
+        "sha256": "c4f791e1d3c851211c5e38332972f6c9191b42209189003d3a9f9b42f0c9bef4",
+        "size": 100
+      },
+      {
+        "file": "execution_manifest.json",
+        "sha256": "6a93bf89e1e2b70293859262ab0429dc4d959300e9c3708162ff90e3effee4e0",
+        "size": 2013
+      },
+      {
+        "file": "experiment.py.txt",
+        "sha256": "183af0e55e74bf7ba4f1f870087ae2af82280d967ebc8ca5c01c5ceb53abc1c9",
+        "size": 13197
+      },
+      {
+        "file": "experiment_config.json",
+        "sha256": "9216f287f8ba7c10059e88e71995c2ea391b6dc5d49501ffaf7ac2acc0e7e312",
+        "size": 8694
+      },
+      {
+        "file": "fit_diagnostics.json",
+        "sha256": "2447f4e6904713e5634e30f97109d8c12d323232879ffa5d21a7f7b99cbd4c6c",
+        "size": 66
+      },
+      {
+        "file": "indices.json",
+        "sha256": "f103db57e31bf8880408291b61e9839f63ea31a2e7467a8015741abdeb15114b",
+        "size": 124
+      },
+      {
+        "file": "metrics.json",
+        "sha256": "4e6490aa4d17f251a62f13c978eeec9932a331f68271648ceffed77bda549954",
+        "size": 331
+      },
+      {
+        "file": "pr.json",
+        "sha256": "2740e4b6617cd54f6606119b71177b46f4e91496152daa5932a04e01970cb097",
+        "size": 91
+      },
+      {
+        "file": "predictions.csv",
+        "sha256": "ee6feac9adb064fa89937d7df197b11128d49b5c5faf8b4b3cc15ad5e985544a",
+        "size": 252
+      },
+      {
+        "file": "resource_usage.json",
+        "sha256": "51affbcd1126a0b97eb423428b434df7958e5683db48d853b88293c06c75f34e",
+        "size": 165
+      },
+      {
+        "file": "roc.json",
+        "sha256": "797e080c44d6bacab53af2007a16afc861abf8fbd8cfffe7e1ff945b12318a1f",
+        "size": 51
+      }
+    ]
+  },
+  {
+    "group": "agents",
+    "id": "7da13a69-e35b-4ca3-b859-76d796c6ee68",
+    "status": "completed",
+    "plan_id": "bfc42b6b-33a3-487e-b66b-a4373ae03a90",
+    "vote_id": "68a7e38b-68fb-4995-818c-dfe93e22e0d7",
+    "fingerprint": "c7dd56e305094bb6923355287c33b22a61fa59b0b15d7b690690877bbbc03c2e",
+    "seed": 42,
+    "algorithm": "knn",
+    "task": "classification",
+    "operation": "final evaluation",
+    "duration_s": 1.206338,
+    "started": "2026-12-23 05:11:27.730930",
+    "ended": "2026-12-23 05:11:28.937268",
+    "metrics": {
+      "accuracy": {
+        "value": 0.875,
+        "status": "measured",
+        "folds": [
+          0.875
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "final (previous benchmark)",
+        "definition": "accuracy"
+      },
+      "balanced_accuracy": {
+        "value": 0.9166666666666667,
+        "status": "measured",
+        "folds": [
+          0.9166666666666667
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "final (previous benchmark)",
+        "definition": "balanced accuracy"
+      }
+    },
+    "path": "artifacts/agents/7da13a69-e35b-4ca3-b859-76d796c6ee68",
+    "files": [
+      {
+        "file": "classification_report.json",
+        "sha256": "418ce575f41cf864c44bb7173ab727ec0eebd0524a1a7071831a83122789e6c6",
+        "size": 415
+      },
+      {
+        "file": "confusion_matrix.json",
+        "sha256": "e6fbec530495723df417d8e07020956e110979e5e67811e25b1421571545e249",
+        "size": 13
+      },
+      {
+        "file": "execution.log",
+        "sha256": "c4f791e1d3c851211c5e38332972f6c9191b42209189003d3a9f9b42f0c9bef4",
+        "size": 100
+      },
+      {
+        "file": "execution_manifest.json",
+        "sha256": "fb918b29cc4f4370d9917e12529963046abcc03e989e27bc9413e29d36fc1599",
+        "size": 1989
+      },
+      {
+        "file": "experiment.py.txt",
+        "sha256": "5d870d036379aa5c6c0453bee7e2dac8074eb0e5bf35cf11701374447e49ca21",
+        "size": 13197
+      },
+      {
+        "file": "experiment_config.json",
+        "sha256": "2e8e525f8342ac5ac45eca892ccd52982ff81d45fdb202fe45aabfef2c152ace",
+        "size": 8544
+      },
+      {
+        "file": "fit_diagnostics.json",
+        "sha256": "6a4be5dbf3b1c23b9d3254eabad4fcd275bcc84b10b48226f540c7394e196b09",
+        "size": 66
+      },
+      {
+        "file": "indices.json",
+        "sha256": "67ef72c8b04fc46f794392b490bf1870cb94f30ed242fe810110c6e40db2e17a",
+        "size": 148
+      },
+      {
+        "file": "metrics.json",
+        "sha256": "3318dde040d11523e61e0766e4a994621c459f4e5a5d9050e96cd7cd6d4b1e18",
+        "size": 367
+      },
+      {
+        "file": "pr.json",
+        "sha256": "ddfdbc77453c951f45f5c0802d99c439cdb3f38a6398d33ea49deb6b79a93739",
+        "size": 57
+      },
+      {
+        "file": "predictions.csv",
+        "sha256": "c6f9eb58576e1924dff602e7d5c4e3812f2f89bbed393f9227c9c00603f9e83d",
+        "size": 188
+      },
+      {
+        "file": "resource_usage.json",
+        "sha256": "cdf6b77785b9d6a8f71c5de56e496ddb775d2044266f02eb59dea6c91bb3e4c0",
+        "size": 165
+      },
+      {
+        "file": "roc.json",
+        "sha256": "12957bf256b3a5eae7fe320a0a391212a968b64780b62bd42dc2f452af66f147",
+        "size": 57
+      }
+    ]
+  },
+  {
+    "group": "agents",
+    "id": "a1b4be03-3c38-4775-b034-69d8ceb22ce2",
+    "status": "completed",
+    "plan_id": "d089842a-d656-41b4-9ba9-229e7505ba34",
+    "vote_id": "d83b299e-3c2d-4c12-9194-76d86d1d5913",
+    "fingerprint": "78681037e73e99c2a97a0a897bc3d5199c8d210497856cc73b204e2e81fb4140",
+    "seed": 42,
+    "algorithm": "knn",
+    "task": "classification",
+    "operation": "control seed 42",
+    "duration_s": 1.416667,
+    "started": "2026-12-23 05:11:29.505643",
+    "ended": "2026-12-23 05:11:30.922310",
+    "metrics": {
+      "accuracy": {
+        "value": 1.0,
+        "status": "measured",
+        "folds": [
+          1.0
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "stratified",
+        "definition": "accuracy"
+      },
+      "balanced_accuracy": {
+        "value": 1.0,
+        "status": "measured",
+        "folds": [
+          1.0
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "stratified",
+        "definition": "balanced accuracy"
+      }
+    },
+    "path": "artifacts/agents/a1b4be03-3c38-4775-b034-69d8ceb22ce2",
+    "files": [
+      {
+        "file": "classification_report.json",
+        "sha256": "c2e5a27d127d937b861889774a56e2248f0c921ea0e593df7e81cf940fbdf9cd",
+        "size": 291
+      },
+      {
+        "file": "confusion_matrix.json",
+        "sha256": "a9e99416a1c3cc943f86cd95417c311c99f795e67a3ba9dc6068692184a44eab",
+        "size": 13
+      },
+      {
+        "file": "execution.log",
+        "sha256": "c4f791e1d3c851211c5e38332972f6c9191b42209189003d3a9f9b42f0c9bef4",
+        "size": 100
+      },
+      {
+        "file": "execution_manifest.json",
+        "sha256": "9ea3d5a614860905c97524e6cff09b1467e70bed0767ce17015498cfcd2ee0d4",
+        "size": 1892
+      },
+      {
+        "file": "experiment.py.txt",
+        "sha256": "446bbea138c7c73d4298b6906055c0ba52cf42ff5dc72692de7ca25a3780f08a",
+        "size": 13197
+      },
+      {
+        "file": "experiment_config.json",
+        "sha256": "7a775c3569c1ace1a99633790f90995d8b271904e20ddbf4cfd787042f3e56c0",
+        "size": 8507
+      },
+      {
+        "file": "fit_diagnostics.json",
+        "sha256": "6a4be5dbf3b1c23b9d3254eabad4fcd275bcc84b10b48226f540c7394e196b09",
+        "size": 66
+      },
+      {
+        "file": "indices.json",
+        "sha256": "67ef72c8b04fc46f794392b490bf1870cb94f30ed242fe810110c6e40db2e17a",
+        "size": 148
+      },
+      {
+        "file": "metrics.json",
+        "sha256": "8096c7da2032e4684ec8db24d71ac1fda75b30fe519e16fc07c7abbbee660af3",
+        "size": 301
+      },
+      {
+        "file": "pr.json",
+        "sha256": "d4c54bc3fdb5ed3a9d28846f3254814040d145f9d5ccdcc043f22a9303d38e35",
+        "size": 77
+      },
+      {
+        "file": "predictions.csv",
+        "sha256": "85f7259bf9e55936d99b8f9a3ef21c39e8ceeb2ad82f4c3d4297a1201531a5b1",
+        "size": 158
+      },
+      {
+        "file": "resource_usage.json",
+        "sha256": "ef8cb4d23622b0f625fcda0b13ce5eb733ed16642fadb3201c89fd590b710cf2",
+        "size": 163
+      },
+      {
+        "file": "roc.json",
+        "sha256": "6295db2c7b448fd639c41d87a3a2c7617cd802f7e99c8cf9734d949d1766814c",
+        "size": 66
+      }
+    ]
+  },
+  {
+    "group": "agents",
+    "id": "a75036b1-08c3-47b1-84f6-f8d786fa5abb",
+    "status": "completed",
+    "plan_id": "f2500935-3b98-4fa3-9a40-42c570c2569e",
+    "vote_id": "cffc6700-9c08-4488-a439-c9a4241a59f9",
+    "fingerprint": "67a6ec11d64453253ee4a0795d6717dda3a78c0024733a9c7b8b3ca7305e2192",
+    "seed": 42,
+    "algorithm": "knn",
+    "task": "classification",
+    "operation": "treatment seed 42",
+    "duration_s": 1.418246,
+    "started": "2026-12-23 05:11:31.012189",
+    "ended": "2026-12-23 05:11:32.430435",
+    "metrics": {
+      "accuracy": {
+        "value": 1.0,
+        "status": "measured",
+        "folds": [
+          1.0
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "stratified",
+        "definition": "accuracy"
+      },
+      "balanced_accuracy": {
+        "value": 1.0,
+        "status": "measured",
+        "folds": [
+          1.0
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "stratified",
+        "definition": "balanced accuracy"
+      }
+    },
+    "path": "artifacts/agents/a75036b1-08c3-47b1-84f6-f8d786fa5abb",
+    "files": [
+      {
+        "file": "classification_report.json",
+        "sha256": "c2e5a27d127d937b861889774a56e2248f0c921ea0e593df7e81cf940fbdf9cd",
+        "size": 291
+      },
+      {
+        "file": "confusion_matrix.json",
+        "sha256": "a9e99416a1c3cc943f86cd95417c311c99f795e67a3ba9dc6068692184a44eab",
+        "size": 13
+      },
+      {
+        "file": "execution.log",
+        "sha256": "c4f791e1d3c851211c5e38332972f6c9191b42209189003d3a9f9b42f0c9bef4",
+        "size": 100
+      },
+      {
+        "file": "execution_manifest.json",
+        "sha256": "978d5f0e641cbd95e2e299458ec9302bd8a697c75bbedddb6389fcfe902c6f23",
+        "size": 1868
+      },
+      {
+        "file": "experiment.py.txt",
+        "sha256": "3e2a800b7df46c96498be2235bbd7f1c9cd41cd205d1d205f653f89b372a4cb6",
+        "size": 13197
+      },
+      {
+        "file": "experiment_config.json",
+        "sha256": "4fc4b2277b0e571267b726bf8bc613302dd31416c2c130672098a6b2900cc78a",
+        "size": 8505
+      },
+      {
+        "file": "fit_diagnostics.json",
+        "sha256": "6a4be5dbf3b1c23b9d3254eabad4fcd275bcc84b10b48226f540c7394e196b09",
+        "size": 66
+      },
+      {
+        "file": "indices.json",
+        "sha256": "67ef72c8b04fc46f794392b490bf1870cb94f30ed242fe810110c6e40db2e17a",
+        "size": 148
+      },
+      {
+        "file": "metrics.json",
+        "sha256": "8096c7da2032e4684ec8db24d71ac1fda75b30fe519e16fc07c7abbbee660af3",
+        "size": 301
+      },
+      {
+        "file": "pr.json",
+        "sha256": "fcbba47bfd27fcdf8683cd4e27a27f4d73a108ffef65cc6f2d261ac0c870da8d",
+        "size": 52
+      },
+      {
+        "file": "predictions.csv",
+        "sha256": "a023b3c2e0cde176dee0f5abdfaa49092fe0877f48f78f183e8975778601d7c0",
+        "size": 158
+      },
+      {
+        "file": "resource_usage.json",
+        "sha256": "5c506549082292db5bf64de4b1375b970581e3fe30feb020256139615b0d2c13",
+        "size": 164
+      },
+      {
+        "file": "roc.json",
+        "sha256": "6295db2c7b448fd639c41d87a3a2c7617cd802f7e99c8cf9734d949d1766814c",
+        "size": 66
+      }
+    ]
+  },
+  {
+    "group": "agents",
+    "id": "5b889ce9-1dc3-4749-a0a2-33cab3697328",
+    "status": "completed",
+    "plan_id": "620137bf-35f8-418b-96bd-25b4ecaad6b1",
+    "vote_id": "02418c91-1314-4a7a-90d2-c79ce84025a2",
+    "fingerprint": "18f971b0f1fddb65f6df2e76e6dd4589b7858531d2c37d1ecb1891b6710ce660",
+    "seed": 43,
+    "algorithm": "knn",
+    "task": "classification",
+    "operation": "control seed 43",
+    "duration_s": 1.418854,
+    "started": "2026-12-23 05:11:32.515466",
+    "ended": "2026-12-23 05:11:33.934320",
+    "metrics": {
+      "accuracy": {
+        "value": 1.0,
+        "status": "measured",
+        "folds": [
+          1.0
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "stratified",
+        "definition": "accuracy"
+      },
+      "balanced_accuracy": {
+        "value": 1.0,
+        "status": "measured",
+        "folds": [
+          1.0
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "stratified",
+        "definition": "balanced accuracy"
+      }
+    },
+    "path": "artifacts/agents/5b889ce9-1dc3-4749-a0a2-33cab3697328",
+    "files": [
+      {
+        "file": "classification_report.json",
+        "sha256": "c2e5a27d127d937b861889774a56e2248f0c921ea0e593df7e81cf940fbdf9cd",
+        "size": 291
+      },
+      {
+        "file": "confusion_matrix.json",
+        "sha256": "a9e99416a1c3cc943f86cd95417c311c99f795e67a3ba9dc6068692184a44eab",
+        "size": 13
+      },
+      {
+        "file": "execution.log",
+        "sha256": "c4f791e1d3c851211c5e38332972f6c9191b42209189003d3a9f9b42f0c9bef4",
+        "size": 100
+      },
+      {
+        "file": "execution_manifest.json",
+        "sha256": "67d18fc180b6d176c86977affa765df1059caf2c40cfdc86103d9f705daec428",
+        "size": 1885
+      },
+      {
+        "file": "experiment.py.txt",
+        "sha256": "edc4c5cfdc240770c24aa320ed44254815c6fdf9b2e2d72e7dc9a2cc36b3f840",
+        "size": 13197
+      },
+      {
+        "file": "experiment_config.json",
+        "sha256": "d17aed8aea4e770a506ca4c0427432352f65539e58d84ed18fc4e0375e5ec182",
+        "size": 8507
+      },
+      {
+        "file": "fit_diagnostics.json",
+        "sha256": "b264d78f8d9cbd591fc6a3f2e76d8667de19c25b40b43ead7fe0f8af736e2ea9",
+        "size": 66
+      },
+      {
+        "file": "indices.json",
+        "sha256": "5fb35b292760e4868bcef6a80cca76f1b6efe7f47d7e6776d6bb6e7a8cbda3bf",
+        "size": 148
+      },
+      {
+        "file": "metrics.json",
+        "sha256": "8096c7da2032e4684ec8db24d71ac1fda75b30fe519e16fc07c7abbbee660af3",
+        "size": 301
+      },
+      {
+        "file": "pr.json",
+        "sha256": "d4c54bc3fdb5ed3a9d28846f3254814040d145f9d5ccdcc043f22a9303d38e35",
+        "size": 77
+      },
+      {
+        "file": "predictions.csv",
+        "sha256": "a2d3f848c062e48e1d11df1d3d9a5abf1696bf5fb06beeb9760a7a3934bac267",
+        "size": 158
+      },
+      {
+        "file": "resource_usage.json",
+        "sha256": "2040b471225ef4cb30714d5c3c9c004a0675bdcc759c7b298aeb7528270ab0cf",
+        "size": 156
+      },
+      {
+        "file": "roc.json",
+        "sha256": "6295db2c7b448fd639c41d87a3a2c7617cd802f7e99c8cf9734d949d1766814c",
+        "size": 66
+      }
+    ]
+  },
+  {
+    "group": "agents",
+    "id": "28d0b6f2-a773-4837-9099-50467947e920",
+    "status": "completed",
+    "plan_id": "28464e66-0ff9-4fc3-a1e3-7f48fb50b64a",
+    "vote_id": "04f50f91-08da-40ac-8fe2-4738f2216b18",
+    "fingerprint": "b7da5f2dc2999a2c5c61afe051a0e4bd761d6bace689d1e4a15b6fe2e6068567",
+    "seed": 43,
+    "algorithm": "knn",
+    "task": "classification",
+    "operation": "treatment seed 43",
+    "duration_s": 1.418456,
+    "started": "2026-12-23 05:11:34.025278",
+    "ended": "2026-12-23 05:11:35.443734",
+    "metrics": {
+      "accuracy": {
+        "value": 1.0,
+        "status": "measured",
+        "folds": [
+          1.0
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "stratified",
+        "definition": "accuracy"
+      },
+      "balanced_accuracy": {
+        "value": 1.0,
+        "status": "measured",
+        "folds": [
+          1.0
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "stratified",
+        "definition": "balanced accuracy"
+      }
+    },
+    "path": "artifacts/agents/28d0b6f2-a773-4837-9099-50467947e920",
+    "files": [
+      {
+        "file": "classification_report.json",
+        "sha256": "c2e5a27d127d937b861889774a56e2248f0c921ea0e593df7e81cf940fbdf9cd",
+        "size": 291
+      },
+      {
+        "file": "confusion_matrix.json",
+        "sha256": "a9e99416a1c3cc943f86cd95417c311c99f795e67a3ba9dc6068692184a44eab",
+        "size": 13
+      },
+      {
+        "file": "execution.log",
+        "sha256": "c4f791e1d3c851211c5e38332972f6c9191b42209189003d3a9f9b42f0c9bef4",
+        "size": 100
+      },
+      {
+        "file": "execution_manifest.json",
+        "sha256": "407d241313ab8dc728e9d655487da26517c5eaf2e3815e83e65e038070f5b56d",
+        "size": 1825
+      },
+      {
+        "file": "experiment.py.txt",
+        "sha256": "1199253a6861e7e14cc539edae178f5218f154073486fd695fd453e08dda4c13",
+        "size": 13197
+      },
+      {
+        "file": "experiment_config.json",
+        "sha256": "c5fc80e819cc0729df1e83716c5bdcb89b302461575e26367238b6d35ac41a71",
+        "size": 8505
+      },
+      {
+        "file": "fit_diagnostics.json",
+        "sha256": "b264d78f8d9cbd591fc6a3f2e76d8667de19c25b40b43ead7fe0f8af736e2ea9",
+        "size": 66
+      },
+      {
+        "file": "indices.json",
+        "sha256": "5fb35b292760e4868bcef6a80cca76f1b6efe7f47d7e6776d6bb6e7a8cbda3bf",
+        "size": 148
+      },
+      {
+        "file": "metrics.json",
+        "sha256": "8096c7da2032e4684ec8db24d71ac1fda75b30fe519e16fc07c7abbbee660af3",
+        "size": 301
+      },
+      {
+        "file": "pr.json",
+        "sha256": "c18ff344e70a04ca651b6f7d375a21c596cf8be01b4b3fb3f8e482d1bd77547f",
+        "size": 42
+      },
+      {
+        "file": "predictions.csv",
+        "sha256": "bf9d6512b2e952aadf5d1a32bc4e16c3ac3e890f35fba7c2336e32ee133519aa",
+        "size": 158
+      },
+      {
+        "file": "resource_usage.json",
+        "sha256": "b82dcf9c75d27ff97e9f044eb256f7c2b923411d86825fe9d6db141ddddc3d13",
+        "size": 156
+      },
+      {
+        "file": "roc.json",
+        "sha256": "1c34ad8d6f453459c6106ea2932dc69252443cc84f3704d580e8f9288d52ff5d",
+        "size": 41
+      }
+    ]
+  },
+  {
+    "group": "matrix",
+    "id": "c81509bc-4e24-4d40-9c4a-3860b6c7bd5e",
+    "status": "completed",
+    "plan_id": "9a39321e-7c26-4f48-975b-aecc4848ed40",
+    "vote_id": "6b537c3c-7d9b-4155-833b-bc0e02c6d608",
+    "fingerprint": "d15f8ea1321dd8a570581e8bc063cf4258202b2c11b211bf27c94d34130c3638",
+    "seed": 42,
+    "algorithm": "ann",
+    "task": "classification",
+    "operation": null,
+    "duration_s": 2.907527,
+    "started": "2026-12-23 05:10:12.308315",
+    "ended": "2026-12-23 05:10:15.215842",
+    "metrics": {
+      "accuracy": {
+        "value": 1.0,
+        "status": "measured",
+        "folds": [
+          1.0
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "train_validation_test",
+        "definition": "accuracy"
+      }
+    },
+    "path": "artifacts/matrix/c81509bc-4e24-4d40-9c4a-3860b6c7bd5e",
+    "files": [
+      {
+        "file": "classification_report.json",
+        "sha256": "ff5a96d3996bdc746815c62601f9e1e32bc5e33735cc6a21c8ce3c4b53eaaf0f",
+        "size": 291
+      },
+      {
+        "file": "confusion_matrix.json",
+        "sha256": "e89dbfd6e41f620ed436d2533ea9e1da4e08db9ad2dd6a3e2da8e61c5c5017d8",
+        "size": 13
+      },
+      {
+        "file": "execution.log",
+        "sha256": "c4f791e1d3c851211c5e38332972f6c9191b42209189003d3a9f9b42f0c9bef4",
+        "size": 100
+      },
+      {
+        "file": "execution_manifest.json",
+        "sha256": "37d167cc31694c4d2e95ac68c0fc59be1392d0177cf3f223621541a53797eba2",
+        "size": 5215
+      },
+      {
+        "file": "experiment.py.txt",
+        "sha256": "f05abafe28bf9c6b3ab1150fd0e27575e9f300aa4c12619e1808235f864c853c",
+        "size": 13197
+      },
+      {
+        "file": "experiment_config.json",
+        "sha256": "4c56eb47799ee5e21f194f6319ec419ec509574fd1372bc8c3a53386a162f76c",
+        "size": 8608
+      },
+      {
+        "file": "fit_diagnostics.json",
+        "sha256": "b0196aff67d18276db59559b8650bc6f363996ed5dc9b99090ca54869e851d9e",
+        "size": 61
+      },
+      {
+        "file": "indices.json",
+        "sha256": "b4c74592e6f2cc723e7daf83a39146b7c137bd29824124e5efb6676dd32171d8",
+        "size": 147
+      },
+      {
+        "file": "metrics.json",
+        "sha256": "89d3cecb61aade0767b969770a931cade9865f8fe47b73c3d7ec5a049ad7a2d6",
+        "size": 153
+      },
+      {
+        "file": "pr.json",
+        "sha256": "ecd9de1cbd84f688e7b9f13e19fd8ebda0a9196ba629eccb38cd23fbbe7a63ab",
+        "size": 90
+      },
+      {
+        "file": "predictions.csv",
+        "sha256": "d6d26e93e570ea0a52b0ce8f6bf904f585049dc9c9893a1c13897cb0d958e08d",
+        "size": 247
+      },
+      {
+        "file": "resource_usage.json",
+        "sha256": "47b0883ee04a9ac2cf88a73a212b2f21d3249a900326dbe70dc2e51ba69dc29d",
+        "size": 150
+      },
+      {
+        "file": "roc.json",
+        "sha256": "17b92a09d1201760fd9aacde49020d6368d2172dfce603343ac73505114b2e3f",
+        "size": 31
+      },
+      {
+        "file": "training_history.json",
+        "sha256": "734bf15d6242be23507c194216bc0ddf989159c6c5fa695d8efdabdc57e7735f",
+        "size": 3382
+      }
+    ]
+  },
+  {
+    "group": "matrix",
+    "id": "0d0a22c5-9a63-4ae3-99b8-03193f115c01",
+    "status": "completed",
+    "plan_id": "c86807dd-c140-47c6-af28-ea93ff397dbf",
+    "vote_id": "bb5a47bf-98cc-42b9-8665-d56ccab16cfc",
+    "fingerprint": "19141fe5e76775fa96fbfa86dc7f18ea1308662ae741e69b42198a7e2a966207",
+    "seed": 42,
+    "algorithm": "decision_tree",
+    "task": "classification",
+    "operation": null,
+    "duration_s": 1.613766,
+    "started": "2026-12-23 05:10:02.512151",
+    "ended": "2026-12-23 05:10:04.125917",
+    "metrics": {
+      "accuracy": {
+        "value": 0.975,
+        "status": "measured",
+        "folds": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.875
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "stratified_kfold",
+        "definition": "accuracy"
+      }
+    },
+    "path": "artifacts/matrix/0d0a22c5-9a63-4ae3-99b8-03193f115c01",
+    "files": [
+      {
+        "file": "classification_report.json",
+        "sha256": "a0594ba27133e93ebde734ef22a54595d0d4d0b10f31506c3730b95fefcf6eaf",
+        "size": 406
+      },
+      {
+        "file": "confusion_matrix.json",
+        "sha256": "da2608be97cf5b3f96a43ceec895b881b82f681d5bbb2477815fa3517e441504",
+        "size": 15
+      },
+      {
+        "file": "execution.log",
+        "sha256": "d4cafb84557f03961ad0a60cad0a5de99646f9d298690a40accd62fe5f7fa979",
+        "size": 304
+      },
+      {
+        "file": "execution_manifest.json",
+        "sha256": "812458a32d46ada398847f8ec8fea8e95c0937090e422d9685ca865a9bbb3f07",
+        "size": 1876
+      },
+      {
+        "file": "experiment.py.txt",
+        "sha256": "12c2b0b4a249263ed218395b81cde1773a36cffb930af35ceb1d8dba3ae7c7b9",
+        "size": 13197
+      },
+      {
+        "file": "experiment_config.json",
+        "sha256": "34e9d0bab4bc8e7ebb63e17b857c173a35ab0ff2c05218a2589957dc56500a7f",
+        "size": 8143
+      },
+      {
+        "file": "fit_diagnostics.json",
+        "sha256": "161de18db5c5ec1c903fef68362802e8bb44e941cfc0e9488f90741c2f8db84d",
+        "size": 301
+      },
+      {
+        "file": "indices.json",
+        "sha256": "8e0d0f9df4c2897b78ab5270fe52a4e6a32b40ee579ba220b5d3af25ec007671",
+        "size": 736
+      },
+      {
+        "file": "metrics.json",
+        "sha256": "d10566596441aa740ef93b4fde4a2556b16d646aa6677867c23892e84f2138f7",
+        "size": 168
+      },
+      {
+        "file": "pr.json",
+        "sha256": "31c79ea6ec677e27a213efc648787ce73476ad4a393356363aa6dd196b72870f",
+        "size": 32
+      },
+      {
+        "file": "predictions.csv",
+        "sha256": "5ae06dcd6969c270f6ba039b770f544d88360cdd166257178471d846230cbc90",
+        "size": 598
+      },
+      {
+        "file": "resource_usage.json",
+        "sha256": "713e1da4d7938cd3fa2b6659af686b637c378cb985932c05aaf20010e130d852",
+        "size": 164
+      },
+      {
+        "file": "roc.json",
+        "sha256": "a04a4baf486fd944dd851e63e59c88de16db6dfa40d31e1a7c654471eac7f8d2",
+        "size": 32
+      }
+    ]
+  },
+  {
+    "group": "matrix",
+    "id": "d03db5e4-3ce8-44d0-a756-2f0be190e1dd",
+    "status": "completed",
+    "plan_id": "81dca7ef-b8b1-4e4b-83de-0e848cb7534a",
+    "vote_id": "0e53f353-3a08-4cde-8d85-d7fa254efe48",
+    "fingerprint": "4142dbcee2fce9f9c1dcb4a09fa08d1beabb76dd2e24a2d01116d0fd1c92e5d2",
+    "seed": 42,
+    "algorithm": "gaussian_nb",
+    "task": "classification",
+    "operation": null,
+    "duration_s": 1.422595,
+    "started": "2026-12-23 05:10:32.769596",
+    "ended": "2026-12-23 05:10:34.192191",
+    "metrics": {
+      "accuracy": {
+        "value": 0.975,
+        "status": "measured",
+        "folds": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.875
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "stratified_kfold",
+        "definition": "accuracy"
+      }
+    },
+    "path": "artifacts/matrix/d03db5e4-3ce8-44d0-a756-2f0be190e1dd",
+    "files": [
+      {
+        "file": "classification_report.json",
+        "sha256": "a0594ba27133e93ebde734ef22a54595d0d4d0b10f31506c3730b95fefcf6eaf",
+        "size": 406
+      },
+      {
+        "file": "confusion_matrix.json",
+        "sha256": "da2608be97cf5b3f96a43ceec895b881b82f681d5bbb2477815fa3517e441504",
+        "size": 15
+      },
+      {
+        "file": "execution.log",
+        "sha256": "d4cafb84557f03961ad0a60cad0a5de99646f9d298690a40accd62fe5f7fa979",
+        "size": 304
+      },
+      {
+        "file": "execution_manifest.json",
+        "sha256": "0a3e5188af40a1ec3f4b19a9c08192f8ab991887dfbe75df8737322108b661d5",
+        "size": 2548
+      },
+      {
+        "file": "experiment.py.txt",
+        "sha256": "51f4d8fd1399d6d38b1b0a39ad99b1199d1b45a6cf8189b295a414f47279f57f",
+        "size": 13197
+      },
+      {
+        "file": "experiment_config.json",
+        "sha256": "c5e2f991d85a2810b1a2d03bb1bf45e7e0322dd46c3bc2cbb394fa188b658982",
+        "size": 8117
+      },
+      {
+        "file": "fit_diagnostics.json",
+        "sha256": "161de18db5c5ec1c903fef68362802e8bb44e941cfc0e9488f90741c2f8db84d",
+        "size": 301
+      },
+      {
+        "file": "indices.json",
+        "sha256": "8e0d0f9df4c2897b78ab5270fe52a4e6a32b40ee579ba220b5d3af25ec007671",
+        "size": 736
+      },
+      {
+        "file": "metrics.json",
+        "sha256": "d10566596441aa740ef93b4fde4a2556b16d646aa6677867c23892e84f2138f7",
+        "size": 168
+      },
+      {
+        "file": "pr.json",
+        "sha256": "ce2a434dab000c11e66bf7f42a9c98eac7cd18fb7c2281f0c6f3f10f60da01fe",
+        "size": 680
+      },
+      {
+        "file": "predictions.csv",
+        "sha256": "78d0b4b19665d3ba23a07c840d61bb982a7eb0afd245a8798e35eb40b2def263",
+        "size": 1248
+      },
+      {
+        "file": "resource_usage.json",
+        "sha256": "8428eb8a0520d8ead6a20ef3e0800e6c7ca84ff3449f4d5650cdabf5783f6995",
+        "size": 154
+      },
+      {
+        "file": "roc.json",
+        "sha256": "1a09628b202814b2b22a065fbd484d3f41467b76ca3b12b8b6431d7d08801495",
+        "size": 66
+      }
+    ]
+  },
+  {
+    "group": "matrix",
+    "id": "32a26857-38a9-444d-8fd4-f00873a42b78",
+    "status": "completed",
+    "plan_id": "c837474c-1dbd-485e-965d-59ade3314213",
+    "vote_id": "3f3ea9a3-205c-4ab9-860b-c2cf78b400f4",
+    "fingerprint": "ab60f7e1acd79c4828b1891c1172adc8d73899285a2bf189746d1d0bc4f941ec",
+    "seed": 42,
+    "algorithm": "gradient_boosting",
+    "task": "classification",
+    "operation": null,
+    "duration_s": 1.652868,
+    "started": "2026-12-23 05:10:36.124824",
+    "ended": "2026-12-23 05:10:37.777692",
+    "metrics": {
+      "accuracy": {
+        "value": 0.975,
+        "status": "measured",
+        "folds": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.875
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "stratified_kfold",
+        "definition": "accuracy"
+      }
+    },
+    "path": "artifacts/matrix/32a26857-38a9-444d-8fd4-f00873a42b78",
+    "files": [
+      {
+        "file": "classification_report.json",
+        "sha256": "a0594ba27133e93ebde734ef22a54595d0d4d0b10f31506c3730b95fefcf6eaf",
+        "size": 406
+      },
+      {
+        "file": "confusion_matrix.json",
+        "sha256": "da2608be97cf5b3f96a43ceec895b881b82f681d5bbb2477815fa3517e441504",
+        "size": 15
+      },
+      {
+        "file": "execution.log",
+        "sha256": "d4cafb84557f03961ad0a60cad0a5de99646f9d298690a40accd62fe5f7fa979",
+        "size": 304
+      },
+      {
+        "file": "execution_manifest.json",
+        "sha256": "fd6361cc2c1404e0b8c263378417a7107ac04b927b4e8585124acb52c7dcec45",
+        "size": 1863
+      },
+      {
+        "file": "experiment.py.txt",
+        "sha256": "2e539cddaae5462de32e2d2749e70b5d3de6f22cdfd46d195cb01ec4860c292e",
+        "size": 13197
+      },
+      {
+        "file": "experiment_config.json",
+        "sha256": "846defbcaac46ea9db6e71b7ad6a508661d242382ebfa3296a7254d66e481a8d",
+        "size": 8293
+      },
+      {
+        "file": "fit_diagnostics.json",
+        "sha256": "161de18db5c5ec1c903fef68362802e8bb44e941cfc0e9488f90741c2f8db84d",
+        "size": 301
+      },
+      {
+        "file": "indices.json",
+        "sha256": "8e0d0f9df4c2897b78ab5270fe52a4e6a32b40ee579ba220b5d3af25ec007671",
+        "size": 736
+      },
+      {
+        "file": "metrics.json",
+        "sha256": "d10566596441aa740ef93b4fde4a2556b16d646aa6677867c23892e84f2138f7",
+        "size": 168
+      },
+      {
+        "file": "pr.json",
+        "sha256": "31c79ea6ec677e27a213efc648787ce73476ad4a393356363aa6dd196b72870f",
+        "size": 32
+      },
+      {
+        "file": "predictions.csv",
+        "sha256": "44679b7b492a534f3364d2e5a015985f1af7bc6444d9af125b5ae744b03cc582",
+        "size": 1261
+      },
+      {
+        "file": "resource_usage.json",
+        "sha256": "21aa4d81b34101dad0960d93ea0cf8a0332390cbf6a1caaa6e1763926a6121cb",
+        "size": 151
+      },
+      {
+        "file": "roc.json",
+        "sha256": "a04a4baf486fd944dd851e63e59c88de16db6dfa40d31e1a7c654471eac7f8d2",
+        "size": 32
+      }
+    ]
+  },
+  {
+    "group": "matrix",
+    "id": "c109b4ed-9240-4ac6-9f90-9773bd92b270",
+    "status": "completed",
+    "plan_id": "caa9dd74-a1cc-406a-b963-38c18812555d",
+    "vote_id": "29a13043-6c33-472c-90d9-8b23e030d111",
+    "fingerprint": "8dc0d6d5e3d95f522a8fc501d8f4f918c854e8ab407499834c013e179f73481c",
+    "seed": 42,
+    "algorithm": "knn",
+    "task": "classification",
+    "operation": null,
+    "duration_s": 1.410989,
+    "started": "2026-12-23 05:10:29.628341",
+    "ended": "2026-12-23 05:10:31.039330",
+    "metrics": {
+      "accuracy": {
+        "value": 0.95,
+        "status": "measured",
+        "folds": [
+          1.0,
+          0.875,
+          1.0,
+          1.0,
+          0.875
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "stratified_kfold",
+        "definition": "accuracy"
+      }
+    },
+    "path": "artifacts/matrix/c109b4ed-9240-4ac6-9f90-9773bd92b270",
+    "files": [
+      {
+        "file": "classification_report.json",
+        "sha256": "f6b0680241541dcfb86263e8eae918b38f4320f2b6d04cbaaa63eafa6e4a3104",
+        "size": 308
+      },
+      {
+        "file": "confusion_matrix.json",
+        "sha256": "72b69c53c6c8719c87e0b387abb782d078d7e66643563bd156428f1207806ec3",
+        "size": 15
+      },
+      {
+        "file": "execution.log",
+        "sha256": "d4cafb84557f03961ad0a60cad0a5de99646f9d298690a40accd62fe5f7fa979",
+        "size": 304
+      },
+      {
+        "file": "execution_manifest.json",
+        "sha256": "8c1b9b543cc46ae42055e5582c5c58aef36c9bd1272693e364d0b503d38d72d1",
+        "size": 1832
+      },
+      {
+        "file": "experiment.py.txt",
+        "sha256": "615ef401ffeaf5dac9fa5c7413d39a497d4ca084f46b0c29d53a7b3d16b95bce",
+        "size": 13197
+      },
+      {
+        "file": "experiment_config.json",
+        "sha256": "fa8b88d97d4e2d1d533bb472fe5e09c62202fb23f7eecd0697619272aa9a9b0b",
+        "size": 8136
+      },
+      {
+        "file": "fit_diagnostics.json",
+        "sha256": "161de18db5c5ec1c903fef68362802e8bb44e941cfc0e9488f90741c2f8db84d",
+        "size": 301
+      },
+      {
+        "file": "indices.json",
+        "sha256": "8e0d0f9df4c2897b78ab5270fe52a4e6a32b40ee579ba220b5d3af25ec007671",
+        "size": 736
+      },
+      {
+        "file": "metrics.json",
+        "sha256": "a0a1807ff48bd2c1a71ccdcd39a0635fd906889e2e326a70698954d21f712da6",
+        "size": 169
+      },
+      {
+        "file": "pr.json",
+        "sha256": "3cf4c16b6ce93bcb8b6f557ecb202d836de7d1a07ae2ba5860c384474eb55d5e",
+        "size": 79
+      },
+      {
+        "file": "predictions.csv",
+        "sha256": "ca8cb587999773431e3d082858bc91b6c2c9ee7f44853c66fcaa5eb48d383531",
+        "size": 598
+      },
+      {
+        "file": "resource_usage.json",
+        "sha256": "f135c59c166778eed2681576b592d1645fd9637a469f249ab14e14b0bc1f741a",
+        "size": 151
+      },
+      {
+        "file": "roc.json",
+        "sha256": "a3455eaec855d6594a2daa5e5262e94a20d4c16e3fc936daa046fb2abc95d02b",
+        "size": 52
+      }
+    ]
+  },
+  {
+    "group": "matrix",
+    "id": "eb7555b4-d5f4-4b18-9b68-b8fa3886d7c3",
+    "status": "completed",
+    "plan_id": "b2df3c82-c972-4800-bedd-bd0128d8a54d",
+    "vote_id": "4503e62b-fd45-43aa-bdec-5c0ab1050121",
+    "fingerprint": "6586eb6e8a1e8746022d5b8979053cb28be4b755c50ee1164dccfa5a7a22a76d",
+    "seed": 42,
+    "algorithm": "logistic_regression",
+    "task": "classification",
+    "operation": null,
+    "duration_s": 1.415167,
+    "started": "2026-12-23 05:10:20.133265",
+    "ended": "2026-12-23 05:10:21.548432",
+    "metrics": {
+      "accuracy": {
+        "value": 0.975,
+        "status": "measured",
+        "folds": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.875
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "stratified_kfold",
+        "definition": "accuracy"
+      }
+    },
+    "path": "artifacts/matrix/eb7555b4-d5f4-4b18-9b68-b8fa3886d7c3",
+    "files": [
+      {
+        "file": "classification_report.json",
+        "sha256": "a0594ba27133e93ebde734ef22a54595d0d4d0b10f31506c3730b95fefcf6eaf",
+        "size": 406
+      },
+      {
+        "file": "confusion_matrix.json",
+        "sha256": "da2608be97cf5b3f96a43ceec895b881b82f681d5bbb2477815fa3517e441504",
+        "size": 15
+      },
+      {
+        "file": "execution.log",
+        "sha256": "d4cafb84557f03961ad0a60cad0a5de99646f9d298690a40accd62fe5f7fa979",
+        "size": 304
+      },
+      {
+        "file": "execution_manifest.json",
+        "sha256": "b4ef92b96b8171d034bc4c6cc9bb8e6984bd43c4194e7952deed05837d8cacf0",
+        "size": 2521
+      },
+      {
+        "file": "experiment.py.txt",
+        "sha256": "22f33a6d76f271dd9573d32adc083473a6a1171a27e2b6b4eef65e2213783aab",
+        "size": 13197
+      },
+      {
+        "file": "experiment_config.json",
+        "sha256": "dfc89b7d3918410dc68a0adc1b6552ea35f16c991575c21580d9683fa98df7ca",
+        "size": 8198
+      },
+      {
+        "file": "fit_diagnostics.json",
+        "sha256": "161de18db5c5ec1c903fef68362802e8bb44e941cfc0e9488f90741c2f8db84d",
+        "size": 301
+      },
+      {
+        "file": "indices.json",
+        "sha256": "8e0d0f9df4c2897b78ab5270fe52a4e6a32b40ee579ba220b5d3af25ec007671",
+        "size": 736
+      },
+      {
+        "file": "metrics.json",
+        "sha256": "d10566596441aa740ef93b4fde4a2556b16d646aa6677867c23892e84f2138f7",
+        "size": 168
+      },
+      {
+        "file": "pr.json",
+        "sha256": "9e2e70f3679257cff87b4aba6980ddf7c2ca22d2760c6d77836bf0c7d91c4e12",
+        "size": 678
+      },
+      {
+        "file": "predictions.csv",
+        "sha256": "0d483b024591246c902f9cba875694f4effa7623fe860b15c5dee136039f23d8",
+        "size": 1219
+      },
+      {
+        "file": "resource_usage.json",
+        "sha256": "465e085dc91dbcf304b1e293fda30da986b47ce063cde262929dbdf6154eb0d8",
+        "size": 153
+      },
+      {
+        "file": "roc.json",
+        "sha256": "dec0ce589b8ce0b7602953da1190169e852ecfb888e99865b5cfaf529a906bec",
+        "size": 42
+      }
+    ]
+  },
+  {
+    "group": "matrix",
+    "id": "915a2bd0-0e03-4c39-a681-daa88ccd76e1",
+    "status": "completed",
+    "plan_id": "008f63b7-85ba-4a5b-87c6-437841ed3683",
+    "vote_id": "a13f5fe9-19a8-48c6-ba0a-8b976ecf86a1",
+    "fingerprint": "cb602e5f0561f294c1c79f3e41aa65548badda1b5c8dc4a46f220ca29342c8ee",
+    "seed": 42,
+    "algorithm": "random_forest",
+    "task": "classification",
+    "operation": null,
+    "duration_s": 1.411158,
+    "started": "2026-12-23 05:10:23.495693",
+    "ended": "2026-12-23 05:10:24.906851",
+    "metrics": {
+      "accuracy": {
+        "value": 0.975,
+        "status": "measured",
+        "folds": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.875
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "stratified_kfold",
+        "definition": "accuracy"
+      }
+    },
+    "path": "artifacts/matrix/915a2bd0-0e03-4c39-a681-daa88ccd76e1",
+    "files": [
+      {
+        "file": "classification_report.json",
+        "sha256": "a0594ba27133e93ebde734ef22a54595d0d4d0b10f31506c3730b95fefcf6eaf",
+        "size": 406
+      },
+      {
+        "file": "confusion_matrix.json",
+        "sha256": "da2608be97cf5b3f96a43ceec895b881b82f681d5bbb2477815fa3517e441504",
+        "size": 15
+      },
+      {
+        "file": "execution.log",
+        "sha256": "d4cafb84557f03961ad0a60cad0a5de99646f9d298690a40accd62fe5f7fa979",
+        "size": 304
+      },
+      {
+        "file": "execution_manifest.json",
+        "sha256": "37108509c765e8ad40ae2b6114b2a2d21a5fe5e3d54122ce75fb6f8d56b4dfb6",
+        "size": 1954
+      },
+      {
+        "file": "experiment.py.txt",
+        "sha256": "d861be7613b47e634ff563d8398f927c17adb41301e3ae987df0d117d2ec8c91",
+        "size": 13197
+      },
+      {
+        "file": "experiment_config.json",
+        "sha256": "bf17167595aaaf944b238ce36bb033a44d329f68262d0c65c7f8b574ed5d0ce2",
+        "size": 8215
+      },
+      {
+        "file": "fit_diagnostics.json",
+        "sha256": "161de18db5c5ec1c903fef68362802e8bb44e941cfc0e9488f90741c2f8db84d",
+        "size": 301
+      },
+      {
+        "file": "indices.json",
+        "sha256": "8e0d0f9df4c2897b78ab5270fe52a4e6a32b40ee579ba220b5d3af25ec007671",
+        "size": 736
+      },
+      {
+        "file": "metrics.json",
+        "sha256": "d10566596441aa740ef93b4fde4a2556b16d646aa6677867c23892e84f2138f7",
+        "size": 168
+      },
+      {
+        "file": "pr.json",
+        "sha256": "43c8c4dd12e9477e9b14388c1222b389d3d825806b472e529306522b6b8c1d7d",
+        "size": 90
+      },
+      {
+        "file": "predictions.csv",
+        "sha256": "1f6a0a08e21733fd885131f2a70d500909008a440faec35e9f40e1419da1e5a3",
+        "size": 601
+      },
+      {
+        "file": "resource_usage.json",
+        "sha256": "d6b48d5c422596ada17c3fc7642bf70a29a27f09f1f99e2024306c181910537c",
+        "size": 151
+      },
+      {
+        "file": "roc.json",
+        "sha256": "c229960ba86330908bba119e04553f7f7c5b5aa90854ddcdcc513d220b32cd39",
+        "size": 65
+      }
+    ]
+  },
+  {
+    "group": "matrix",
+    "id": "2e302252-2c50-4710-9bdf-2dbef638d715",
+    "status": "completed",
+    "plan_id": "f7ac6b1c-44c1-44c7-b53c-92dd184a4db6",
+    "vote_id": "3acbcf31-5f66-4ab4-a2a6-dbfa557e1cad",
+    "fingerprint": "ea25f425af61557a25ff65c42348189f0399ae04b2a31790feeffd8252e02f8d",
+    "seed": 42,
+    "algorithm": "svm",
+    "task": "classification",
+    "operation": null,
+    "duration_s": 1.402607,
+    "started": "2026-12-23 05:10:26.597996",
+    "ended": "2026-12-23 05:10:28.000603",
+    "metrics": {
+      "accuracy": {
+        "value": 0.95,
+        "status": "measured",
+        "folds": [
+          1.0,
+          0.875,
+          1.0,
+          1.0,
+          0.875
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "stratified_kfold",
+        "definition": "accuracy"
+      }
+    },
+    "path": "artifacts/matrix/2e302252-2c50-4710-9bdf-2dbef638d715",
+    "files": [
+      {
+        "file": "classification_report.json",
+        "sha256": "f6b0680241541dcfb86263e8eae918b38f4320f2b6d04cbaaa63eafa6e4a3104",
+        "size": 308
+      },
+      {
+        "file": "confusion_matrix.json",
+        "sha256": "72b69c53c6c8719c87e0b387abb782d078d7e66643563bd156428f1207806ec3",
+        "size": 15
+      },
+      {
+        "file": "execution.log",
+        "sha256": "d4cafb84557f03961ad0a60cad0a5de99646f9d298690a40accd62fe5f7fa979",
+        "size": 304
+      },
+      {
+        "file": "execution_manifest.json",
+        "sha256": "a1e6a7643af181b462393ace7ae4da7d3924fdf271f38464371f39f0fc740883",
+        "size": 2451
+      },
+      {
+        "file": "experiment.py.txt",
+        "sha256": "b8d3982d55fd9d3439032eb9afa696d2085665593697a5d1a0c0382a75206dc2",
+        "size": 13197
+      },
+      {
+        "file": "experiment_config.json",
+        "sha256": "af8fb32ca3e244a3f702bb42177b5aa44bbb9fabdf4f3690e7cd7e0a53bc95ea",
+        "size": 8180
+      },
+      {
+        "file": "fit_diagnostics.json",
+        "sha256": "161de18db5c5ec1c903fef68362802e8bb44e941cfc0e9488f90741c2f8db84d",
+        "size": 301
+      },
+      {
+        "file": "indices.json",
+        "sha256": "8e0d0f9df4c2897b78ab5270fe52a4e6a32b40ee579ba220b5d3af25ec007671",
+        "size": 736
+      },
+      {
+        "file": "metrics.json",
+        "sha256": "a0a1807ff48bd2c1a71ccdcd39a0635fd906889e2e326a70698954d21f712da6",
+        "size": 169
+      },
+      {
+        "file": "pr.json",
+        "sha256": "ce2a434dab000c11e66bf7f42a9c98eac7cd18fb7c2281f0c6f3f10f60da01fe",
+        "size": 680
+      },
+      {
+        "file": "predictions.csv",
+        "sha256": "3941754f414fe15bc48861df1d1aeb603d3abc92071d563f6e4819c612d87456",
+        "size": 1217
+      },
+      {
+        "file": "resource_usage.json",
+        "sha256": "1d70624f3d0972f649495dff4007e6ed575e36510fb855176bddc11966d6b602",
+        "size": 155
+      },
+      {
+        "file": "roc.json",
+        "sha256": "1a09628b202814b2b22a065fbd484d3f41467b76ca3b12b8b6431d7d08801495",
+        "size": 66
+      }
+    ]
+  },
+  {
+    "group": "matrix",
+    "id": "010f16df-788b-49f9-9d03-403f31dd08b8",
+    "status": "completed",
+    "plan_id": "303d2e0a-8bf8-499b-8d08-0baffd21316f",
+    "vote_id": "3fb4f400-1695-47f8-b1a8-708dfc29f997",
+    "fingerprint": "0dd467967d1de9b4ef6490fa1f7c47254cc54beb27bd6a56c41cc8c4a0771e0b",
+    "seed": 42,
+    "algorithm": "xgboost",
+    "task": "classification",
+    "operation": null,
+    "duration_s": 1.411885,
+    "started": "2026-12-23 05:10:17.060936",
+    "ended": "2026-12-23 05:10:18.472821",
+    "metrics": {
+      "accuracy": {
+        "value": 0.95,
+        "status": "measured",
+        "folds": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.75
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "stratified_kfold",
+        "definition": "accuracy"
+      }
+    },
+    "path": "artifacts/matrix/010f16df-788b-49f9-9d03-403f31dd08b8",
+    "files": [
+      {
+        "file": "classification_report.json",
+        "sha256": "c288d531a3b0a62ee1774e8c08a45bbb9c77d59b9fb5581404d6479f4d41d7af",
+        "size": 401
+      },
+      {
+        "file": "confusion_matrix.json",
+        "sha256": "4c5462f79e78c98db5667cfdf03cb3ad93e3ef92a2094e410bbf32b9831070d8",
+        "size": 15
+      },
+      {
+        "file": "execution.log",
+        "sha256": "d4cafb84557f03961ad0a60cad0a5de99646f9d298690a40accd62fe5f7fa979",
+        "size": 304
+      },
+      {
+        "file": "execution_manifest.json",
+        "sha256": "dd1ce92ad985ac0c23a72d11b93db9405d8fa1eec16d14c90ca87f0aeb81dfa9",
+        "size": 1876
+      },
+      {
+        "file": "experiment.py.txt",
+        "sha256": "642808458b02e787163ae9d4e702f67703830a7b3d76d91de4d6264243cac3c3",
+        "size": 13197
+      },
+      {
+        "file": "experiment_config.json",
+        "sha256": "afe9b055b57de8b6864698129c89637524481dd64bcc8296a4ccff3dc0f96ba3",
+        "size": 8301
+      },
+      {
+        "file": "fit_diagnostics.json",
+        "sha256": "161de18db5c5ec1c903fef68362802e8bb44e941cfc0e9488f90741c2f8db84d",
+        "size": 301
+      },
+      {
+        "file": "indices.json",
+        "sha256": "8e0d0f9df4c2897b78ab5270fe52a4e6a32b40ee579ba220b5d3af25ec007671",
+        "size": 736
+      },
+      {
+        "file": "metrics.json",
+        "sha256": "9d8cd362c39fffad06c7d14576aa51a0f9cb2703bf3a40006d53dbdcf105d3d1",
+        "size": 166
+      },
+      {
+        "file": "pr.json",
+        "sha256": "384e7445c4d0a95be558ced06def9b72824452871e84c96998823b6c46d3d7df",
+        "size": 31
+      },
+      {
+        "file": "predictions.csv",
+        "sha256": "1b39a56a370d01c2828c73c0126c356c1988888b7be7e2f4b4316c9654699f7f",
+        "size": 1220
+      },
+      {
+        "file": "resource_usage.json",
+        "sha256": "ea822f00f4e534510d51de0a6986bc6c2a6a1fc0f69d7017e470bbc5124f865b",
+        "size": 153
+      },
+      {
+        "file": "roc.json",
+        "sha256": "ccdd06d9aeb2b2e5ff90c3c905d30d8097c2c04dd0c487309132310448453fa5",
+        "size": 31
+      }
+    ]
+  },
+  {
+    "group": "matrix",
+    "id": "843081c9-cb29-4eed-9774-9a4c4c32e8b1",
+    "status": "completed",
+    "plan_id": "8b0bfdec-2fa1-42d3-a986-f26f9bea55ce",
+    "vote_id": "cf4e1d34-8839-4cac-809a-8790b4f39a8f",
+    "fingerprint": "bd7046679ac144974e332cc1821a1d6f68aa951d8bd98a81f3879e16e1e1f50f",
+    "seed": 42,
+    "algorithm": "agglomerative",
+    "task": "clustering",
+    "operation": null,
+    "duration_s": 1.435448,
+    "started": "2026-12-23 05:11:06.710188",
+    "ended": "2026-12-23 05:11:08.145636",
+    "metrics": {
+      "silhouette": {
+        "value": 0.5536194625572334,
+        "status": "measured",
+        "folds": [
+          0.5536194625572334
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "full",
+        "definition": "Euclidean, noise counts as a cluster"
+      }
+    },
+    "path": "artifacts/matrix/843081c9-cb29-4eed-9774-9a4c4c32e8b1",
+    "files": [
+      {
+        "file": "execution.log",
+        "sha256": "c4f791e1d3c851211c5e38332972f6c9191b42209189003d3a9f9b42f0c9bef4",
+        "size": 100
+      },
+      {
+        "file": "execution_manifest.json",
+        "sha256": "31a909f3068ff198a5a2f7eef3e84240129eba4ee3d0b14004caba740aa902cd",
+        "size": 1332
+      },
+      {
+        "file": "experiment.py.txt",
+        "sha256": "4bbe4fd17e4cc8f9f3fc64333ed47efa50da81c3db7933667c30511b4594df87",
+        "size": 13197
+      },
+      {
+        "file": "experiment_config.json",
+        "sha256": "46804b66982fa5e23f1111c43de21be10ec98a8dff8a5fef3b54ee0d9b70ea49",
+        "size": 8117
+      },
+      {
+        "file": "fit_diagnostics.json",
+        "sha256": "ec80a7dfc004ea505fe7e25c732f84753a3ed8970e252b21a68e65292a069062",
+        "size": 61
+      },
+      {
+        "file": "indices.json",
+        "sha256": "d5ab386c9077fe76a935a1b55e588aedf260e7c64b5cc1786955e597309a5ae3",
+        "size": 149
+      },
+      {
+        "file": "metrics.json",
+        "sha256": "670f9e2f21d2b879a442ee8e718999baa12362cff9d0410373bfdc4faa8ce648",
+        "size": 196
+      },
+      {
+        "file": "predictions.csv",
+        "sha256": "38417ec8fe532afbcd305b1ed8122a18fe286e0d93a844421348fff54b0c9115",
+        "size": 478
+      },
+      {
+        "file": "resource_usage.json",
+        "sha256": "7de2ff6ae333671586fd7e76834b8856b439657ee4142fefa90440f6b9478dea",
+        "size": 156
+      }
+    ]
+  },
+  {
+    "group": "matrix",
+    "id": "8feb7cce-971f-4248-8124-30c5b1263504",
+    "status": "completed",
+    "plan_id": "c3247ecf-f5a7-4d57-b5ef-73cbe6319a9f",
+    "vote_id": "8ac4de1e-7916-46f9-923d-ce0d1a5ea661",
+    "fingerprint": "56d93d2b617bee23322ebaecd272ccbdd7bbabfaa7d155aa631cae6309911df8",
+    "seed": 42,
+    "algorithm": "dbscan",
+    "task": "clustering",
+    "operation": null,
+    "duration_s": 1.424209,
+    "started": "2026-12-23 05:11:03.641752",
+    "ended": "2026-12-23 05:11:05.065961",
+    "metrics": {
+      "silhouette": {
+        "value": 0.9681555861814892,
+        "status": "measured",
+        "folds": [
+          0.9681555861814892
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "full",
+        "definition": "Euclidean, noise counts as a cluster"
+      }
+    },
+    "path": "artifacts/matrix/8feb7cce-971f-4248-8124-30c5b1263504",
+    "files": [
+      {
+        "file": "execution.log",
+        "sha256": "c4f791e1d3c851211c5e38332972f6c9191b42209189003d3a9f9b42f0c9bef4",
+        "size": 100
+      },
+      {
+        "file": "execution_manifest.json",
+        "sha256": "56863f517161f5e37177ef8268d78a5aecbf9d7e7b46989a089b2ea7dd18a699",
+        "size": 1579
+      },
+      {
+        "file": "experiment.py.txt",
+        "sha256": "9cc0ff1ec5227e8d6a74c3f9ae7b9eabb1d3985e6a6e86e56974f948d8da2cd5",
+        "size": 13197
+      },
+      {
+        "file": "experiment_config.json",
+        "sha256": "d287b502985a0f103bbded2300b426d5aaf28e5ad40eab7ae8bde61356c0ff36",
+        "size": 8414
+      },
+      {
+        "file": "fit_diagnostics.json",
+        "sha256": "3dc6d0f0ec78bce4729f6002d64c2ef867b8be14ced9e58d555147bfcf0cbe44",
+        "size": 62
+      },
+      {
+        "file": "indices.json",
+        "sha256": "d5ab386c9077fe76a935a1b55e588aedf260e7c64b5cc1786955e597309a5ae3",
+        "size": 149
+      },
+      {
+        "file": "metrics.json",
+        "sha256": "e86ed0cd50f62733fc0f0eb9a14cbc3eb4611abd1c6f5dd2b650e9fa311e7fe3",
+        "size": 196
+      },
+      {
+        "file": "predictions.csv",
+        "sha256": "02dd77355d980f2a76c7a5f85ea225eccd50fd4bc413d595d027ae3f01f71b70",
+        "size": 478
+      },
+      {
+        "file": "resource_usage.json",
+        "sha256": "d94eff8a8d4919a24f40814c772fdda13962bf86bd8ad3b507f538f2064498db",
+        "size": 155
+      }
+    ]
+  },
+  {
+    "group": "matrix",
+    "id": "41d017cb-b2a2-431f-9953-5d9940455fae",
+    "status": "completed",
+    "plan_id": "ae8dd79d-66eb-4f2d-be60-3bc991eab149",
+    "vote_id": "fc841f08-b2ac-40ba-8eff-52ad7d621f6c",
+    "fingerprint": "b3b5442cfdb6d2d9f86199dd9ef9e73b6f2a5886c3dc529eb99ac6cc43c824f6",
+    "seed": 42,
+    "algorithm": "kmeans",
+    "task": "clustering",
+    "operation": null,
+    "duration_s": 1.416136,
+    "started": "2026-12-23 05:10:09.219529",
+    "ended": "2026-12-23 05:10:10.635665",
+    "metrics": {
+      "silhouette": {
+        "value": 0.5567003926249503,
+        "status": "measured",
+        "folds": [
+          0.5567003926249503
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "full",
+        "definition": "Euclidean, noise counts as a cluster"
+      }
+    },
+    "path": "artifacts/matrix/41d017cb-b2a2-431f-9953-5d9940455fae",
+    "files": [
+      {
+        "file": "execution.log",
+        "sha256": "c4f791e1d3c851211c5e38332972f6c9191b42209189003d3a9f9b42f0c9bef4",
+        "size": 100
+      },
+      {
+        "file": "execution_manifest.json",
+        "sha256": "b4e212d707ae107d38340808be26a6145ce895d0bc103669a0e081ecbc3bfbc8",
+        "size": 1330
+      },
+      {
+        "file": "experiment.py.txt",
+        "sha256": "9581434ed33aa6f2de4c1a824110eb8cfb8c80f557d41723e4cb94a115915d76",
+        "size": 13197
+      },
+      {
+        "file": "experiment_config.json",
+        "sha256": "5be71f4f291b84ad40bec3b27a70fe8056c7aa461b911feb85fb51deb878016a",
+        "size": 8110
+      },
+      {
+        "file": "fit_diagnostics.json",
+        "sha256": "ec80a7dfc004ea505fe7e25c732f84753a3ed8970e252b21a68e65292a069062",
+        "size": 61
+      },
+      {
+        "file": "indices.json",
+        "sha256": "d5ab386c9077fe76a935a1b55e588aedf260e7c64b5cc1786955e597309a5ae3",
+        "size": 149
+      },
+      {
+        "file": "metrics.json",
+        "sha256": "631ade7ff6211d4b4b17324f5eead296c107fe12cf4bd5607be6d106ac9223eb",
+        "size": 196
+      },
+      {
+        "file": "predictions.csv",
+        "sha256": "27707937fba6b783130183e0c29d78b3673a8c25918f9f7414b92aaf0fd1eedb",
+        "size": 478
+      },
+      {
+        "file": "resource_usage.json",
+        "sha256": "88e7fcfbb0d33ee7ecd3ba5e44812187380a9358e4adf078217e6c5cbb354ddd",
+        "size": 154
+      }
+    ]
+  },
+  {
+    "group": "matrix",
+    "id": "2db2c1af-effa-4e75-b22f-0ae35305c353",
+    "status": "completed",
+    "plan_id": "21c31086-0235-4792-8631-b6ff79b4fbd0",
+    "vote_id": "fd38a030-d9c3-4d26-a703-320fcb31a735",
+    "fingerprint": "561739e4b5f1d148882e55ea20b6c3e4fb15a66b41fea640ba8fa86bf8c637b6",
+    "seed": 42,
+    "algorithm": "ann",
+    "task": "regression",
+    "operation": null,
+    "duration_s": 2.641057,
+    "started": "2026-12-23 05:10:59.261259",
+    "ended": "2026-12-23 05:11:01.902316",
+    "metrics": {
+      "rmse": {
+        "value": 4.125044009604929,
+        "status": "measured",
+        "folds": [
+          4.125044009604929
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "train_validation_test",
+        "definition": "rmse"
+      }
+    },
+    "path": "artifacts/matrix/2db2c1af-effa-4e75-b22f-0ae35305c353",
+    "files": [
+      {
+        "file": "execution.log",
+        "sha256": "c4f791e1d3c851211c5e38332972f6c9191b42209189003d3a9f9b42f0c9bef4",
+        "size": 100
+      },
+      {
+        "file": "execution_manifest.json",
+        "sha256": "f2fa1dd4e8e78f5faa40565a82ea93667deb5f2d4b536410b3de1feae784c579",
+        "size": 4546
+      },
+      {
+        "file": "experiment.py.txt",
+        "sha256": "8fe016782ac7cf5d99621b15708e3c2b7ea773e237b37f4d6291f806e286d4ea",
+        "size": 13197
+      },
+      {
+        "file": "experiment_config.json",
+        "sha256": "25ea44d92c9d8c281f0e38a265e42c68e86d269c171a667bba7795962d4f508c",
+        "size": 8834
+      },
+      {
+        "file": "fit_diagnostics.json",
+        "sha256": "b0196aff67d18276db59559b8650bc6f363996ed5dc9b99090ca54869e851d9e",
+        "size": 61
+      },
+      {
+        "file": "indices.json",
+        "sha256": "b4c74592e6f2cc723e7daf83a39146b7c137bd29824124e5efb6676dd32171d8",
+        "size": 147
+      },
+      {
+        "file": "metrics.json",
+        "sha256": "8156e64adf05215996fbfae5fd3629afd00f30b4f29a4d7afe8b527ebe4fb000",
+        "size": 173
+      },
+      {
+        "file": "predictions.csv",
+        "sha256": "9d91c72ef86862b0bd64f72932608d120daebe5799ce7e41ffd99f9b7753d6fc",
+        "size": 287
+      },
+      {
+        "file": "resource_usage.json",
+        "sha256": "abb5de6784487e19f7050acef0baa101b6e1b58d2bd68e98a34dc54f6b1de816",
+        "size": 151
+      },
+      {
+        "file": "training_history.json",
+        "sha256": "f585cfe6321c9e75f6b0cc56a50397110d155a2822d7666d55fa5b8f327d1b23",
+        "size": 2735
+      }
+    ]
+  },
+  {
+    "group": "matrix",
+    "id": "c2957655-72e4-423a-8732-7f5b7de1516e",
+    "status": "completed",
+    "plan_id": "0573844f-f50a-420e-aa19-c2347caf24cd",
+    "vote_id": "4e201a1f-6f4d-4673-98fb-9e3a8410ff56",
+    "fingerprint": "c3fd92dae70395e82c0d76c0346245ca53cb913332c7ac674a451430f9b94216",
+    "seed": 42,
+    "algorithm": "decision_tree_regressor",
+    "task": "regression",
+    "operation": null,
+    "duration_s": 1.413939,
+    "started": "2026-12-23 05:10:49.445070",
+    "ended": "2026-12-23 05:10:50.859009",
+    "metrics": {
+      "rmse": {
+        "value": 2.0,
+        "status": "measured",
+        "folds": [
+          2.0
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "random",
+        "definition": "rmse"
+      }
+    },
+    "path": "artifacts/matrix/c2957655-72e4-423a-8732-7f5b7de1516e",
+    "files": [
+      {
+        "file": "execution.log",
+        "sha256": "c4f791e1d3c851211c5e38332972f6c9191b42209189003d3a9f9b42f0c9bef4",
+        "size": 100
+      },
+      {
+        "file": "execution_manifest.json",
+        "sha256": "defe29056bc4fc0d4991cd09676ad3ef2f543acc068f7dda16c9c899bc9f89ac",
+        "size": 1679
+      },
+      {
+        "file": "experiment.py.txt",
+        "sha256": "ae40875eceb2740e6c147983737df678246cdce302b3b0ca4d938a5423aa1f76",
+        "size": 13197
+      },
+      {
+        "file": "experiment_config.json",
+        "sha256": "942ea6362696b085bcac53a9d1ce16d60badfa09f0d3b6d5bd1fc1ee6e9e90c7",
+        "size": 8369
+      },
+      {
+        "file": "fit_diagnostics.json",
+        "sha256": "c5e4bf81f4afe1cc0a411d1615d32d85bfe19bcc9f2fdf40980ea576d422b340",
+        "size": 61
+      },
+      {
+        "file": "indices.json",
+        "sha256": "16f73b21ce98cf146239c67f642b776cc2d4351ac9a91f5c91dcc1a6cc5f29c7",
+        "size": 148
+      },
+      {
+        "file": "metrics.json",
+        "sha256": "d532265b5a7fc90598fcf3c45b03719ac6d5df0bb4efefb4f09027d2be85e7b4",
+        "size": 130
+      },
+      {
+        "file": "predictions.csv",
+        "sha256": "a14ae21d4f4097f239eae1de0ca78000c426d00af8468dd01f27c287ed77ac81",
+        "size": 182
+      },
+      {
+        "file": "resource_usage.json",
+        "sha256": "164f05121a401d467aab09430d71df03797fc4001c4865c23b682efcc48c7316",
+        "size": 155
+      }
+    ]
+  },
+  {
+    "group": "matrix",
+    "id": "f90f8e4f-8c77-4bef-b4a9-cf9b0850d4b1",
+    "status": "completed",
+    "plan_id": "5992e239-2174-4118-bb60-019d226ff2dc",
+    "vote_id": "cf75256c-85c3-404b-973a-f3a104b4d01e",
+    "fingerprint": "81cb9d18bec7e3cfb702fb296c9150cc9a3ce74cac352e04f61b08d3c8682440",
+    "seed": 42,
+    "algorithm": "gradient_boosting_regressor",
+    "task": "regression",
+    "operation": null,
+    "duration_s": 1.423291,
+    "started": "2026-12-23 05:10:53.082950",
+    "ended": "2026-12-23 05:10:54.506241",
+    "metrics": {
+      "rmse": {
+        "value": 1.9998672561527142,
+        "status": "measured",
+        "folds": [
+          1.9998672561527142
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "random",
+        "definition": "rmse"
+      }
+    },
+    "path": "artifacts/matrix/f90f8e4f-8c77-4bef-b4a9-cf9b0850d4b1",
+    "files": [
+      {
+        "file": "execution.log",
+        "sha256": "c4f791e1d3c851211c5e38332972f6c9191b42209189003d3a9f9b42f0c9bef4",
+        "size": 100
+      },
+      {
+        "file": "execution_manifest.json",
+        "sha256": "06aaedd09c3439fc18a700047df4eed7dbcdac9ef659b1d43bae38ea5c1fa01e",
+        "size": 1785
+      },
+      {
+        "file": "experiment.py.txt",
+        "sha256": "6426a52970245c22a3a6406390bc25a5b3fc7b1e060d0a6c48f07a285ba352e2",
+        "size": 13197
+      },
+      {
+        "file": "experiment_config.json",
+        "sha256": "ec75fec82a5d5caf3630eb090d0ba32be986b3405a21ef9ec66027c54a776994",
+        "size": 8519
+      },
+      {
+        "file": "fit_diagnostics.json",
+        "sha256": "c5e4bf81f4afe1cc0a411d1615d32d85bfe19bcc9f2fdf40980ea576d422b340",
+        "size": 61
+      },
+      {
+        "file": "indices.json",
+        "sha256": "16f73b21ce98cf146239c67f642b776cc2d4351ac9a91f5c91dcc1a6cc5f29c7",
+        "size": 148
+      },
+      {
+        "file": "metrics.json",
+        "sha256": "e699fc34e6198b2ea7be6d2ad061cce756a454609d1575228d6e0d314df56345",
+        "size": 160
+      },
+      {
+        "file": "predictions.csv",
+        "sha256": "18a7a32896ebd15e69f0b3856a366c11627a3a90f7643d3890cee22af163214b",
+        "size": 289
+      },
+      {
+        "file": "resource_usage.json",
+        "sha256": "e8f5c05791ae9786e49ba2150baa37d68d98acea36c071831e1dd5832f344ccc",
+        "size": 154
+      }
+    ]
+  },
+  {
+    "group": "matrix",
+    "id": "c7c3bc43-8975-47c1-84f2-7a4fc3040ba9",
+    "status": "completed",
+    "plan_id": "af39223d-86b4-4707-95eb-44587558b3c2",
+    "vote_id": "cac5ba55-193c-4648-b447-58657f6f3cad",
+    "fingerprint": "a33ecae65c1123bcb9e6ad602755556a11f17e000acea71077a69728b40b001b",
+    "seed": 42,
+    "algorithm": "lasso",
+    "task": "regression",
+    "operation": null,
+    "duration_s": 1.429924,
+    "started": "2026-12-23 05:10:43.264857",
+    "ended": "2026-12-23 05:10:44.694781",
+    "metrics": {
+      "rmse": {
+        "value": 0.7992598839263497,
+        "status": "measured",
+        "folds": [
+          0.7992598839263497
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "random",
+        "definition": "rmse"
+      }
+    },
+    "path": "artifacts/matrix/c7c3bc43-8975-47c1-84f2-7a4fc3040ba9",
+    "files": [
+      {
+        "file": "execution.log",
+        "sha256": "c4f791e1d3c851211c5e38332972f6c9191b42209189003d3a9f9b42f0c9bef4",
+        "size": 100
+      },
+      {
+        "file": "execution_manifest.json",
+        "sha256": "a407c4ff5f07b05f02cc5cbb81ff134be55a9df4059f99a4e52a52c4f7965b14",
+        "size": 1788
+      },
+      {
+        "file": "experiment.py.txt",
+        "sha256": "2cd00278e427074c65d3b2926dd9f8bcdff125875e5fb11a6d7fdb46307fd213",
+        "size": 13197
+      },
+      {
+        "file": "experiment_config.json",
+        "sha256": "c1ce8231bd2dc7694f4f1a81a8ced1615a73d9e3e339f42b5ace24b3bd50ec33",
+        "size": 8408
+      },
+      {
+        "file": "fit_diagnostics.json",
+        "sha256": "c5e4bf81f4afe1cc0a411d1615d32d85bfe19bcc9f2fdf40980ea576d422b340",
+        "size": 61
+      },
+      {
+        "file": "indices.json",
+        "sha256": "16f73b21ce98cf146239c67f642b776cc2d4351ac9a91f5c91dcc1a6cc5f29c7",
+        "size": 148
+      },
+      {
+        "file": "metrics.json",
+        "sha256": "19777b90f3f4b8abd098f660c7c470f7f0c7ec59066eed1fe8effb74727d7237",
+        "size": 160
+      },
+      {
+        "file": "predictions.csv",
+        "sha256": "f7b884c13171c9dcb216dcf06ab59ad8a8828f3005c993a9efaf353fe8762b52",
+        "size": 290
+      },
+      {
+        "file": "resource_usage.json",
+        "sha256": "640a6e4121d3c122fa8dac315c0d30474e9a9ed02075dbc7ea35bfacbc9a0cd0",
+        "size": 156
+      }
+    ]
+  },
+  {
+    "group": "matrix",
+    "id": "706a4b59-c857-4e79-b193-0fc46e0d3239",
+    "status": "completed",
+    "plan_id": "ebd9d7b1-b050-4c6c-8c9d-0a3e3a0f0b10",
+    "vote_id": "bfa443fa-bae0-4e1d-a10a-44e4e5693b07",
+    "fingerprint": "3e74a7c710ae14e2a5bd38076a358913509016f72d2142f4d37167341b02bb91",
+    "seed": 42,
+    "algorithm": "linear_regression",
+    "task": "regression",
+    "operation": null,
+    "duration_s": 1.413228,
+    "started": "2026-12-23 05:10:06.032404",
+    "ended": "2026-12-23 05:10:07.445632",
+    "metrics": {
+      "rmse": {
+        "value": 2.5121479338940403e-15,
+        "status": "measured",
+        "folds": [
+          2.5121479338940403e-15
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "random",
+        "definition": "rmse"
+      }
+    },
+    "path": "artifacts/matrix/706a4b59-c857-4e79-b193-0fc46e0d3239",
+    "files": [
+      {
+        "file": "execution.log",
+        "sha256": "c4f791e1d3c851211c5e38332972f6c9191b42209189003d3a9f9b42f0c9bef4",
+        "size": 100
+      },
+      {
+        "file": "execution_manifest.json",
+        "sha256": "7381d4008fbfcaaf13a5451ae300fc7e2dbbac6c74e62369ce5f96bcb6fb9b0b",
+        "size": 1691
+      },
+      {
+        "file": "experiment.py.txt",
+        "sha256": "d5f1136a639015308a5614adb812e6a2c1a11622f78c640dbfca0704fe8d3257",
+        "size": 13197
+      },
+      {
+        "file": "experiment_config.json",
+        "sha256": "b2c743aee57a4388cddfdda24ff64c106b1c2df396596278ede815d853e1b23e",
+        "size": 8339
+      },
+      {
+        "file": "fit_diagnostics.json",
+        "sha256": "c5e4bf81f4afe1cc0a411d1615d32d85bfe19bcc9f2fdf40980ea576d422b340",
+        "size": 61
+      },
+      {
+        "file": "indices.json",
+        "sha256": "16f73b21ce98cf146239c67f642b776cc2d4351ac9a91f5c91dcc1a6cc5f29c7",
+        "size": 148
+      },
+      {
+        "file": "metrics.json",
+        "sha256": "4d8d3ff95614a42ce1557c53844a8f2a44c9753676fcbebc579370d226c2134e",
+        "size": 168
+      },
+      {
+        "file": "predictions.csv",
+        "sha256": "13c1c561f505f3c3108a0cfbcf3536cf284b8e75559f6fc9affe0fd472f6451e",
+        "size": 195
+      },
+      {
+        "file": "resource_usage.json",
+        "sha256": "411cae4807ce5316f35a54cebfc588e440f59ed17ed918877e14240e83b0a1ff",
+        "size": 154
+      }
+    ]
+  },
+  {
+    "group": "matrix",
+    "id": "f22f7057-ddbc-423f-be75-9fe376f9db30",
+    "status": "completed",
+    "plan_id": "77679151-ba30-4d7d-aebf-1c2fb5223f20",
+    "vote_id": "3b466815-d407-482c-ac77-fffe871d258f",
+    "fingerprint": "cc1ee2bc1cd6d92ce82c2a2aedcd4eda9b880172a6d0fde25f6ea9bb14c98b91",
+    "seed": 42,
+    "algorithm": "random_forest_regressor",
+    "task": "regression",
+    "operation": null,
+    "duration_s": 1.410414,
+    "started": "2026-12-23 05:10:46.338372",
+    "ended": "2026-12-23 05:10:47.748786",
+    "metrics": {
+      "rmse": {
+        "value": 1.0280321006661224,
+        "status": "measured",
+        "folds": [
+          1.0280321006661224
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "random",
+        "definition": "rmse"
+      }
+    },
+    "path": "artifacts/matrix/f22f7057-ddbc-423f-be75-9fe376f9db30",
+    "files": [
+      {
+        "file": "execution.log",
+        "sha256": "c4f791e1d3c851211c5e38332972f6c9191b42209189003d3a9f9b42f0c9bef4",
+        "size": 100
+      },
+      {
+        "file": "execution_manifest.json",
+        "sha256": "b7c18c54565416b1b008f0c2ebb54f72fb8ac8408ca86137858361aded99aa9e",
+        "size": 1684
+      },
+      {
+        "file": "experiment.py.txt",
+        "sha256": "9a7d299c12d5597a03133278affd95e4bcbce3783d52f578bcef04f21eb1b14e",
+        "size": 13197
+      },
+      {
+        "file": "experiment_config.json",
+        "sha256": "d429b1c1ee7506532f00d598bce4f2e5b17fef2f0fe0a77edd5470b02ecd5c55",
+        "size": 8441
+      },
+      {
+        "file": "fit_diagnostics.json",
+        "sha256": "c5e4bf81f4afe1cc0a411d1615d32d85bfe19bcc9f2fdf40980ea576d422b340",
+        "size": 61
+      },
+      {
+        "file": "indices.json",
+        "sha256": "16f73b21ce98cf146239c67f642b776cc2d4351ac9a91f5c91dcc1a6cc5f29c7",
+        "size": 148
+      },
+      {
+        "file": "metrics.json",
+        "sha256": "1539294c4538af77492d63e2c9539a504065fe258f560c30cefabc2b4298c5d7",
+        "size": 160
+      },
+      {
+        "file": "predictions.csv",
+        "sha256": "3e078eec7e8afc0b347a3b6e85f678a652e75106d08d3392c5b2ac7016ecc301",
+        "size": 189
+      },
+      {
+        "file": "resource_usage.json",
+        "sha256": "86419e6f6bddc1d6f2a682a7a584d5554f07bdc66660126042b4b21e3447c318",
+        "size": 153
+      }
+    ]
+  },
+  {
+    "group": "matrix",
+    "id": "66f1d484-0023-4367-8fe1-7f367ba3073e",
+    "status": "completed",
+    "plan_id": "daf583e6-c31e-4056-a134-035e217b96f0",
+    "vote_id": "dda1a5e0-328d-4893-a6d1-93ebc8ca642e",
+    "fingerprint": "ab85ada8f828300daf9d5bdf9dd3b803ae33cd2d26f9256bdef5225d000afac9",
+    "seed": 42,
+    "algorithm": "ridge",
+    "task": "regression",
+    "operation": null,
+    "duration_s": 1.451547,
+    "started": "2026-12-23 05:10:39.961304",
+    "ended": "2026-12-23 05:10:41.412851",
+    "metrics": {
+      "rmse": {
+        "value": 0.5805225472929697,
+        "status": "measured",
+        "folds": [
+          0.5805225472929697
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "random",
+        "definition": "rmse"
+      }
+    },
+    "path": "artifacts/matrix/66f1d484-0023-4367-8fe1-7f367ba3073e",
+    "files": [
+      {
+        "file": "execution.log",
+        "sha256": "c4f791e1d3c851211c5e38332972f6c9191b42209189003d3a9f9b42f0c9bef4",
+        "size": 100
+      },
+      {
+        "file": "execution_manifest.json",
+        "sha256": "6de792749b6767919d98655921fb4b9a3f2c6d8bfb111f19c1f75deb73e9c8e1",
+        "size": 1786
+      },
+      {
+        "file": "experiment.py.txt",
+        "sha256": "663fa8cfed397fadf73630e9f2594ba8e8a52ce4b08f3a23074980a6cd243af6",
+        "size": 13197
+      },
+      {
+        "file": "experiment_config.json",
+        "sha256": "45b14c6019613ee7736421cfba212bd59ecd6ed3308bf6f943b503c1a3a5aaaf",
+        "size": 8344
+      },
+      {
+        "file": "fit_diagnostics.json",
+        "sha256": "c5e4bf81f4afe1cc0a411d1615d32d85bfe19bcc9f2fdf40980ea576d422b340",
+        "size": 61
+      },
+      {
+        "file": "indices.json",
+        "sha256": "16f73b21ce98cf146239c67f642b776cc2d4351ac9a91f5c91dcc1a6cc5f29c7",
+        "size": 148
+      },
+      {
+        "file": "metrics.json",
+        "sha256": "8b0e97ac512f043d96ccf9b7607e5723e456da2efbe2e283075b9012504cc627",
+        "size": 160
+      },
+      {
+        "file": "predictions.csv",
+        "sha256": "723ef09ae4c142ad30b9a6c6ad5a06b2e2215e749a07dcf8f37dde7a802baf82",
+        "size": 288
+      },
+      {
+        "file": "resource_usage.json",
+        "sha256": "b32d160213a05522325b9972d42d9b732dbe542df2466ee0d37664483f46ddf4",
+        "size": 156
+      }
+    ]
+  },
+  {
+    "group": "matrix",
+    "id": "b45f885f-77e0-4161-a131-4911bfcc45a2",
+    "status": "completed",
+    "plan_id": "6f2037f5-9839-4f61-b072-5010cc783c7a",
+    "vote_id": "e78f2c88-825d-4a77-96da-af6e5292da99",
+    "fingerprint": "96575d308635d48a26a024483bfc47e332d7a1d59273cc27fa277d692e4e2eae",
+    "seed": 42,
+    "algorithm": "svr",
+    "task": "regression",
+    "operation": null,
+    "duration_s": 1.426709,
+    "started": "2026-12-23 05:10:56.172004",
+    "ended": "2026-12-23 05:10:57.598713",
+    "metrics": {
+      "rmse": {
+        "value": 11.692213437449698,
+        "status": "measured",
+        "folds": [
+          11.692213437449698
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "random",
+        "definition": "rmse"
+      }
+    },
+    "path": "artifacts/matrix/b45f885f-77e0-4161-a131-4911bfcc45a2",
+    "files": [
+      {
+        "file": "execution.log",
+        "sha256": "c4f791e1d3c851211c5e38332972f6c9191b42209189003d3a9f9b42f0c9bef4",
+        "size": 100
+      },
+      {
+        "file": "execution_manifest.json",
+        "sha256": "d78d2a7d9b2c330d69b898a93b784da6c370d3bb39e9f37a90822ae18fb5d137",
+        "size": 1789
+      },
+      {
+        "file": "experiment.py.txt",
+        "sha256": "c3d6dbc5acb27a0d95f7e9ba01462ca8fe79b2853da25fecc9759c501315a730",
+        "size": 13197
+      },
+      {
+        "file": "experiment_config.json",
+        "sha256": "c05f5aff7d6aa65a9ca568d9949ff39796892cfff6557a63caad47ea70d6da4c",
+        "size": 8396
+      },
+      {
+        "file": "fit_diagnostics.json",
+        "sha256": "c5e4bf81f4afe1cc0a411d1615d32d85bfe19bcc9f2fdf40980ea576d422b340",
+        "size": 61
+      },
+      {
+        "file": "indices.json",
+        "sha256": "16f73b21ce98cf146239c67f642b776cc2d4351ac9a91f5c91dcc1a6cc5f29c7",
+        "size": 148
+      },
+      {
+        "file": "metrics.json",
+        "sha256": "3830523f5652bf150046b5b628cb00333cc1750b163409f0166f89fbb6ac2b9d",
+        "size": 160
+      },
+      {
+        "file": "predictions.csv",
+        "sha256": "f636132ea9944f375888bd41a488d6ebca3c36bb7135051cef057d8469d3f8f1",
+        "size": 290
+      },
+      {
+        "file": "resource_usage.json",
+        "sha256": "fbb5bb56d4219b5b83dd4e2660a6851836f186ed94e8f3c50c8a470ae1ba79e3",
+        "size": 157
+      }
+    ]
+  },
+  {
+    "group": "agents",
+    "id": "0db17b36-b4c8-4740-a798-d566dd30203c",
+    "status": "completed",
+    "plan_id": "51df1b83-2e81-4a59-a72c-d8423a587d1f",
+    "vote_id": "c8b20d59-34b1-41af-8c25-d5e01618235a",
+    "fingerprint": "baa28ebe15709dab02f3425e4dbbd4f85b8f9a225375f66d373865f421ba76b1",
+    "seed": 42,
+    "algorithm": "kmeans",
+    "task": "clustering",
+    "operation": null,
+    "duration_s": 1.423223,
+    "started": "2026-12-23 05:11:37.535706",
+    "ended": "2026-12-23 05:11:38.958929",
+    "metrics": {
+      "silhouette": {
+        "value": 0.5710622083282945,
+        "status": "measured",
+        "folds": [
+          0.5710622083282945
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "full",
+        "definition": "Euclidean, noise counts as a cluster"
+      }
+    },
+    "path": "artifacts/agents/0db17b36-b4c8-4740-a798-d566dd30203c",
+    "files": [
+      {
+        "file": "execution.log",
+        "sha256": "c4f791e1d3c851211c5e38332972f6c9191b42209189003d3a9f9b42f0c9bef4",
+        "size": 100
+      },
+      {
+        "file": "execution_manifest.json",
+        "sha256": "8dd28e5c3676501fb2e813c1161e94a8e94c79df860d8b9f03b58731a65f3835",
+        "size": 1341
+      },
+      {
+        "file": "experiment.py.txt",
+        "sha256": "728d9416984d267ee3dcbab28b396651f1c0e853a1150d391477574a6b193e3a",
+        "size": 13197
+      },
+      {
+        "file": "experiment_config.json",
+        "sha256": "4bb49ad98e95a1d680b27365d62a9c664ffe8b41fde5c7bf536f80c62d6c180b",
+        "size": 8109
+      },
+      {
+        "file": "fit_diagnostics.json",
+        "sha256": "c2f5a7d2c497a6bbcf2907c810022613ee2bf1f9d2ff21bc93694790e96baf99",
+        "size": 65
+      },
+      {
+        "file": "indices.json",
+        "sha256": "6a1ec2fefc0410e5ba64f92f6490e9c8e3fc0413c4fb4a0819009645315fefd7",
+        "size": 269
+      },
+      {
+        "file": "metrics.json",
+        "sha256": "4b2b81b0a915384c1bd8d6ea916371b8b47f35fd2c1d6ae91323982c3d721f68",
+        "size": 196
+      },
+      {
+        "file": "predictions.csv",
+        "sha256": "2811da50c7b598c8daffb018866a7650817329feeb3be903d61d36cc7a1314db",
+        "size": 918
+      },
+      {
+        "file": "resource_usage.json",
+        "sha256": "86bc8d14881bc4ca82f877c8a415c906208c2d7da6ebe025307ab903306cb4a3",
+        "size": 165
+      }
+    ]
+  },
+  {
+    "group": "agents",
+    "id": "7099d46d-3e3b-405b-9e18-4e9e9c8c6790",
+    "status": "completed",
+    "plan_id": "2011a683-adc2-4119-ac6e-8d1ef1b6b4d7",
+    "vote_id": "79d25ceb-b551-4341-8e95-10f0fff137a9",
+    "fingerprint": "ff1d967f79ff6fe6e245c017f966a09b0b8e9c467f149e5bc40514e723069764",
+    "seed": 42,
+    "algorithm": "kmeans",
+    "task": "clustering",
+    "operation": "validation control",
+    "duration_s": 1.41927,
+    "started": "2026-12-23 05:11:39.681475",
+    "ended": "2026-12-23 05:11:41.100745",
+    "metrics": {
+      "silhouette": {
+        "value": 0.7352862874872138,
+        "status": "measured",
+        "folds": [
+          0.7352862874872138
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "validation",
+        "definition": "Euclidean, noise counts as a cluster"
+      }
+    },
+    "path": "artifacts/agents/7099d46d-3e3b-405b-9e18-4e9e9c8c6790",
+    "files": [
+      {
+        "file": "execution.log",
+        "sha256": "c4f791e1d3c851211c5e38332972f6c9191b42209189003d3a9f9b42f0c9bef4",
+        "size": 100
+      },
+      {
+        "file": "execution_manifest.json",
+        "sha256": "f16022df6a180f56c64317c7bd661fd195ca802beed2dd84c0011dfda89a7426",
+        "size": 1383
+      },
+      {
+        "file": "experiment.py.txt",
+        "sha256": "e62c647ad35eca24ef716226f84ea222776d4f227f60b586fcd6865abf0764e4",
+        "size": 13211
+      },
+      {
+        "file": "experiment_config.json",
+        "sha256": "cc1c7147ee9f84013cf15639ed159fb48cb7b6d1ccd5102035b4d668641c43eb",
+        "size": 8508
+      },
+      {
+        "file": "fit_diagnostics.json",
+        "sha256": "d42e36aac588af888b3b0e7358f96a708e8a6d65df5df375564fc6258783a923",
+        "size": 65
+      },
+      {
+        "file": "indices.json",
+        "sha256": "3adb3da12518c256f9b695425ad1bea30812c172501414add81833f81535db81",
+        "size": 220
+      },
+      {
+        "file": "metrics.json",
+        "sha256": "7f80639b5985ce319691679fa46cfe8cef92478e4d46bcbe21d5557037677a5e",
+        "size": 202
+      },
+      {
+        "file": "predictions.csv",
+        "sha256": "a9b6abf1a25c6807bae555b58bd697a36bdc98b3c70b914fab80dfeff678c30c",
+        "size": 188
+      },
+      {
+        "file": "resource_usage.json",
+        "sha256": "8586343ebf8c5790d23aec02bca4d96624e6977335ce42c82a463f2e0d9e2371",
+        "size": 153
+      }
+    ]
+  },
+  {
+    "group": "agents",
+    "id": "6f1b7938-dc41-4035-b052-06a35a0084e8",
+    "status": "completed",
+    "plan_id": "4e6ce388-b303-4f34-852e-db3a6df41559",
+    "vote_id": "3c079fd4-005a-4d9d-83d8-275e00a418ea",
+    "fingerprint": "b1dd74b6ea1083a3d9545d06795e99a8f2070d133c80d6bea147a18726fb7108",
+    "seed": 42,
+    "algorithm": "kmeans",
+    "task": "clustering",
+    "operation": "candidate 1",
+    "duration_s": 1.530292,
+    "started": "2026-12-23 05:11:41.880462",
+    "ended": "2026-12-23 05:11:43.410754",
+    "metrics": {
+      "silhouette": {
+        "value": 0.44333705541463336,
+        "status": "measured",
+        "folds": [
+          0.44333705541463336
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "validation",
+        "definition": "Euclidean, noise counts as a cluster"
+      }
+    },
+    "path": "artifacts/agents/6f1b7938-dc41-4035-b052-06a35a0084e8",
+    "files": [
+      {
+        "file": "execution.log",
+        "sha256": "c4f791e1d3c851211c5e38332972f6c9191b42209189003d3a9f9b42f0c9bef4",
+        "size": 100
+      },
+      {
+        "file": "execution_manifest.json",
+        "sha256": "7ba237cca6683a7c36e21779521e1a54304fd77937c438c4bc7debb36127eecc",
+        "size": 1384
+      },
+      {
+        "file": "experiment.py.txt",
+        "sha256": "e9d42387c8f8f0bb80fb6e303120fd20dea1b213408289eb9087ec540171d340",
+        "size": 13211
+      },
+      {
+        "file": "experiment_config.json",
+        "sha256": "91d896c1990c428645d8cbc43fc01e94422a69df199a92f236c3ebbf31752aeb",
+        "size": 8669
+      },
+      {
+        "file": "fit_diagnostics.json",
+        "sha256": "d42e36aac588af888b3b0e7358f96a708e8a6d65df5df375564fc6258783a923",
+        "size": 65
+      },
+      {
+        "file": "indices.json",
+        "sha256": "3adb3da12518c256f9b695425ad1bea30812c172501414add81833f81535db81",
+        "size": 220
+      },
+      {
+        "file": "metrics.json",
+        "sha256": "39ace082821a14a266226d5ca8cf19762d03f2db029e4e2f8074cd7e8bb4df02",
+        "size": 204
+      },
+      {
+        "file": "predictions.csv",
+        "sha256": "fb13a1947ecf4e64e26a02566071d7bddb00811fb50de025e619b9ede226d9fe",
+        "size": 188
+      },
+      {
+        "file": "resource_usage.json",
+        "sha256": "549922d1671a3264e82e975b9cdc1c999b53bdfd77b68a01248ea1ee267c5462",
+        "size": 153
+      }
+    ]
+  },
+  {
+    "group": "agents",
+    "id": "fec8e8db-d160-45ce-95e5-4054875cc05a",
+    "status": "completed",
+    "plan_id": "08f9b420-af1c-4509-8859-034c9036356b",
+    "vote_id": "0688f20a-0bc4-4818-a609-8c4e0456bcdd",
+    "fingerprint": "8ad7afc9950d318ec63f5ed4a1e64a2e890eb3de08b6196d2a56132bd0da4ee7",
+    "seed": 42,
+    "algorithm": "kmeans",
+    "task": "clustering",
+    "operation": "final evaluation",
+    "duration_s": 1.441969,
+    "started": "2026-12-23 05:11:43.653655",
+    "ended": "2026-12-23 05:11:45.095624",
+    "metrics": {
+      "silhouette": {
+        "value": 0.4573070880901516,
+        "status": "measured",
+        "folds": [
+          0.4573070880901516
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "final (previous benchmark)",
+        "definition": "Euclidean, noise counts as a cluster"
+      }
+    },
+    "path": "artifacts/agents/fec8e8db-d160-45ce-95e5-4054875cc05a",
+    "files": [
+      {
+        "file": "execution.log",
+        "sha256": "c4f791e1d3c851211c5e38332972f6c9191b42209189003d3a9f9b42f0c9bef4",
+        "size": 100
+      },
+      {
+        "file": "execution_manifest.json",
+        "sha256": "9898f5b43b6d41b1ac22c6e7ea26e77a1ea4710f46de1a8271f67d751cccbbd4",
+        "size": 1386
+      },
+      {
+        "file": "experiment.py.txt",
+        "sha256": "b96b3d329b3434ed75d3be995444208e6073ff9e3962978fc35dccd72d9a08bc",
+        "size": 13211
+      },
+      {
+        "file": "experiment_config.json",
+        "sha256": "f36628786fd41b9e3263112f1a5ba370baffe83f921ee7855d4c650baf02fc7f",
+        "size": 8544
+      },
+      {
+        "file": "fit_diagnostics.json",
+        "sha256": "93b8e12730d9593462e3768b321bcdf886083d40fd40dab57ea6967ed343c14b",
+        "size": 65
+      },
+      {
+        "file": "indices.json",
+        "sha256": "17f754281fa1e7e4a230a084ee74128445557811f0ed96093a8da4130183ceba",
+        "size": 268
+      },
+      {
+        "file": "metrics.json",
+        "sha256": "bd41f5204b39334d1ff941e68841333879be0a157c64e855a36781f2cfe0cc87",
+        "size": 218
+      },
+      {
+        "file": "predictions.csv",
+        "sha256": "853ac18ffa8d59665e74cf7ad050c2173cd105b70ef6441e965c317d60d80cef",
+        "size": 222
+      },
+      {
+        "file": "resource_usage.json",
+        "sha256": "97e7387c8593e60dcb901d4a7f1d69f5170da7d36c8cec9ae38cd9c831495ef6",
+        "size": 155
+      }
+    ]
+  },
+  {
+    "group": "browser",
+    "id": "00998fd5-0d6a-44d1-897d-66fe2fc77cfa",
+    "status": "failed",
+    "plan_id": "3a90fb5c-8ed0-4e01-b358-26dc4b833c30",
+    "vote_id": "7b1a36c4-6771-4823-be03-36dc9e81d17f",
+    "fingerprint": "82641bd6bad82669ec9fe179acad2b51e04c39a33597cd1fba9525bb3a8cd07c",
+    "seed": 42,
+    "algorithm": "knn",
+    "task": "classification",
+    "operation": "reproduction",
+    "duration_s": 1.980321,
+    "started": "2026-12-23 05:12:28.596842",
+    "ended": "2026-12-23 05:12:30.577163",
+    "metrics": {},
+    "path": "artifacts/browser/00998fd5-0d6a-44d1-897d-66fe2fc77cfa",
+    "files": [
+      {
+        "file": "execution.log",
+        "sha256": "881b3e7032218851be69dfaec35a86eb841ee2cb9d524675699e9913ad76dc49",
+        "size": 124
+      },
+      {
+        "file": "execution_manifest.json",
+        "sha256": "d0e6f2fdc7577eeb26f99c3001afe8b9eba681e53ce5f54abdea442b805bdfa0",
+        "size": 1054
+      },
+      {
+        "file": "experiment.py.txt",
+        "sha256": "5369a4c358d3a43c73c9ab04da89429e7e71736a85adaf7c02d749771c41ad19",
+        "size": 13197
+      },
+      {
+        "file": "experiment_config.json",
+        "sha256": "5a068a0d1696919ca94298331afa31997008d81b6adc761aef3e981cee1701e8",
+        "size": 8270
+      }
+    ]
+  },
+  {
+    "group": "browser",
+    "id": "e41744bf-aec1-4a53-9764-2cef20f1a89d",
+    "status": "completed",
+    "plan_id": "cbcf2564-b916-48e7-ae89-84f8dc6699cc",
+    "vote_id": "30f8cc97-8c36-4ee0-a768-3583a23b02bb",
+    "fingerprint": "335ccb4d87237038696aa24ec38ba2c8a5855e594817ba0330b8a9c93f32c384",
+    "seed": 42,
+    "algorithm": "knn",
+    "task": "classification",
+    "operation": "repair 1",
+    "duration_s": 1.449761,
+    "started": "2026-12-23 05:12:33.589883",
+    "ended": "2026-12-23 05:12:35.039644",
+    "metrics": {
+      "accuracy": {
+        "value": 1.0,
+        "status": "measured",
+        "folds": [
+          1.0
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "stratified",
+        "definition": "accuracy"
+      },
+      "balanced_accuracy": {
+        "value": 1.0,
+        "status": "measured",
+        "folds": [
+          1.0
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "stratified",
+        "definition": "balanced accuracy"
+      }
+    },
+    "path": "artifacts/browser/e41744bf-aec1-4a53-9764-2cef20f1a89d",
+    "files": [
+      {
+        "file": "classification_report.json",
+        "sha256": "c2e5a27d127d937b861889774a56e2248f0c921ea0e593df7e81cf940fbdf9cd",
+        "size": 291
+      },
+      {
+        "file": "confusion_matrix.json",
+        "sha256": "a9e99416a1c3cc943f86cd95417c311c99f795e67a3ba9dc6068692184a44eab",
+        "size": 13
+      },
+      {
+        "file": "execution.log",
+        "sha256": "c4f791e1d3c851211c5e38332972f6c9191b42209189003d3a9f9b42f0c9bef4",
+        "size": 100
+      },
+      {
+        "file": "execution_manifest.json",
+        "sha256": "4ce4b49b75c8de31a99b325862ea4b0ef94357141181be596b505f3cbbdbe207",
+        "size": 1895
+      },
+      {
+        "file": "experiment.py.txt",
+        "sha256": "26950e0498fee3badcb57f9f2c28c3bf5ebb9330012bdbb085fe19e5ff318dfd",
+        "size": 13197
+      },
+      {
+        "file": "experiment_config.json",
+        "sha256": "5adf2ca482025dcfa64f3dd377ab52148378370d5135befe74768afd5d059519",
+        "size": 8345
+      },
+      {
+        "file": "fit_diagnostics.json",
+        "sha256": "6a4be5dbf3b1c23b9d3254eabad4fcd275bcc84b10b48226f540c7394e196b09",
+        "size": 66
+      },
+      {
+        "file": "indices.json",
+        "sha256": "67ef72c8b04fc46f794392b490bf1870cb94f30ed242fe810110c6e40db2e17a",
+        "size": 148
+      },
+      {
+        "file": "metrics.json",
+        "sha256": "8096c7da2032e4684ec8db24d71ac1fda75b30fe519e16fc07c7abbbee660af3",
+        "size": 301
+      },
+      {
+        "file": "pr.json",
+        "sha256": "d4c54bc3fdb5ed3a9d28846f3254814040d145f9d5ccdcc043f22a9303d38e35",
+        "size": 77
+      },
+      {
+        "file": "predictions.csv",
+        "sha256": "85f7259bf9e55936d99b8f9a3ef21c39e8ceeb2ad82f4c3d4297a1201531a5b1",
+        "size": 158
+      },
+      {
+        "file": "resource_usage.json",
+        "sha256": "3b0c209e54ff3577abc17a4811618e85d9386c4e9688c273ea6c13e0559c7654",
+        "size": 166
+      },
+      {
+        "file": "roc.json",
+        "sha256": "6295db2c7b448fd639c41d87a3a2c7617cd802f7e99c8cf9734d949d1766814c",
+        "size": 66
+      }
+    ]
+  },
+  {
+    "group": "browser",
+    "id": "e8097bf7-66ec-43e7-8632-b58dfbb76405",
+    "status": "completed",
+    "plan_id": "5ab41afc-9bc6-4ed4-aed6-89538266b4d1",
+    "vote_id": "47aa4b0b-86e0-4d9b-b072-cb9c54671c6d",
+    "fingerprint": "e8375cb3868308f48933a45ccde08c197c40b5e90e9032783fa0b100aa11f0a8",
+    "seed": 42,
+    "algorithm": "knn",
+    "task": "classification",
+    "operation": "validation control",
+    "duration_s": 1.515584,
+    "started": "2026-12-23 05:12:40.062227",
+    "ended": "2026-12-23 05:12:41.577811",
+    "metrics": {
+      "accuracy": {
+        "value": 0.8571428571428571,
+        "status": "measured",
+        "folds": [
+          0.8571428571428571
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "validation",
+        "definition": "accuracy"
+      },
+      "balanced_accuracy": {
+        "value": 0.9,
+        "status": "measured",
+        "folds": [
+          0.9
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "validation",
+        "definition": "balanced accuracy"
+      }
+    },
+    "path": "artifacts/browser/e8097bf7-66ec-43e7-8632-b58dfbb76405",
+    "files": [
+      {
+        "file": "classification_report.json",
+        "sha256": "551e9430f919792ba65486282d42323d76ee6ac8c47fea4e52316a214c5724e5",
+        "size": 411
+      },
+      {
+        "file": "confusion_matrix.json",
+        "sha256": "60f22bf470f20d1504f21f3718a6703c4ab8de2bb3a2ceb446640a2bf6c99616",
+        "size": 13
+      },
+      {
+        "file": "execution.log",
+        "sha256": "c4f791e1d3c851211c5e38332972f6c9191b42209189003d3a9f9b42f0c9bef4",
+        "size": 100
+      },
+      {
+        "file": "execution_manifest.json",
+        "sha256": "db9e10ca36905b3deec5c14a878e9ddae36933eda0010a8b00e91ff6b8c84a57",
+        "size": 1992
+      },
+      {
+        "file": "experiment.py.txt",
+        "sha256": "52da98d05ec3bd0e8de62031dc0c9fbe8fb8ddb01aa3894bd02d989b7700811b",
+        "size": 13197
+      },
+      {
+        "file": "experiment_config.json",
+        "sha256": "16cfd214c749f12c266c5d7a81a0bd24ca9a0a4d3b69085cd0154d4402e911cc",
+        "size": 8703
+      },
+      {
+        "file": "fit_diagnostics.json",
+        "sha256": "2447f4e6904713e5634e30f97109d8c12d323232879ffa5d21a7f7b99cbd4c6c",
+        "size": 66
+      },
+      {
+        "file": "indices.json",
+        "sha256": "f103db57e31bf8880408291b61e9839f63ea31a2e7467a8015741abdeb15114b",
+        "size": 124
+      },
+      {
+        "file": "metrics.json",
+        "sha256": "4e6490aa4d17f251a62f13c978eeec9932a331f68271648ceffed77bda549954",
+        "size": 331
+      },
+      {
+        "file": "pr.json",
+        "sha256": "aa38fdc875c927cf859d0de0eb5a205bdad75bcf4f40f983e4bb57d66e2feb90",
+        "size": 91
+      },
+      {
+        "file": "predictions.csv",
+        "sha256": "55223065cf6a8f90c5053e6b0561f3b219fc5f6e3e38e38d385412de2a7cec28",
+        "size": 144
+      },
+      {
+        "file": "resource_usage.json",
+        "sha256": "13186cf2104fd5cefd67123a0e16433605a1bb8030039d7a40e9fc9066035634",
+        "size": 154
+      },
+      {
+        "file": "roc.json",
+        "sha256": "b021ef7bc83cf250e430f55303ebb26a9f6d616c8612f2754cf0160c8663426f",
+        "size": 41
+      }
+    ]
+  },
+  {
+    "group": "browser",
+    "id": "02d48737-6e26-4aeb-9f91-ed8ad3a2eb6a",
+    "status": "completed",
+    "plan_id": "a812257b-9c32-474c-aa3a-5d88f9369a20",
+    "vote_id": "5fcc4a6e-db60-421e-9338-4342cc837a92",
+    "fingerprint": "9363b7c57e8c272ab218d6fd64e86a6c09335cbf7e2c817bba913a00a1e73089",
+    "seed": 42,
+    "algorithm": "knn",
+    "task": "classification",
+    "operation": "candidate 1",
+    "duration_s": 1.428529,
+    "started": "2026-12-23 05:12:42.581431",
+    "ended": "2026-12-23 05:12:44.009960",
+    "metrics": {
+      "accuracy": {
+        "value": 0.8571428571428571,
+        "status": "measured",
+        "folds": [
+          0.8571428571428571
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "validation",
+        "definition": "accuracy"
+      },
+      "balanced_accuracy": {
+        "value": 0.9,
+        "status": "measured",
+        "folds": [
+          0.9
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "validation",
+        "definition": "balanced accuracy"
+      }
+    },
+    "path": "artifacts/browser/02d48737-6e26-4aeb-9f91-ed8ad3a2eb6a",
+    "files": [
+      {
+        "file": "classification_report.json",
+        "sha256": "551e9430f919792ba65486282d42323d76ee6ac8c47fea4e52316a214c5724e5",
+        "size": 411
+      },
+      {
+        "file": "confusion_matrix.json",
+        "sha256": "60f22bf470f20d1504f21f3718a6703c4ab8de2bb3a2ceb446640a2bf6c99616",
+        "size": 13
+      },
+      {
+        "file": "execution.log",
+        "sha256": "c4f791e1d3c851211c5e38332972f6c9191b42209189003d3a9f9b42f0c9bef4",
+        "size": 100
+      },
+      {
+        "file": "execution_manifest.json",
+        "sha256": "06a19ac590b46bdac7f91d185357d15a333060180847ec31a4c80ff4024adb71",
+        "size": 1963
+      },
+      {
+        "file": "experiment.py.txt",
+        "sha256": "b1f4538f66814e8d38face62f209565fe8c2da1665c4c0134a3298db35d513d8",
+        "size": 13197
+      },
+      {
+        "file": "experiment_config.json",
+        "sha256": "3a911ca4e3644ed502c18471ff4b7137edec5a2919615fb7df09c2b7b98efc18",
+        "size": 8696
+      },
+      {
+        "file": "fit_diagnostics.json",
+        "sha256": "2447f4e6904713e5634e30f97109d8c12d323232879ffa5d21a7f7b99cbd4c6c",
+        "size": 66
+      },
+      {
+        "file": "indices.json",
+        "sha256": "f103db57e31bf8880408291b61e9839f63ea31a2e7467a8015741abdeb15114b",
+        "size": 124
+      },
+      {
+        "file": "metrics.json",
+        "sha256": "4e6490aa4d17f251a62f13c978eeec9932a331f68271648ceffed77bda549954",
+        "size": 331
+      },
+      {
+        "file": "pr.json",
+        "sha256": "dd572ba56402d3ca2819a98554c4df53228c3dda8d140c77e223f92d0e3ae865",
+        "size": 61
+      },
+      {
+        "file": "predictions.csv",
+        "sha256": "3102d5dd2955b438c439b1fee2e41838ea940541564291f465c1559a33e9a43f",
+        "size": 144
+      },
+      {
+        "file": "resource_usage.json",
+        "sha256": "03fe3828e0d661e7d89a4a5b2e8bd71e66d52cb674ee30ba1cab336e7c562e7f",
+        "size": 165
+      },
+      {
+        "file": "roc.json",
+        "sha256": "41249932b102b8fa07db101a8ba06b25aa93612f5eeaaa34e7a73afd67683e3d",
+        "size": 31
+      }
+    ]
+  },
+  {
+    "group": "browser",
+    "id": "06605366-cbc0-4692-bed5-11b0822b4a75",
+    "status": "completed",
+    "plan_id": "627c451e-bf84-41a7-a166-f4a158a47a49",
+    "vote_id": "3402e922-85f1-487d-9d86-84239c5bf283",
+    "fingerprint": "871a280a3da5cf551e837d6dee9eac3e2f642b596d09cbd3042b5fec7aad73cf",
+    "seed": 42,
+    "algorithm": "knn",
+    "task": "classification",
+    "operation": "candidate 2",
+    "duration_s": 1.439078,
+    "started": "2026-12-23 05:12:45.205468",
+    "ended": "2026-12-23 05:12:46.644546",
+    "metrics": {
+      "accuracy": {
+        "value": 0.8571428571428571,
+        "status": "measured",
+        "folds": [
+          0.8571428571428571
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "validation",
+        "definition": "accuracy"
+      },
+      "balanced_accuracy": {
+        "value": 0.9,
+        "status": "measured",
+        "folds": [
+          0.9
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "validation",
+        "definition": "balanced accuracy"
+      }
+    },
+    "path": "artifacts/browser/06605366-cbc0-4692-bed5-11b0822b4a75",
+    "files": [
+      {
+        "file": "classification_report.json",
+        "sha256": "551e9430f919792ba65486282d42323d76ee6ac8c47fea4e52316a214c5724e5",
+        "size": 411
+      },
+      {
+        "file": "confusion_matrix.json",
+        "sha256": "60f22bf470f20d1504f21f3718a6703c4ab8de2bb3a2ceb446640a2bf6c99616",
+        "size": 13
+      },
+      {
+        "file": "execution.log",
+        "sha256": "c4f791e1d3c851211c5e38332972f6c9191b42209189003d3a9f9b42f0c9bef4",
+        "size": 100
+      },
+      {
+        "file": "execution_manifest.json",
+        "sha256": "64bcc7ef95a1d878c0c42a3fe9a169a88b1cf30a4b7b6c1582cdee0b2ac4be0d",
+        "size": 1984
+      },
+      {
+        "file": "experiment.py.txt",
+        "sha256": "76dfb28660dea405329fb0887bd87c77423821e7b9abf9cc395d1a01bdbb2381",
+        "size": 13197
+      },
+      {
+        "file": "experiment_config.json",
+        "sha256": "b5e6fa6e3bf560edb86cb4228727d46c577b4b44e30a7b4056ee759a9ad69746",
+        "size": 8696
+      },
+      {
+        "file": "fit_diagnostics.json",
+        "sha256": "2447f4e6904713e5634e30f97109d8c12d323232879ffa5d21a7f7b99cbd4c6c",
+        "size": 66
+      },
+      {
+        "file": "indices.json",
+        "sha256": "f103db57e31bf8880408291b61e9839f63ea31a2e7467a8015741abdeb15114b",
+        "size": 124
+      },
+      {
+        "file": "metrics.json",
+        "sha256": "4e6490aa4d17f251a62f13c978eeec9932a331f68271648ceffed77bda549954",
+        "size": 331
+      },
+      {
+        "file": "pr.json",
+        "sha256": "c1659c7935545997aecd88cdff9db32e840adb1b0f69f2827e8dd0b6e0d13f72",
+        "size": 71
+      },
+      {
+        "file": "predictions.csv",
+        "sha256": "7883ccf66fb5325dc039819e67cb4cb804a72117cdcf779a8c4bfb19bb16f9a5",
+        "size": 204
+      },
+      {
+        "file": "resource_usage.json",
+        "sha256": "2661452e826040926ca4295a5d5f8c767b71d6b985fddc756fc9a7571a22586c",
+        "size": 166
+      },
+      {
+        "file": "roc.json",
+        "sha256": "19ec0d7f50d389118f998f363a6b8989e1377f1e9b036ddae215a2490b8a24bf",
+        "size": 41
+      }
+    ]
+  },
+  {
+    "group": "browser",
+    "id": "48b13ec2-bdea-4fcf-9ddb-49cef90ef1b0",
+    "status": "completed",
+    "plan_id": "07af80d7-3cbd-4e9f-b5e0-8a0882e9583e",
+    "vote_id": "ef2d7157-9863-40c6-88f2-2213a6837683",
+    "fingerprint": "9f7993060bd645618e0cf42a9bdfe9a78214e4d73ea5afbe5bd05bc89298787e",
+    "seed": 42,
+    "algorithm": "knn",
+    "task": "classification",
+    "operation": "candidate 3",
+    "duration_s": 1.439464,
+    "started": "2026-12-23 05:12:47.654207",
+    "ended": "2026-12-23 05:12:49.093671",
+    "metrics": {
+      "accuracy": {
+        "value": 0.8571428571428571,
+        "status": "measured",
+        "folds": [
+          0.8571428571428571
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "validation",
+        "definition": "accuracy"
+      },
+      "balanced_accuracy": {
+        "value": 0.9,
+        "status": "measured",
+        "folds": [
+          0.9
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "validation",
+        "definition": "balanced accuracy"
+      }
+    },
+    "path": "artifacts/browser/48b13ec2-bdea-4fcf-9ddb-49cef90ef1b0",
+    "files": [
+      {
+        "file": "classification_report.json",
+        "sha256": "551e9430f919792ba65486282d42323d76ee6ac8c47fea4e52316a214c5724e5",
+        "size": 411
+      },
+      {
+        "file": "confusion_matrix.json",
+        "sha256": "60f22bf470f20d1504f21f3718a6703c4ab8de2bb3a2ceb446640a2bf6c99616",
+        "size": 13
+      },
+      {
+        "file": "execution.log",
+        "sha256": "c4f791e1d3c851211c5e38332972f6c9191b42209189003d3a9f9b42f0c9bef4",
+        "size": 100
+      },
+      {
+        "file": "execution_manifest.json",
+        "sha256": "4e2698eafd063eb5231d08df6764104f2cd8f9bb5b07f93755ab8e401377ada8",
+        "size": 2002
+      },
+      {
+        "file": "experiment.py.txt",
+        "sha256": "88286ed92f3292895fc15ac48edd847aa8a9805d11360fb78c1422f0888f0aab",
+        "size": 13197
+      },
+      {
+        "file": "experiment_config.json",
+        "sha256": "eb3604c6115e73e41ead2258f48385976ed724e09ec11742459068a2b637ae0e",
+        "size": 8696
+      },
+      {
+        "file": "fit_diagnostics.json",
+        "sha256": "2447f4e6904713e5634e30f97109d8c12d323232879ffa5d21a7f7b99cbd4c6c",
+        "size": 66
+      },
+      {
+        "file": "indices.json",
+        "sha256": "f103db57e31bf8880408291b61e9839f63ea31a2e7467a8015741abdeb15114b",
+        "size": 124
+      },
+      {
+        "file": "metrics.json",
+        "sha256": "4e6490aa4d17f251a62f13c978eeec9932a331f68271648ceffed77bda549954",
+        "size": 331
+      },
+      {
+        "file": "pr.json",
+        "sha256": "2740e4b6617cd54f6606119b71177b46f4e91496152daa5932a04e01970cb097",
+        "size": 91
+      },
+      {
+        "file": "predictions.csv",
+        "sha256": "ee6feac9adb064fa89937d7df197b11128d49b5c5faf8b4b3cc15ad5e985544a",
+        "size": 252
+      },
+      {
+        "file": "resource_usage.json",
+        "sha256": "8e167ccdefc234555c67ace8ca2a4e2ae2d285225044cd5fe9d98b616f16677b",
+        "size": 154
+      },
+      {
+        "file": "roc.json",
+        "sha256": "797e080c44d6bacab53af2007a16afc861abf8fbd8cfffe7e1ff945b12318a1f",
+        "size": 51
+      }
+    ]
+  },
+  {
+    "group": "browser",
+    "id": "3377d33d-bdd7-407e-9b7c-633f782f1133",
+    "status": "completed",
+    "plan_id": "a94f41f2-af6e-4a2b-8714-7d130478399a",
+    "vote_id": "22f0e164-43df-407e-a7a1-0a3c72d0b57e",
+    "fingerprint": "95f916e4f8024de9eeebff337e4a54fd4b77d955141ed620a2ac866b55817163",
+    "seed": 42,
+    "algorithm": "knn",
+    "task": "classification",
+    "operation": "final evaluation",
+    "duration_s": 1.705967,
+    "started": "2026-12-23 05:12:53.117961",
+    "ended": "2026-12-23 05:12:54.823928",
+    "metrics": {
+      "accuracy": {
+        "value": 0.875,
+        "status": "measured",
+        "folds": [
+          0.875
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "final (previous benchmark)",
+        "definition": "accuracy"
+      },
+      "balanced_accuracy": {
+        "value": 0.9166666666666667,
+        "status": "measured",
+        "folds": [
+          0.9166666666666667
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "final (previous benchmark)",
+        "definition": "balanced accuracy"
+      }
+    },
+    "path": "artifacts/browser/3377d33d-bdd7-407e-9b7c-633f782f1133",
+    "files": [
+      {
+        "file": "classification_report.json",
+        "sha256": "418ce575f41cf864c44bb7173ab727ec0eebd0524a1a7071831a83122789e6c6",
+        "size": 415
+      },
+      {
+        "file": "confusion_matrix.json",
+        "sha256": "e6fbec530495723df417d8e07020956e110979e5e67811e25b1421571545e249",
+        "size": 13
+      },
+      {
+        "file": "execution.log",
+        "sha256": "c4f791e1d3c851211c5e38332972f6c9191b42209189003d3a9f9b42f0c9bef4",
+        "size": 100
+      },
+      {
+        "file": "execution_manifest.json",
+        "sha256": "3f8018cf0a7b11ff6dcbd167d43c274791b3ecea57baf7077a6da248d402bc4f",
+        "size": 1989
+      },
+      {
+        "file": "experiment.py.txt",
+        "sha256": "cfaca6a4e764083e749f6758e6f6e720b319b1140cc1e2fb5af6d4eeac4bf1ff",
+        "size": 13197
+      },
+      {
+        "file": "experiment_config.json",
+        "sha256": "bb71aedadf63d56e76768583f61e20bff920a6aacf89af551ebd69bf0e8a13df",
+        "size": 8546
+      },
+      {
+        "file": "fit_diagnostics.json",
+        "sha256": "6a4be5dbf3b1c23b9d3254eabad4fcd275bcc84b10b48226f540c7394e196b09",
+        "size": 66
+      },
+      {
+        "file": "indices.json",
+        "sha256": "67ef72c8b04fc46f794392b490bf1870cb94f30ed242fe810110c6e40db2e17a",
+        "size": 148
+      },
+      {
+        "file": "metrics.json",
+        "sha256": "3318dde040d11523e61e0766e4a994621c459f4e5a5d9050e96cd7cd6d4b1e18",
+        "size": 367
+      },
+      {
+        "file": "pr.json",
+        "sha256": "ddfdbc77453c951f45f5c0802d99c439cdb3f38a6398d33ea49deb6b79a93739",
+        "size": 57
+      },
+      {
+        "file": "predictions.csv",
+        "sha256": "c6f9eb58576e1924dff602e7d5c4e3812f2f89bbed393f9227c9c00603f9e83d",
+        "size": 188
+      },
+      {
+        "file": "resource_usage.json",
+        "sha256": "ae4a046ae4c2f1c670e05d3f0dc7d3b39f9dfc16e1fd0d4ee8c7923765137dcd",
+        "size": 165
+      },
+      {
+        "file": "roc.json",
+        "sha256": "12957bf256b3a5eae7fe320a0a391212a968b64780b62bd42dc2f452af66f147",
+        "size": 57
+      }
+    ]
+  },
+  {
+    "group": "cancellation",
+    "id": "78ac7370-2bbc-4977-b6db-4a0ef1726401",
+    "status": "completed",
+    "plan_id": "984acc13-cce7-44ca-a615-4039e7273c59",
+    "vote_id": "c6408d59-6b2f-4a1a-9125-f0773d7a7579",
+    "fingerprint": "c4684fdff2aea2e6a33a6462942d100c607e37e5e65abfaf96b0518bb3357fd4",
+    "seed": 42,
+    "algorithm": "kmeans",
+    "task": "clustering",
+    "operation": "validation control",
+    "duration_s": 1.648437,
+    "started": "2026-12-23 05:13:25.833976",
+    "ended": "2026-12-23 05:13:27.482413",
+    "metrics": {
+      "silhouette": {
+        "value": 0.24401634598915029,
+        "status": "measured",
+        "folds": [
+          0.24401634598915029
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "validation",
+        "definition": "Euclidean, noise counts as a cluster"
+      }
+    },
+    "path": "cancellation/runs/0",
+    "files": [
+      {
+        "file": "execution.log",
+        "sha256": "c4f791e1d3c851211c5e38332972f6c9191b42209189003d3a9f9b42f0c9bef4",
+        "size": 100
+      },
+      {
+        "file": "execution_manifest.json",
+        "sha256": "b4d6c4cf8e9f7841c9f77028a1d9cac1efa6c8aed338aa9437e38bd15de74124",
+        "size": 1389
+      },
+      {
+        "file": "experiment.py.txt",
+        "sha256": "8eba87f2105d8d2eeeecdaab550fddda9334113f04abf8b5aba3ee422cf0fa99",
+        "size": 13211
+      },
+      {
+        "file": "experiment_config.json",
+        "sha256": "cebcebddd27422441e1f8b128b180b8a311015cbb1b04fa7cd18b9764b61b5d0",
+        "size": 17083
+      },
+      {
+        "file": "fit_diagnostics.json",
+        "sha256": "35320070a7c478d62a242f4a70b8751ca03681fcea72e4bd6e7bdd2120f9a307",
+        "size": 124
+      },
+      {
+        "file": "indices.json",
+        "sha256": "e178aacb3f76fc7bba98fa58e5e45b54f14fbccf44e2b01cea7576a23460082f",
+        "size": 496
+      },
+      {
+        "file": "metrics.json",
+        "sha256": "66f0f3babba0b75fc9850d1d82b1ead6792504d42bfc57e761c2db5240f1232e",
+        "size": 204
+      },
+      {
+        "file": "predictions.csv",
+        "sha256": "85d92ff8bdea4a7448fa21e466afcacb983e6d1086124b5cc6d293a818762fc2",
+        "size": 343
+      },
+      {
+        "file": "resource_usage.json",
+        "sha256": "9db8f2754de22006f42ed70fdd1a2d44e41c4d58149ad163ace5e99223fbb4af",
+        "size": 165
+      }
+    ]
+  },
+  {
+    "group": "cancellation",
+    "id": "aa869f03-ba24-4d87-9a2a-f2819507976e",
+    "status": "completed",
+    "plan_id": "aa1c0f42-4ada-4504-a409-431185aee607",
+    "vote_id": "3850261d-f346-4f84-b884-b7dca6f411d2",
+    "fingerprint": "62581babe10ec3b4df42d37580d90a10c0df449a429d873c869e3259ea6c90f4",
+    "seed": 42,
+    "algorithm": "kmeans",
+    "task": "clustering",
+    "operation": "candidate 1",
+    "duration_s": 1.436844,
+    "started": "2026-12-23 05:13:27.739789",
+    "ended": "2026-12-23 05:13:29.176633",
+    "metrics": {
+      "silhouette": {
+        "value": 0.22011437293207375,
+        "status": "measured",
+        "folds": [
+          0.22011437293207375
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "validation",
+        "definition": "Euclidean, noise counts as a cluster"
+      }
+    },
+    "path": "cancellation/runs/1",
+    "files": [
+      {
+        "file": "execution.log",
+        "sha256": "c4f791e1d3c851211c5e38332972f6c9191b42209189003d3a9f9b42f0c9bef4",
+        "size": 100
+      },
+      {
+        "file": "execution_manifest.json",
+        "sha256": "35edda3b9f7c5dc59d394a97a663d1ac9170ba02f82549f3d97d7b1ba12e7121",
+        "size": 1388
+      },
+      {
+        "file": "experiment.py.txt",
+        "sha256": "95e896b00190976a78ccd858a7a65ae0690850fa93ee2864d236b721e1ff3c01",
+        "size": 13211
+      },
+      {
+        "file": "experiment_config.json",
+        "sha256": "285fada2bab8a37b7e4bcefd58cb1e50311cf9b4039c31f8d7e802ce52f04ee5",
+        "size": 17076
+      },
+      {
+        "file": "fit_diagnostics.json",
+        "sha256": "35320070a7c478d62a242f4a70b8751ca03681fcea72e4bd6e7bdd2120f9a307",
+        "size": 124
+      },
+      {
+        "file": "indices.json",
+        "sha256": "e178aacb3f76fc7bba98fa58e5e45b54f14fbccf44e2b01cea7576a23460082f",
+        "size": 496
+      },
+      {
+        "file": "metrics.json",
+        "sha256": "3a2f15fe1f03c68b4a1e6d555a4ee7c62b658e5fc096e5f2a6c5549341ccb3a7",
+        "size": 204
+      },
+      {
+        "file": "predictions.csv",
+        "sha256": "d7b7d08e1f33aff8351f26e415865810b0a6fba969a3ccc5174620008f34f84e",
+        "size": 343
+      },
+      {
+        "file": "resource_usage.json",
+        "sha256": "4572a4cb6e28a96fb8710f52a0171e4e0ab92b292b2eb3c42b3e1b05a788d671",
+        "size": 164
+      }
+    ]
+  },
+  {
+    "group": "objective",
+    "id": "0259a456-6e98-45c2-ad45-aefb32d91c6c",
+    "status": "completed",
+    "plan_id": "8f22b56f-7cde-436c-97e6-d0cb808003cb",
+    "vote_id": "bf6c0436-2299-4167-bc70-1e87a37bae5c",
+    "fingerprint": "91c84f910a256a9c39104268b141a083327d7fcb52d1aafb6aeeae8cdec4ecf5",
+    "seed": 42,
+    "algorithm": "kmeans",
+    "task": "clustering",
+    "operation": "reproduction",
+    "duration_s": 1.422549,
+    "started": "2026-12-23 05:13:14.281474",
+    "ended": "2026-12-23 05:13:15.704023",
+    "metrics": {
+      "silhouette": {
+        "value": 0.6810461692117464,
+        "status": "measured",
+        "folds": [
+          0.6810461692117464
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "full",
+        "definition": "Euclidean, noise counts as a cluster"
+      }
+    },
+    "path": "objective/runs/0",
+    "files": [
+      {
+        "file": "execution.log",
+        "sha256": "c4f791e1d3c851211c5e38332972f6c9191b42209189003d3a9f9b42f0c9bef4",
+        "size": 100
+      },
+      {
+        "file": "execution_manifest.json",
+        "sha256": "320b4013865d634a45524d4acdd568ebcd2892d6787bcd656e91f5e2935b5740",
+        "size": 1623
+      },
+      {
+        "file": "experiment.py.txt",
+        "sha256": "46e813ce76eeb7608f58ddeba94e3c70815f47b8dde11f1fc31fec1a72ab678f",
+        "size": 13197
+      },
+      {
+        "file": "experiment_config.json",
+        "sha256": "3b6bfc7de254f6e56d54bb050e8d02aa1cc7b30ac7ca18de46429794d6c0576c",
+        "size": 16732
+      },
+      {
+        "file": "fit_diagnostics.json",
+        "sha256": "7469f6197e201cd23066e8b7231a3ed4e80121beac86382cf0c787a750f25792",
+        "size": 74
+      },
+      {
+        "file": "indices.json",
+        "sha256": "c6ab2867a528766d1a64627261e932fb00b4a92943306950a25eca52b261787f",
+        "size": 529
+      },
+      {
+        "file": "metrics.json",
+        "sha256": "a0ce031ac4216b89deb1b8f4eda38bf24b481237a65eecd50357e2735ecde250",
+        "size": 196
+      },
+      {
+        "file": "predictions.csv",
+        "sha256": "cf26cc2c99532cbfcc11e6af984db2d1706219c808b91cfbcece1cbbbc1fbf61",
+        "size": 1588
+      },
+      {
+        "file": "resource_usage.json",
+        "sha256": "55906080ea62bdcac1c7f75bcb76db5831b7c4e13e41569663eab31e0bf08d85",
+        "size": 164
+      }
+    ]
+  },
+  {
+    "group": "interrupt",
+    "id": "4e316220-e5cc-4ad6-823c-e40b6f73d59a",
+    "status": "completed",
+    "plan_id": "651f2d6c-1dfe-4b03-88d2-a79924ba5aa5",
+    "vote_id": "ada5035a-0363-4c09-b58b-ccc0d6b2fb28",
+    "fingerprint": "73fdbab89b9ae5b9fe753339fcdc8cdfee648131ac52b3ae5a5b0cc6983dffc3",
+    "seed": 42,
+    "algorithm": "kmeans",
+    "task": "clustering",
+    "operation": "validation control",
+    "duration_s": 1.453133,
+    "started": "2026-12-23 05:15:26.931620",
+    "ended": "2026-12-23 05:15:28.384753",
+    "metrics": {
+      "silhouette": {
+        "value": 0.24401634598915029,
+        "status": "measured",
+        "folds": [
+          0.24401634598915029
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "validation",
+        "definition": "Euclidean, noise counts as a cluster"
+      }
+    },
+    "path": "interrupt/runs/0",
+    "files": [
+      {
+        "file": "execution.log",
+        "sha256": "c4f791e1d3c851211c5e38332972f6c9191b42209189003d3a9f9b42f0c9bef4",
+        "size": 100
+      },
+      {
+        "file": "execution_manifest.json",
+        "sha256": "c3361a16f467919f820e9d27bb2c80a1c46d8ef626bf11c1dcd5b0b2974a80ba",
+        "size": 1386
+      },
+      {
+        "file": "experiment.py.txt",
+        "sha256": "b1986c589cda9634d859561aac3c04d491b7085ed182c5a1132264868eb71c29",
+        "size": 13211
+      },
+      {
+        "file": "experiment_config.json",
+        "sha256": "ef628d3dcc67dec12ac46871c075eb05a189c677fe27131264665c38315a8395",
+        "size": 17083
+      },
+      {
+        "file": "fit_diagnostics.json",
+        "sha256": "35320070a7c478d62a242f4a70b8751ca03681fcea72e4bd6e7bdd2120f9a307",
+        "size": 124
+      },
+      {
+        "file": "indices.json",
+        "sha256": "e178aacb3f76fc7bba98fa58e5e45b54f14fbccf44e2b01cea7576a23460082f",
+        "size": 496
+      },
+      {
+        "file": "metrics.json",
+        "sha256": "66f0f3babba0b75fc9850d1d82b1ead6792504d42bfc57e761c2db5240f1232e",
+        "size": 204
+      },
+      {
+        "file": "predictions.csv",
+        "sha256": "85d92ff8bdea4a7448fa21e466afcacb983e6d1086124b5cc6d293a818762fc2",
+        "size": 343
+      },
+      {
+        "file": "resource_usage.json",
+        "sha256": "c194f65b12576e406b1c99aeb010a0e7c93cb2ef1cf27b4227b35106be8036cb",
+        "size": 162
+      }
+    ]
+  },
+  {
+    "group": "interrupt",
+    "id": "fbd29a11-bc54-420f-bc12-d467ad57c8a7",
+    "status": "cancelled",
+    "plan_id": "fe751295-ca1d-4ebf-a58f-108a76a9d324",
+    "vote_id": "122f4b3a-aae2-48ab-a8f4-1c9a02eaa560",
+    "fingerprint": "138e060848a867a1bb9b53877f7cd977cca6a5d30d4c5d42c7604285e4d355a4",
+    "seed": 42,
+    "algorithm": "kmeans",
+    "task": "clustering",
+    "operation": "candidate 1",
+    "duration_s": 1.131756,
+    "started": "2026-12-23 05:15:28.644968",
+    "ended": "2026-12-23 05:15:29.776724",
+    "metrics": {},
+    "path": "interrupt/runs/1",
+    "files": [
+      {
+        "file": "execution.log",
+        "sha256": "3df178bedfe053736a7c732a728605f08c110a3743f94377191fa81db5fa4c58",
+        "size": 22
+      },
+      {
+        "file": "execution_manifest.json",
+        "sha256": "7c432fd62d69abc257dc41172a8c85d31a43f94ea0f42a6f7f3697a937754693",
+        "size": 1058
+      }
+    ]
+  },
+  {
+    "group": "ranking",
+    "id": "82ece62e-567a-4a66-a6a5-2bff611ab78d",
+    "status": "completed",
+    "plan_id": "71951bb2-3add-4c16-9fe5-5987500322ee",
+    "vote_id": "fe06367a-13b5-4630-812d-4c436eca8be5",
+    "fingerprint": "bdd0abe5c6925832e6ea9b07eba5e64ff6a23cc3ff863e86774fd897a84fac4f",
+    "seed": 43,
+    "algorithm": "kmeans",
+    "task": "clustering",
+    "operation": null,
+    "duration_s": 1.424198,
+    "started": "2026-12-23 05:14:07.518518",
+    "ended": "2026-12-23 05:14:08.942716",
+    "metrics": {
+      "silhouette": {
+        "value": 0.6810461692117464,
+        "status": "measured",
+        "folds": [
+          0.6810461692117464
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "full",
+        "definition": "Euclidean, noise counts as a cluster"
+      }
+    },
+    "path": "ranking/runs/A-Iris-2-s43",
+    "files": [
+      {
+        "file": "execution.log",
+        "sha256": "c4f791e1d3c851211c5e38332972f6c9191b42209189003d3a9f9b42f0c9bef4",
+        "size": 100
+      },
+      {
+        "file": "execution_manifest.json",
+        "sha256": "b09361db2f4b07de8ceb1e122f5304edab935f771f5c35ced96c17e86be26129",
+        "size": 1688
+      },
+      {
+        "file": "experiment.py.txt",
+        "sha256": "bfc7a58502192cf490cb32df38899d5ac21435a862974cf543841fd67a8cb0db",
+        "size": 13197
+      },
+      {
+        "file": "experiment_config.json",
+        "sha256": "84d784343b3b8e876576f9096ade3dfd705cf9f1864a3174db5dcbfc29bf4eaa",
+        "size": 16886
+      },
+      {
+        "file": "fit_diagnostics.json",
+        "sha256": "7469f6197e201cd23066e8b7231a3ed4e80121beac86382cf0c787a750f25792",
+        "size": 74
+      },
+      {
+        "file": "indices.json",
+        "sha256": "c6ab2867a528766d1a64627261e932fb00b4a92943306950a25eca52b261787f",
+        "size": 529
+      },
+      {
+        "file": "metrics.json",
+        "sha256": "a0ce031ac4216b89deb1b8f4eda38bf24b481237a65eecd50357e2735ecde250",
+        "size": 196
+      },
+      {
+        "file": "predictions.csv",
+        "sha256": "f9868a803d86ab346f5a74aacce6588ac895e937c84f604323fe05f97dff8761",
+        "size": 1588
+      },
+      {
+        "file": "resource_usage.json",
+        "sha256": "52ecb93e09633773fe2cb9a33abc7016a96ac36ce3c9498e9cd80a0b71d39680",
+        "size": 155
+      }
+    ]
+  },
+  {
+    "group": "ranking",
+    "id": "9a4789b4-0cf2-4e32-8b29-3e562cbca25c",
+    "status": "completed",
+    "plan_id": "87348d2e-8e74-4d5f-99ff-c073b3221330",
+    "vote_id": "f8318537-8131-4b64-910d-67235ffe3104",
+    "fingerprint": "cde6f7ff9814a96850bcc779d1134f88541655341859164bc18a30a56c84f5af",
+    "seed": 43,
+    "algorithm": "kmeans",
+    "task": "clustering",
+    "operation": null,
+    "duration_s": 1.426727,
+    "started": "2026-12-23 05:14:09.071415",
+    "ended": "2026-12-23 05:14:10.498142",
+    "metrics": {
+      "silhouette": {
+        "value": 0.5528190123564097,
+        "status": "measured",
+        "folds": [
+          0.5528190123564097
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "full",
+        "definition": "Euclidean, noise counts as a cluster"
+      }
+    },
+    "path": "ranking/runs/A-Iris-3-s43",
+    "files": [
+      {
+        "file": "execution.log",
+        "sha256": "c4f791e1d3c851211c5e38332972f6c9191b42209189003d3a9f9b42f0c9bef4",
+        "size": 100
+      },
+      {
+        "file": "execution_manifest.json",
+        "sha256": "7595367683f68d0fa0959dfc327e07f728790825c2f7178a260959b8f6197c99",
+        "size": 1697
+      },
+      {
+        "file": "experiment.py.txt",
+        "sha256": "82cfafa95edcb582befd93441e2629cfc3abb85f87f7ba9b9f69da13eee25534",
+        "size": 13197
+      },
+      {
+        "file": "experiment_config.json",
+        "sha256": "a168ecc1e5652c5be12193bc7e6eec497718f0a962ee573396250f69ccd03fc9",
+        "size": 16506
+      },
+      {
+        "file": "fit_diagnostics.json",
+        "sha256": "7469f6197e201cd23066e8b7231a3ed4e80121beac86382cf0c787a750f25792",
+        "size": 74
+      },
+      {
+        "file": "indices.json",
+        "sha256": "c6ab2867a528766d1a64627261e932fb00b4a92943306950a25eca52b261787f",
+        "size": 529
+      },
+      {
+        "file": "metrics.json",
+        "sha256": "956321eb02af84951cd0ad28d36178830cf557c8009dc47b42d76234e3e3f654",
+        "size": 196
+      },
+      {
+        "file": "predictions.csv",
+        "sha256": "da36e992bba3b90d70f81bb0c646791cc910a9750e05784fa02118a3add27a7f",
+        "size": 1588
+      },
+      {
+        "file": "resource_usage.json",
+        "sha256": "8caa3a83cb5ba2aae041868106a1302a2c2fc38fb4695a1517a0067f826d82ba",
+        "size": 164
+      }
+    ]
+  },
+  {
+    "group": "ranking",
+    "id": "d30987f8-ab74-4f35-9065-d2f996f80fa6",
+    "status": "completed",
+    "plan_id": "aec7a8ec-1f5a-4b1c-b687-47b3c7d62d65",
+    "vote_id": "0551911c-4a68-4e6e-9fd6-ca20bd871132",
+    "fingerprint": "626127c25b34a6133039a847b52344cefbf25d6682a05de018a0876ae664b83e",
+    "seed": 43,
+    "algorithm": "kmeans",
+    "task": "clustering",
+    "operation": null,
+    "duration_s": 1.432338,
+    "started": "2026-12-23 05:14:10.624664",
+    "ended": "2026-12-23 05:14:12.057002",
+    "metrics": {
+      "silhouette": {
+        "value": 0.6568536504294317,
+        "status": "measured",
+        "folds": [
+          0.6568536504294317
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "full",
+        "definition": "Euclidean, noise counts as a cluster"
+      }
+    },
+    "path": "ranking/runs/A-Wine-2-s43",
+    "files": [
+      {
+        "file": "execution.log",
+        "sha256": "c4f791e1d3c851211c5e38332972f6c9191b42209189003d3a9f9b42f0c9bef4",
+        "size": 100
+      },
+      {
+        "file": "execution_manifest.json",
+        "sha256": "c8573bb838ea84fb6dc000d86e437acd26e181b210393556fb33c273d77c9354",
+        "size": 1464
+      },
+      {
+        "file": "experiment.py.txt",
+        "sha256": "25ac20e5a15bcf5d9840db900bc7118d8d2e4ff490645305982636a2c0795be8",
+        "size": 13197
+      },
+      {
+        "file": "experiment_config.json",
+        "sha256": "e6230c9af1dfe0a7270a56ff649482b8e345b3dc7e93095426fad6f44c6890d6",
+        "size": 16892
+      },
+      {
+        "file": "fit_diagnostics.json",
+        "sha256": "6c81b28da35fce8daedded64d4f1bb1e1a79a670cc692060bcc5e766714c26f9",
+        "size": 170
+      },
+      {
+        "file": "indices.json",
+        "sha256": "7ca14016ba517077ca68deabdb26a64c12c8362811c9ca268d607957bb13b058",
+        "size": 641
+      },
+      {
+        "file": "metrics.json",
+        "sha256": "8d3b03e458ccb3067493302327f9b9bedc82332d39e1e52e6932514a13981eed",
+        "size": 196
+      },
+      {
+        "file": "predictions.csv",
+        "sha256": "5c0340bfa8358c4f7c4498619eda97a605874e8a962f6eda4d88c74e70ffc634",
+        "size": 1896
+      },
+      {
+        "file": "resource_usage.json",
+        "sha256": "74c9e54daf3f31ac4e6477235f0e0f54775a7eca88c5a392d60f9f977f9f9b64",
+        "size": 166
+      }
+    ]
+  },
+  {
+    "group": "ranking",
+    "id": "84551886-b87e-4e4d-91ca-f5477d19a2c7",
+    "status": "completed",
+    "plan_id": "a71a71ea-4900-497a-9759-56f073308d16",
+    "vote_id": "1354b5a8-415d-46a0-9a7e-912b0e9ab51c",
+    "fingerprint": "161275aa3186ffbd4e385eb271c2c34683911610a1de90e68de4eb8eaa0f5852",
+    "seed": 43,
+    "algorithm": "kmeans",
+    "task": "clustering",
+    "operation": null,
+    "duration_s": 1.408581,
+    "started": "2026-12-23 05:14:12.188913",
+    "ended": "2026-12-23 05:14:13.597494",
+    "metrics": {
+      "silhouette": {
+        "value": 0.571138193786884,
+        "status": "measured",
+        "folds": [
+          0.571138193786884
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "full",
+        "definition": "Euclidean, noise counts as a cluster"
+      }
+    },
+    "path": "ranking/runs/A-Wine-3-s43",
+    "files": [
+      {
+        "file": "execution.log",
+        "sha256": "c4f791e1d3c851211c5e38332972f6c9191b42209189003d3a9f9b42f0c9bef4",
+        "size": 100
+      },
+      {
+        "file": "execution_manifest.json",
+        "sha256": "cbf6ec44ada1ba773d2d3a90e84ddf9abe0d9faf780099d7107de57dfd40e819",
+        "size": 1453
+      },
+      {
+        "file": "experiment.py.txt",
+        "sha256": "fa52279a28d1d92b9244dd02aeb602cbd568d1470bd13c99e31c524ed611c8fe",
+        "size": 13197
+      },
+      {
+        "file": "experiment_config.json",
+        "sha256": "0a0348876c0ce1b4f66811252831df389ff829184abf6e0e7d71fdb4a1a8de66",
+        "size": 16889
+      },
+      {
+        "file": "fit_diagnostics.json",
+        "sha256": "6c81b28da35fce8daedded64d4f1bb1e1a79a670cc692060bcc5e766714c26f9",
+        "size": 170
+      },
+      {
+        "file": "indices.json",
+        "sha256": "7ca14016ba517077ca68deabdb26a64c12c8362811c9ca268d607957bb13b058",
+        "size": 641
+      },
+      {
+        "file": "metrics.json",
+        "sha256": "5149a24c11dbb9298afbeaeb9ae0d49dc8a0d3c735b8157c41655eda2a2f7b96",
+        "size": 194
+      },
+      {
+        "file": "predictions.csv",
+        "sha256": "4fdb5e8766b7fd842b203cef760f9de88601f822fd28c0fe85f2eaf7522b0121",
+        "size": 1896
+      },
+      {
+        "file": "resource_usage.json",
+        "sha256": "284af08dcfd996a093387ea7cfdbdf57ec3f84dc21c155de0807def5e287748b",
+        "size": 155
+      }
+    ]
+  },
+  {
+    "group": "ranking",
+    "id": "e1d9f9d1-8698-47fc-94fd-e9f0d4586e60",
+    "status": "completed",
+    "plan_id": "55ad5734-d431-4486-97c5-234f82b30507",
+    "vote_id": "b1e719d1-33d9-4856-977c-cb36e67e1155",
+    "fingerprint": "c77e39eba9b4055222cd562210e981cc61b73258e35cd0994b15691a46edac4e",
+    "seed": 43,
+    "algorithm": "kmeans",
+    "task": "clustering",
+    "operation": null,
+    "duration_s": 1.454164,
+    "started": "2026-12-23 05:14:13.727989",
+    "ended": "2026-12-23 05:14:15.182153",
+    "metrics": {
+      "silhouette": {
+        "value": 0.5817500491982808,
+        "status": "measured",
+        "folds": [
+          0.5817500491982808
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "full",
+        "definition": "Euclidean, noise counts as a cluster"
+      }
+    },
+    "path": "ranking/runs/B-Iris-2-s43",
+    "files": [
+      {
+        "file": "execution.log",
+        "sha256": "c4f791e1d3c851211c5e38332972f6c9191b42209189003d3a9f9b42f0c9bef4",
+        "size": 100
+      },
+      {
+        "file": "execution_manifest.json",
+        "sha256": "e799b15b6a38111754ddd57a761f21bd89d6014e7fc98e71da5a316d496f2abc",
+        "size": 1688
+      },
+      {
+        "file": "experiment.py.txt",
+        "sha256": "b3aac5c96e73d0cee5179e9de4c63282f92014009def84d12557d64bfd6b5858",
+        "size": 13197
+      },
+      {
+        "file": "experiment_config.json",
+        "sha256": "790783a5e3fb8be3c4dcf71300aff61e32239a92524e6258e233d1750b2fc32f",
+        "size": 17207
+      },
+      {
+        "file": "fit_diagnostics.json",
+        "sha256": "7469f6197e201cd23066e8b7231a3ed4e80121beac86382cf0c787a750f25792",
+        "size": 74
+      },
+      {
+        "file": "indices.json",
+        "sha256": "c6ab2867a528766d1a64627261e932fb00b4a92943306950a25eca52b261787f",
+        "size": 529
+      },
+      {
+        "file": "metrics.json",
+        "sha256": "6848531c481e9584c6155d5d97373042105b76d5a0b35cfcf185b5102faa9e5b",
+        "size": 196
+      },
+      {
+        "file": "predictions.csv",
+        "sha256": "9561a750fbe0cf3d480e77af362ff9c0beb9c3b819d5068ac5f7562222a1a1b0",
+        "size": 1588
+      },
+      {
+        "file": "resource_usage.json",
+        "sha256": "aa9f7caa178ed31376993c333f6f9e749c1f8ae47855524651713448f3429027",
+        "size": 155
+      }
+    ]
+  },
+  {
+    "group": "ranking",
+    "id": "bc8d69b4-c5aa-4e19-90bb-319696413c7f",
+    "status": "completed",
+    "plan_id": "04868f44-f980-4b84-8bb4-2f5ae242259f",
+    "vote_id": "5b7cb60f-6d33-4c4b-b3f6-e56980233d06",
+    "fingerprint": "e8369ed4b30f7c2694d6eb9a8086bfeb82db45f8c10c649bab0fb9491dc2919d",
+    "seed": 43,
+    "algorithm": "kmeans",
+    "task": "clustering",
+    "operation": null,
+    "duration_s": 1.426451,
+    "started": "2026-12-23 05:14:15.314683",
+    "ended": "2026-12-23 05:14:16.741134",
+    "metrics": {
+      "silhouette": {
+        "value": 0.45994823920518646,
+        "status": "measured",
+        "folds": [
+          0.45994823920518646
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "full",
+        "definition": "Euclidean, noise counts as a cluster"
+      }
+    },
+    "path": "ranking/runs/B-Iris-3-s43",
+    "files": [
+      {
+        "file": "execution.log",
+        "sha256": "c4f791e1d3c851211c5e38332972f6c9191b42209189003d3a9f9b42f0c9bef4",
+        "size": 100
+      },
+      {
+        "file": "execution_manifest.json",
+        "sha256": "3e90083a1d9e6880cb3e299283b83861e14872d22fa4418c8751352f1e3465c1",
+        "size": 1688
+      },
+      {
+        "file": "experiment.py.txt",
+        "sha256": "2cff8f13506b723f8ca4d71f33f4e1385b5b1c12419a12cfc6a6b54916727286",
+        "size": 13197
+      },
+      {
+        "file": "experiment_config.json",
+        "sha256": "57ce3f748f1b02ef1db5285bdaa0e9e5dcadfc8248642483333aeb754374f01b",
+        "size": 17211
+      },
+      {
+        "file": "fit_diagnostics.json",
+        "sha256": "7469f6197e201cd23066e8b7231a3ed4e80121beac86382cf0c787a750f25792",
+        "size": 74
+      },
+      {
+        "file": "indices.json",
+        "sha256": "c6ab2867a528766d1a64627261e932fb00b4a92943306950a25eca52b261787f",
+        "size": 529
+      },
+      {
+        "file": "metrics.json",
+        "sha256": "90272ac21521e8744b50fcf0ac53bddafd09e9d972b89de308d580e0088d6920",
+        "size": 198
+      },
+      {
+        "file": "predictions.csv",
+        "sha256": "a5c8cb907b149f69594ec674e06982722bf95ef6cb84c416b2037120f2fd93fb",
+        "size": 1588
+      },
+      {
+        "file": "resource_usage.json",
+        "sha256": "78755c5d35f9d1c0d8271d26106bd891d6460e5d5f67ebd9782cc0b91c22da51",
+        "size": 155
+      }
+    ]
+  },
+  {
+    "group": "ranking",
+    "id": "f5a1e92b-407a-4e64-91c7-1be2bfa344c3",
+    "status": "completed",
+    "plan_id": "b9a6b6fd-b627-4eab-9b34-579c90f3e76e",
+    "vote_id": "6b4a1ff8-0992-4fbb-9ff9-70aeccfd4dd6",
+    "fingerprint": "339a872d9463406ba0d226c23c9507cdb499f52a64b5d318fb89e444c164f1bf",
+    "seed": 43,
+    "algorithm": "kmeans",
+    "task": "clustering",
+    "operation": null,
+    "duration_s": 1.428323,
+    "started": "2026-12-23 05:14:16.869356",
+    "ended": "2026-12-23 05:14:18.297679",
+    "metrics": {
+      "silhouette": {
+        "value": 0.25931695553182543,
+        "status": "measured",
+        "folds": [
+          0.25931695553182543
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "full",
+        "definition": "Euclidean, noise counts as a cluster"
+      }
+    },
+    "path": "ranking/runs/B-Wine-2-s43",
+    "files": [
+      {
+        "file": "execution.log",
+        "sha256": "c4f791e1d3c851211c5e38332972f6c9191b42209189003d3a9f9b42f0c9bef4",
+        "size": 100
+      },
+      {
+        "file": "execution_manifest.json",
+        "sha256": "3961f7814dc00b7b1d77aa6af9edc7da44ec2314db92ad8a63399ad06ea7bbfc",
+        "size": 1451
+      },
+      {
+        "file": "experiment.py.txt",
+        "sha256": "d3c01c10bbb3abfa0f3d68eea18c2242267a05f0e14af5cb189d748206361f61",
+        "size": 13197
+      },
+      {
+        "file": "experiment_config.json",
+        "sha256": "39b3de092a59ec0120b26727684bd8519fc7bbc5329b798d2f268cad13f9b4ae",
+        "size": 17214
+      },
+      {
+        "file": "fit_diagnostics.json",
+        "sha256": "6c81b28da35fce8daedded64d4f1bb1e1a79a670cc692060bcc5e766714c26f9",
+        "size": 170
+      },
+      {
+        "file": "indices.json",
+        "sha256": "7ca14016ba517077ca68deabdb26a64c12c8362811c9ca268d607957bb13b058",
+        "size": 641
+      },
+      {
+        "file": "metrics.json",
+        "sha256": "f2204d14618f8f9afed032c1565485efdaad1269002cc4320b7b71bc72fb4cdd",
+        "size": 198
+      },
+      {
+        "file": "predictions.csv",
+        "sha256": "75175254ce6664e117996e44bd8e9d6a526c373999547761d1830a21af16bfcb",
+        "size": 1896
+      },
+      {
+        "file": "resource_usage.json",
+        "sha256": "aa5587201f5416673185dbd9895aeb1b619e6ed7227cdbe249588bb37c2dbd43",
+        "size": 153
+      }
+    ]
+  },
+  {
+    "group": "ranking",
+    "id": "b9705659-ce4d-4fa4-a5d3-0c33a4fedacd",
+    "status": "completed",
+    "plan_id": "85821dab-92b1-417c-a09c-380fd11c8a7b",
+    "vote_id": "940ef79d-fd2c-4035-9799-54567e9ac6f2",
+    "fingerprint": "39b66f91d9e3a50f671c5d5b49cade22b9f3e7142e0bee20c1e2ba792f31f1c2",
+    "seed": 43,
+    "algorithm": "kmeans",
+    "task": "clustering",
+    "operation": null,
+    "duration_s": 1.411887,
+    "started": "2026-12-23 05:14:18.508677",
+    "ended": "2026-12-23 05:14:19.920564",
+    "metrics": {
+      "silhouette": {
+        "value": 0.2848589191898987,
+        "status": "measured",
+        "folds": [
+          0.2848589191898987
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "full",
+        "definition": "Euclidean, noise counts as a cluster"
+      }
+    },
+    "path": "ranking/runs/B-Wine-3-s43",
+    "files": [
+      {
+        "file": "execution.log",
+        "sha256": "c4f791e1d3c851211c5e38332972f6c9191b42209189003d3a9f9b42f0c9bef4",
+        "size": 100
+      },
+      {
+        "file": "execution_manifest.json",
+        "sha256": "8e5752e758b737ea78be13b0f961f3a9cee3c1c02701c02d31926f3afaf1cdc6",
+        "size": 1453
+      },
+      {
+        "file": "experiment.py.txt",
+        "sha256": "985e36ebe278a5b4977234eb2ed6f5a5878d00daf59794bcb9cdb1d329c8313c",
+        "size": 13197
+      },
+      {
+        "file": "experiment_config.json",
+        "sha256": "676fbb2da059882a31d7ecd6e7794122500aec23d25de8d53d724980905db669",
+        "size": 17211
+      },
+      {
+        "file": "fit_diagnostics.json",
+        "sha256": "6c81b28da35fce8daedded64d4f1bb1e1a79a670cc692060bcc5e766714c26f9",
+        "size": 170
+      },
+      {
+        "file": "indices.json",
+        "sha256": "7ca14016ba517077ca68deabdb26a64c12c8362811c9ca268d607957bb13b058",
+        "size": 641
+      },
+      {
+        "file": "metrics.json",
+        "sha256": "30397e59de7733c28100b22b0cbbb2a37d5282d354cb09fa2d24a097e9b001b8",
+        "size": 196
+      },
+      {
+        "file": "predictions.csv",
+        "sha256": "5323ae9966ea76ea8665b855435c412a406b24a4a759dbe7ba58eb7cd252f54c",
+        "size": 1896
+      },
+      {
+        "file": "resource_usage.json",
+        "sha256": "cc8de414b5b04e515599a3354cdc402bac3a3ce1458d883fe9baeff71c84504a",
+        "size": 155
+      }
+    ]
+  },
+  {
+    "group": "ranking",
+    "id": "c26e1370-b36c-4e02-9985-48323b4802e9",
+    "status": "completed",
+    "plan_id": "4c4ee0ac-15e0-4f43-a7c9-5cb12791007c",
+    "vote_id": "a3e59fee-5916-45ca-8971-18ed4ef4227c",
+    "fingerprint": "56fe513fb2d682c51b71e55278c3e12376de25afc26744d2b53021ad6458ab26",
+    "seed": 44,
+    "algorithm": "kmeans",
+    "task": "clustering",
+    "operation": null,
+    "duration_s": 1.411062,
+    "started": "2026-12-23 05:14:20.050452",
+    "ended": "2026-12-23 05:14:21.461514",
+    "metrics": {
+      "silhouette": {
+        "value": 0.6810461692117464,
+        "status": "measured",
+        "folds": [
+          0.6810461692117464
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "full",
+        "definition": "Euclidean, noise counts as a cluster"
+      }
+    },
+    "path": "ranking/runs/A-Iris-2-s44",
+    "files": [
+      {
+        "file": "execution.log",
+        "sha256": "c4f791e1d3c851211c5e38332972f6c9191b42209189003d3a9f9b42f0c9bef4",
+        "size": 100
+      },
+      {
+        "file": "execution_manifest.json",
+        "sha256": "586c334e266a9b4c956a82d8904b36f4bcf8ac3d956ce9103679e3681a02c90a",
+        "size": 1687
+      },
+      {
+        "file": "experiment.py.txt",
+        "sha256": "2d827094c22802f8f9e99d3933034314ccf77b4eb1cf4ac133d668649db718ee",
+        "size": 13197
+      },
+      {
+        "file": "experiment_config.json",
+        "sha256": "bca5dc1e46154d8c43b24d23e257dcc212f4e1d4f97599fba656a1ddfc64a7d8",
+        "size": 16886
+      },
+      {
+        "file": "fit_diagnostics.json",
+        "sha256": "7469f6197e201cd23066e8b7231a3ed4e80121beac86382cf0c787a750f25792",
+        "size": 74
+      },
+      {
+        "file": "indices.json",
+        "sha256": "c6ab2867a528766d1a64627261e932fb00b4a92943306950a25eca52b261787f",
+        "size": 529
+      },
+      {
+        "file": "metrics.json",
+        "sha256": "a0ce031ac4216b89deb1b8f4eda38bf24b481237a65eecd50357e2735ecde250",
+        "size": 196
+      },
+      {
+        "file": "predictions.csv",
+        "sha256": "cf26cc2c99532cbfcc11e6af984db2d1706219c808b91cfbcece1cbbbc1fbf61",
+        "size": 1588
+      },
+      {
+        "file": "resource_usage.json",
+        "sha256": "6085fe0a5af00fd79c950677fbad58ae9ede3b742ccdb6c59dad17bd9a46c40a",
+        "size": 154
+      }
+    ]
+  },
+  {
+    "group": "ranking",
+    "id": "e3456e47-d5c9-47fa-b32c-a508a9cd6910",
+    "status": "completed",
+    "plan_id": "db1329aa-4625-48d0-bb60-ef50e5d44977",
+    "vote_id": "fdf01896-7b9a-4a30-9a3c-31196abd1b3d",
+    "fingerprint": "0463bd211d4a2bf20ee03f1b85d30bd0df7242f471a377513fb637c2d7edab2f",
+    "seed": 44,
+    "algorithm": "kmeans",
+    "task": "clustering",
+    "operation": null,
+    "duration_s": 1.408527,
+    "started": "2026-12-23 05:14:21.593205",
+    "ended": "2026-12-23 05:14:23.001732",
+    "metrics": {
+      "silhouette": {
+        "value": 0.5528190123564097,
+        "status": "measured",
+        "folds": [
+          0.5528190123564097
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "full",
+        "definition": "Euclidean, noise counts as a cluster"
+      }
+    },
+    "path": "ranking/runs/A-Iris-3-s44",
+    "files": [
+      {
+        "file": "execution.log",
+        "sha256": "c4f791e1d3c851211c5e38332972f6c9191b42209189003d3a9f9b42f0c9bef4",
+        "size": 100
+      },
+      {
+        "file": "execution_manifest.json",
+        "sha256": "ad5b08e6381a68c507d1f67c3ee098e1a2f747aa6402ef1217f0b13bb39db586",
+        "size": 1688
+      },
+      {
+        "file": "experiment.py.txt",
+        "sha256": "01a1fa9a5bb1edb727aba464ab93621cd4818467bfba0dc609a9a8e1e41e5cf9",
+        "size": 13197
+      },
+      {
+        "file": "experiment_config.json",
+        "sha256": "6589dda821221fcbd7e4dac0e1fcd1b981f6a25e1a65593a0404c80d55ec42d2",
+        "size": 16506
+      },
+      {
+        "file": "fit_diagnostics.json",
+        "sha256": "7469f6197e201cd23066e8b7231a3ed4e80121beac86382cf0c787a750f25792",
+        "size": 74
+      },
+      {
+        "file": "indices.json",
+        "sha256": "c6ab2867a528766d1a64627261e932fb00b4a92943306950a25eca52b261787f",
+        "size": 529
+      },
+      {
+        "file": "metrics.json",
+        "sha256": "956321eb02af84951cd0ad28d36178830cf557c8009dc47b42d76234e3e3f654",
+        "size": 196
+      },
+      {
+        "file": "predictions.csv",
+        "sha256": "da36e992bba3b90d70f81bb0c646791cc910a9750e05784fa02118a3add27a7f",
+        "size": 1588
+      },
+      {
+        "file": "resource_usage.json",
+        "sha256": "4ba377f171c89eff6a1d252f1793c12ec4ac30d7cd54668004e71f4b4887490d",
+        "size": 155
+      }
+    ]
+  },
+  {
+    "group": "ranking",
+    "id": "17b6cf97-b1b6-4769-a97d-222e716b1629",
+    "status": "completed",
+    "plan_id": "98a837d8-e3b5-42b3-8f41-15789d7ceb38",
+    "vote_id": "4e0c431b-e8aa-4522-ae9a-2a8331645b91",
+    "fingerprint": "f2f246ddbbdecf0f233e8ab1c0a5fd1ef9e5930353c17edf615084667d0f1d6b",
+    "seed": 44,
+    "algorithm": "kmeans",
+    "task": "clustering",
+    "operation": null,
+    "duration_s": 1.41332,
+    "started": "2026-12-23 05:14:23.135280",
+    "ended": "2026-12-23 05:14:24.548600",
+    "metrics": {
+      "silhouette": {
+        "value": 0.6568536504294317,
+        "status": "measured",
+        "folds": [
+          0.6568536504294317
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "full",
+        "definition": "Euclidean, noise counts as a cluster"
+      }
+    },
+    "path": "ranking/runs/A-Wine-2-s44",
+    "files": [
+      {
+        "file": "execution.log",
+        "sha256": "c4f791e1d3c851211c5e38332972f6c9191b42209189003d3a9f9b42f0c9bef4",
+        "size": 100
+      },
+      {
+        "file": "execution_manifest.json",
+        "sha256": "95d64da75c3f23de0fcd498ea5c767ec9fc0d0f55a95d069c1a5e622aa40a24c",
+        "size": 1461
+      },
+      {
+        "file": "experiment.py.txt",
+        "sha256": "0445a2f7098f6c629ec5b5ea87e9c3174f6c1248536a559f56ac66980805ea43",
+        "size": 13197
+      },
+      {
+        "file": "experiment_config.json",
+        "sha256": "6bdf61bc581cef117225100a1ec20d1256a7d00ed78c180298a44fe0354dd8fd",
+        "size": 16892
+      },
+      {
+        "file": "fit_diagnostics.json",
+        "sha256": "6c81b28da35fce8daedded64d4f1bb1e1a79a670cc692060bcc5e766714c26f9",
+        "size": 170
+      },
+      {
+        "file": "indices.json",
+        "sha256": "7ca14016ba517077ca68deabdb26a64c12c8362811c9ca268d607957bb13b058",
+        "size": 641
+      },
+      {
+        "file": "metrics.json",
+        "sha256": "8d3b03e458ccb3067493302327f9b9bedc82332d39e1e52e6932514a13981eed",
+        "size": 196
+      },
+      {
+        "file": "predictions.csv",
+        "sha256": "5c0340bfa8358c4f7c4498619eda97a605874e8a962f6eda4d88c74e70ffc634",
+        "size": 1896
+      },
+      {
+        "file": "resource_usage.json",
+        "sha256": "a951b457acbf9fe2cbd0fdc8c04fca4555801c9688cab4591cc3699cdffffa1f",
+        "size": 164
+      }
+    ]
+  },
+  {
+    "group": "ranking",
+    "id": "5e262261-381f-47e8-995f-a5aa8ccd0524",
+    "status": "completed",
+    "plan_id": "e57e0866-9a2a-46a2-8311-0564674aa968",
+    "vote_id": "86688b12-6ac9-4389-b975-af149d5871c1",
+    "fingerprint": "fe6a3379f2b36ad30ab04f8fc6adbd2baa8f69cd2cd0258b4bc38e66bd3daa31",
+    "seed": 44,
+    "algorithm": "kmeans",
+    "task": "clustering",
+    "operation": null,
+    "duration_s": 1.423253,
+    "started": "2026-12-23 05:14:24.679963",
+    "ended": "2026-12-23 05:14:26.103216",
+    "metrics": {
+      "silhouette": {
+        "value": 0.571138193786884,
+        "status": "measured",
+        "folds": [
+          0.571138193786884
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "full",
+        "definition": "Euclidean, noise counts as a cluster"
+      }
+    },
+    "path": "ranking/runs/A-Wine-3-s44",
+    "files": [
+      {
+        "file": "execution.log",
+        "sha256": "c4f791e1d3c851211c5e38332972f6c9191b42209189003d3a9f9b42f0c9bef4",
+        "size": 100
+      },
+      {
+        "file": "execution_manifest.json",
+        "sha256": "19451eba15b4d7b0fb81f74f7ef95c4aa1b47e8deac2ef7c2ed84bc135f459a5",
+        "size": 1454
+      },
+      {
+        "file": "experiment.py.txt",
+        "sha256": "afb3226ad1afc762b38f113911e16a2f376c297c0eb95ebbeb474fb38bc9ca9b",
+        "size": 13197
+      },
+      {
+        "file": "experiment_config.json",
+        "sha256": "2069a45b0522836e1b30ad6bb2c2b025a78803e672ada3c26e297aba9349fed7",
+        "size": 16889
+      },
+      {
+        "file": "fit_diagnostics.json",
+        "sha256": "6c81b28da35fce8daedded64d4f1bb1e1a79a670cc692060bcc5e766714c26f9",
+        "size": 170
+      },
+      {
+        "file": "indices.json",
+        "sha256": "7ca14016ba517077ca68deabdb26a64c12c8362811c9ca268d607957bb13b058",
+        "size": 641
+      },
+      {
+        "file": "metrics.json",
+        "sha256": "5149a24c11dbb9298afbeaeb9ae0d49dc8a0d3c735b8157c41655eda2a2f7b96",
+        "size": 194
+      },
+      {
+        "file": "predictions.csv",
+        "sha256": "4fdb5e8766b7fd842b203cef760f9de88601f822fd28c0fe85f2eaf7522b0121",
+        "size": 1896
+      },
+      {
+        "file": "resource_usage.json",
+        "sha256": "cf1dbc36d036f48be1077ab90c5b5fffc6e86b13544184f5589b91b3347726e8",
+        "size": 156
+      }
+    ]
+  },
+  {
+    "group": "ranking",
+    "id": "92830184-dbd2-4d70-b12b-eb183aa5bf36",
+    "status": "completed",
+    "plan_id": "5da75af3-4afa-4a48-a53a-62486084699f",
+    "vote_id": "8ae6c80b-fb9b-482e-90d4-41340663a98b",
+    "fingerprint": "c00af070feee758e0fc35f78156485a7721c38a3f04a5ee25a8425aee55842a6",
+    "seed": 44,
+    "algorithm": "kmeans",
+    "task": "clustering",
+    "operation": null,
+    "duration_s": 1.426595,
+    "started": "2026-12-23 05:14:26.233637",
+    "ended": "2026-12-23 05:14:27.660232",
+    "metrics": {
+      "silhouette": {
+        "value": 0.5817500491982808,
+        "status": "measured",
+        "folds": [
+          0.5817500491982808
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "full",
+        "definition": "Euclidean, noise counts as a cluster"
+      }
+    },
+    "path": "ranking/runs/B-Iris-2-s44",
+    "files": [
+      {
+        "file": "execution.log",
+        "sha256": "c4f791e1d3c851211c5e38332972f6c9191b42209189003d3a9f9b42f0c9bef4",
+        "size": 100
+      },
+      {
+        "file": "execution_manifest.json",
+        "sha256": "5845e2ae3e8f0d1cd15c8c0ff6e61dfd4d0bf4b4696058d88a6ba7c9cf6c356c",
+        "size": 1689
+      },
+      {
+        "file": "experiment.py.txt",
+        "sha256": "c01143b9680019bc811613d5fa1c4cc43040537949f4de6044bedf7a4907885a",
+        "size": 13197
+      },
+      {
+        "file": "experiment_config.json",
+        "sha256": "9168617e20d32fbf90eef23ee4c790f8a1e5098b25a10877cdcbbac6394c687e",
+        "size": 17207
+      },
+      {
+        "file": "fit_diagnostics.json",
+        "sha256": "7469f6197e201cd23066e8b7231a3ed4e80121beac86382cf0c787a750f25792",
+        "size": 74
+      },
+      {
+        "file": "indices.json",
+        "sha256": "c6ab2867a528766d1a64627261e932fb00b4a92943306950a25eca52b261787f",
+        "size": 529
+      },
+      {
+        "file": "metrics.json",
+        "sha256": "6848531c481e9584c6155d5d97373042105b76d5a0b35cfcf185b5102faa9e5b",
+        "size": 196
+      },
+      {
+        "file": "predictions.csv",
+        "sha256": "c7435a77c5f511e60e8ba9559db2aa5cbdcfb751615ac89d100fbeaf7585e550",
+        "size": 1588
+      },
+      {
+        "file": "resource_usage.json",
+        "sha256": "53088ff4740a1b039f070ff977dbd0faf615eb4f383ec5e98bbfc870196aed62",
+        "size": 156
+      }
+    ]
+  },
+  {
+    "group": "ranking",
+    "id": "deb389fe-a898-4e75-bcb2-74ce8bbfcc2f",
+    "status": "completed",
+    "plan_id": "34bdf70b-c7ac-4298-9ea0-a16c73146897",
+    "vote_id": "a78b5ecf-5a99-4695-881c-16534fe89cc7",
+    "fingerprint": "3886be686492a08945814eaecb7b9903be53b66aad033d97e4a5ae5238f7aad5",
+    "seed": 44,
+    "algorithm": "kmeans",
+    "task": "clustering",
+    "operation": null,
+    "duration_s": 1.414135,
+    "started": "2026-12-23 05:14:27.791414",
+    "ended": "2026-12-23 05:14:29.205549",
+    "metrics": {
+      "silhouette": {
+        "value": 0.45994823920518646,
+        "status": "measured",
+        "folds": [
+          0.45994823920518646
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "full",
+        "definition": "Euclidean, noise counts as a cluster"
+      }
+    },
+    "path": "ranking/runs/B-Iris-3-s44",
+    "files": [
+      {
+        "file": "execution.log",
+        "sha256": "c4f791e1d3c851211c5e38332972f6c9191b42209189003d3a9f9b42f0c9bef4",
+        "size": 100
+      },
+      {
+        "file": "execution_manifest.json",
+        "sha256": "72b8c2de462b6dec2a0f55c5b80f58e525950d3d1a5892d5af9c1dc02f532b20",
+        "size": 1688
+      },
+      {
+        "file": "experiment.py.txt",
+        "sha256": "21b039dddd6074fbb7fbc96c78810e2beac399f531e4961b43deb7c595efd324",
+        "size": 13197
+      },
+      {
+        "file": "experiment_config.json",
+        "sha256": "09564f96ed01dfbe13f28020608b9f56307deda7a8ad8a310dc0194b1b887c5c",
+        "size": 17211
+      },
+      {
+        "file": "fit_diagnostics.json",
+        "sha256": "7469f6197e201cd23066e8b7231a3ed4e80121beac86382cf0c787a750f25792",
+        "size": 74
+      },
+      {
+        "file": "indices.json",
+        "sha256": "c6ab2867a528766d1a64627261e932fb00b4a92943306950a25eca52b261787f",
+        "size": 529
+      },
+      {
+        "file": "metrics.json",
+        "sha256": "90272ac21521e8744b50fcf0ac53bddafd09e9d972b89de308d580e0088d6920",
+        "size": 198
+      },
+      {
+        "file": "predictions.csv",
+        "sha256": "a5c8cb907b149f69594ec674e06982722bf95ef6cb84c416b2037120f2fd93fb",
+        "size": 1588
+      },
+      {
+        "file": "resource_usage.json",
+        "sha256": "6b128b97a0c66235d5a3aad56adb92b48dd290c60c70144f750a0a33f4b5539b",
+        "size": 155
+      }
+    ]
+  },
+  {
+    "group": "ranking",
+    "id": "2e1268e9-cc80-45c7-b873-1778077b0dc8",
+    "status": "completed",
+    "plan_id": "d2fbb64a-867f-4c77-adee-104615265142",
+    "vote_id": "6f2617c0-b2bf-4b30-ae51-219d0b6e538c",
+    "fingerprint": "af841f66abf379db0240c7ad3172e80bf038d7e6eee009b0be0e4fe3fe831f89",
+    "seed": 44,
+    "algorithm": "kmeans",
+    "task": "clustering",
+    "operation": null,
+    "duration_s": 1.422942,
+    "started": "2026-12-23 05:14:29.337707",
+    "ended": "2026-12-23 05:14:30.760649",
+    "metrics": {
+      "silhouette": {
+        "value": 0.26831340971052126,
+        "status": "measured",
+        "folds": [
+          0.26831340971052126
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "full",
+        "definition": "Euclidean, noise counts as a cluster"
+      }
+    },
+    "path": "ranking/runs/B-Wine-2-s44",
+    "files": [
+      {
+        "file": "execution.log",
+        "sha256": "c4f791e1d3c851211c5e38332972f6c9191b42209189003d3a9f9b42f0c9bef4",
+        "size": 100
+      },
+      {
+        "file": "execution_manifest.json",
+        "sha256": "0ecfab4acd64fc12da36da9881bf1b3f959a307e630486c9e5ac6e8b46995b19",
+        "size": 1464
+      },
+      {
+        "file": "experiment.py.txt",
+        "sha256": "fc9424dbf9fe976221263b1eff06ab38b5f213e913838753647aaae05887a04d",
+        "size": 13197
+      },
+      {
+        "file": "experiment_config.json",
+        "sha256": "df6391d4aedcfec4014675ae88072b45e81f351ab9d4a3e5acdfc467fc10528c",
+        "size": 17214
+      },
+      {
+        "file": "fit_diagnostics.json",
+        "sha256": "6c81b28da35fce8daedded64d4f1bb1e1a79a670cc692060bcc5e766714c26f9",
+        "size": 170
+      },
+      {
+        "file": "indices.json",
+        "sha256": "7ca14016ba517077ca68deabdb26a64c12c8362811c9ca268d607957bb13b058",
+        "size": 641
+      },
+      {
+        "file": "metrics.json",
+        "sha256": "8bc285f1b711d9d678c17b8daa4ea963a22389922a434214368936eee1f51ec1",
+        "size": 198
+      },
+      {
+        "file": "predictions.csv",
+        "sha256": "16e5293205b6fd0928e1bc48e52cfeab3b9bd528e3a921459bc27e126b844a5c",
+        "size": 1896
+      },
+      {
+        "file": "resource_usage.json",
+        "sha256": "ab2886d38b9ba4d89c2fb78fe927a81d734420f92ae2e29ec2d9105529a85828",
+        "size": 166
+      }
+    ]
+  },
+  {
+    "group": "ranking",
+    "id": "f6d134a8-e9fd-449f-a1ff-71b5563b3c6f",
+    "status": "completed",
+    "plan_id": "449f957c-bd41-4125-aaba-74320804c073",
+    "vote_id": "77d58cfb-3dee-4c19-a7cd-6262906db9df",
+    "fingerprint": "d82f0d3421a44aebdfa4fa22ea1ee457612f89a2e7dc7c84477dc43699da0bea",
+    "seed": 44,
+    "algorithm": "kmeans",
+    "task": "clustering",
+    "operation": null,
+    "duration_s": 1.425718,
+    "started": "2026-12-23 05:14:30.902111",
+    "ended": "2026-12-23 05:14:32.327829",
+    "metrics": {
+      "silhouette": {
+        "value": 0.2848589191898987,
+        "status": "measured",
+        "folds": [
+          0.2848589191898987
+        ],
+        "aggregation": "unweighted fold mean",
+        "split": "full",
+        "definition": "Euclidean, noise counts as a cluster"
+      }
+    },
+    "path": "ranking/runs/B-Wine-3-s44",
+    "files": [
+      {
+        "file": "execution.log",
+        "sha256": "c4f791e1d3c851211c5e38332972f6c9191b42209189003d3a9f9b42f0c9bef4",
+        "size": 100
+      },
+      {
+        "file": "execution_manifest.json",
+        "sha256": "3f6f772160de9d31eb6a3457bf725b4885914eaf9cd0f953025eba8a940d40d6",
+        "size": 1453
+      },
+      {
+        "file": "experiment.py.txt",
+        "sha256": "8e7328c177544dc18e563df10008bc660904131dda5b51d5f63883eb58b8faa2",
+        "size": 13197
+      },
+      {
+        "file": "experiment_config.json",
+        "sha256": "b0bb0bde1f5e12403729288ac6ca102f71d4be4464f2996b23141b195e8f118e",
+        "size": 17211
+      },
+      {
+        "file": "fit_diagnostics.json",
+        "sha256": "6c81b28da35fce8daedded64d4f1bb1e1a79a670cc692060bcc5e766714c26f9",
+        "size": 170
+      },
+      {
+        "file": "indices.json",
+        "sha256": "7ca14016ba517077ca68deabdb26a64c12c8362811c9ca268d607957bb13b058",
+        "size": 641
+      },
+      {
+        "file": "metrics.json",
+        "sha256": "30397e59de7733c28100b22b0cbbb2a37d5282d354cb09fa2d24a097e9b001b8",
+        "size": 196
+      },
+      {
+        "file": "predictions.csv",
+        "sha256": "286794efd2fcab9d077196bec59b40ee5d7d61b16bedbef3bdaf249ec114735c",
+        "size": 1896
+      },
+      {
+        "file": "resource_usage.json",
+        "sha256": "8d1db61bb3fd5af6547b0dbd1bbc08a1aa1edaa53a990bc5c94c8530668ba83a",
+        "size": 155
+      }
+    ]
+  },
+  {
+    "group": "legacy",
+    "id": "legacy-1",
+    "vote_id": "legacy-2",
+    "algorithm": "logistic_regression",
+    "status": "completed",
+    "started": "2026-12-23 05:11:12.496630",
+    "ended": "2026-12-23 05:11:15.227244",
+    "metrics": {
+      "accuracy": 0.9666666666666667,
+      "dataset": "iris",
+      "model": "logistic_regression",
+      "test_size": 30,
+      "seed": 42
+    },
+    "files": [
+      {
+        "file": "experiment.py.txt",
+        "sha256": "7cd2c559dd80646336f6dd9ad6a00c450a856da6336ab9b417c1b2c0fbdf1219",
+        "size": 886
+      },
+      {
+        "file": "execution.log",
+        "sha256": "e96ea46a5a64f80652d35b301316b64ada658698782bf3d21e8b273e0310bbd1",
+        "size": 114
+      },
+      {
+        "file": "metrics.json",
+        "sha256": "40b1073d57ccb9fe7812fe166ffc84a1aa47e6af60e6e43768e78cc7218b9d60",
+        "size": 112
+      },
+      {
+        "file": "verification.json",
+        "sha256": "da986601ceb75fb470035d75e01708483c9040b7bbde4d64107e20f53e8cc291",
+        "size": 682
+      }
+    ],
+    "path": "artifacts/legacy",
+    "code_hash": "7cd2c559dd80646336f6dd9ad6a00c450a856da6336ab9b417c1b2c0fbdf1219"
+  }
+]

@@ -1,0 +1,5 @@
+# Abstract
+
+Reported model scores can agree even when two experiments use different data or methods. ReplicAI Lab connects a page citation to a versioned claim, a bounded experimental plan, an approval decision, a measured run and a comparison of experimental conditions. A deterministic supervisor coordinates evidence retrieval, analysis and execution through scoped tools. The system preserves failures and requires renewed authorization for changed methods.
+
+On six synthetic questions, hybrid retrieval with reranking increased Recall@3 from 0.7500 to 0.9167, while expected-phrase recall in generated answers stayed at 0.5833. In two controlled tasks the recovery-enabled workflow completed both after one failed run and a reviewed change. The other conditions completed one task each. All four earlier public-data K-means comparisons fell within the frozen numerical tolerance. Unresolved source settings kept every scientific verdict inconclusive. These observations demonstrate auditable execution and conservative decisions. They do not establish general verification accuracy. [Measurements](../EVALUATION.md).

@@ -1,0 +1,900 @@
+[
+  {
+    "name": "Sign in",
+    "mode": "light",
+    "version": "4.10.3",
+    "width": 1280,
+    "overflow": 0,
+    "passes": 19,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": [],
+    "errors": []
+  },
+  {
+    "name": "Dashboard",
+    "mode": "light",
+    "version": "4.10.3",
+    "width": 1280,
+    "overflow": 0,
+    "passes": 25,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": [],
+    "errors": []
+  },
+  {
+    "name": "Research Workspaces",
+    "mode": "light",
+    "version": "4.10.3",
+    "width": 1280,
+    "overflow": 0,
+    "passes": 22,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": [],
+    "errors": []
+  },
+  {
+    "name": "Workspace overview",
+    "mode": "light",
+    "version": "4.10.3",
+    "width": 1280,
+    "overflow": 0,
+    "passes": 22,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": [],
+    "errors": []
+  },
+  {
+    "name": "Paper Library",
+    "mode": "light",
+    "version": "4.10.3",
+    "width": 1280,
+    "overflow": 0,
+    "passes": 27,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": [],
+    "errors": []
+  },
+  {
+    "name": "Paper Analysis",
+    "mode": "light",
+    "version": "4.10.3",
+    "width": 1280,
+    "overflow": 0,
+    "passes": 27,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": [],
+    "errors": []
+  },
+  {
+    "name": "Dataset Library",
+    "mode": "light",
+    "version": "4.10.3",
+    "width": 1280,
+    "overflow": 0,
+    "passes": 21,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": [],
+    "errors": []
+  },
+  {
+    "name": "Research Assistant",
+    "mode": "light",
+    "version": "4.10.3",
+    "width": 1280,
+    "overflow": 0,
+    "passes": 22,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": [],
+    "errors": []
+  },
+  {
+    "name": "Research Discovery",
+    "mode": "light",
+    "version": "4.10.3",
+    "width": 1280,
+    "overflow": 0,
+    "passes": 22,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": [],
+    "errors": []
+  },
+  {
+    "name": "Scientific Claims",
+    "mode": "light",
+    "version": "4.10.3",
+    "width": 1280,
+    "overflow": 0,
+    "passes": 22,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": [],
+    "errors": []
+  },
+  {
+    "name": "Knowledge Graph",
+    "mode": "light",
+    "version": "4.10.3",
+    "width": 1280,
+    "overflow": 0,
+    "passes": 24,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": [],
+    "errors": []
+  },
+  {
+    "name": "Paper Comparison",
+    "mode": "light",
+    "version": "4.10.3",
+    "width": 1280,
+    "overflow": 0,
+    "passes": 22,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": [],
+    "errors": []
+  },
+  {
+    "name": "Research Gaps",
+    "mode": "light",
+    "version": "4.10.3",
+    "width": 1280,
+    "overflow": 0,
+    "passes": 22,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": [],
+    "errors": []
+  },
+  {
+    "name": "Dataset Intelligence",
+    "mode": "light",
+    "version": "4.10.3",
+    "width": 1280,
+    "overflow": 0,
+    "passes": 28,
+    "incomplete": [
+      "aria-prohibited-attr",
+      "color-contrast"
+    ],
+    "violations": [
+      {
+        "id": "scrollable-region-focusable",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": "section:nth-child(4) > .tableWrap",
+            "why": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+          }
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "name": "Experiment Studio",
+    "mode": "light",
+    "version": "4.10.3",
+    "width": 1280,
+    "overflow": 0,
+    "passes": 25,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": [],
+    "errors": []
+  },
+  {
+    "name": "Experiment History",
+    "mode": "light",
+    "version": "4.10.3",
+    "width": 1280,
+    "overflow": 0,
+    "passes": 22,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": [],
+    "errors": []
+  },
+  {
+    "name": "Verification Reports",
+    "mode": "light",
+    "version": "4.10.3",
+    "width": 1280,
+    "overflow": 0,
+    "passes": 21,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": [],
+    "errors": []
+  },
+  {
+    "name": "Autonomous Research",
+    "mode": "light",
+    "version": "4.10.3",
+    "width": 1280,
+    "overflow": 0,
+    "passes": 21,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": [],
+    "errors": []
+  },
+  {
+    "name": "Agent Activity",
+    "mode": "light",
+    "version": "4.10.3",
+    "width": 1280,
+    "overflow": 0,
+    "passes": 24,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": [],
+    "errors": []
+  },
+  {
+    "name": "Approval Center",
+    "mode": "light",
+    "version": "4.10.3",
+    "width": 1280,
+    "overflow": 0,
+    "passes": 21,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": [],
+    "errors": []
+  },
+  {
+    "name": "Code Repair Lab",
+    "mode": "light",
+    "version": "4.10.3",
+    "width": 1280,
+    "overflow": 0,
+    "passes": 21,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": [],
+    "errors": []
+  },
+  {
+    "name": "Optimization Lab",
+    "mode": "light",
+    "version": "4.10.3",
+    "width": 1280,
+    "overflow": 0,
+    "passes": 21,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": [],
+    "errors": []
+  },
+  {
+    "name": "Hypothesis Lab",
+    "mode": "light",
+    "version": "4.10.3",
+    "width": 1280,
+    "overflow": 0,
+    "passes": 22,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": [],
+    "errors": []
+  },
+  {
+    "name": "Research Reports",
+    "mode": "light",
+    "version": "4.10.3",
+    "width": 1280,
+    "overflow": 0,
+    "passes": 22,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": [],
+    "errors": []
+  },
+  {
+    "name": "Research Memory",
+    "mode": "light",
+    "version": "4.10.3",
+    "width": 1280,
+    "overflow": 0,
+    "passes": 21,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": [],
+    "errors": []
+  },
+  {
+    "name": "Autonomous Reports",
+    "mode": "light",
+    "version": "4.10.3",
+    "width": 1280,
+    "overflow": 0,
+    "passes": 23,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": [],
+    "errors": []
+  },
+  {
+    "name": "Evaluation",
+    "mode": "light",
+    "version": "4.10.3",
+    "width": 1280,
+    "overflow": 0,
+    "passes": 27,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": [
+      {
+        "id": "scrollable-region-focusable",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": ".tableWrap",
+            "why": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+          }
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "name": "Operations",
+    "mode": "light",
+    "version": "4.10.3",
+    "width": 1280,
+    "overflow": 0,
+    "passes": 21,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": [],
+    "errors": []
+  },
+  {
+    "name": "Settings",
+    "mode": "light",
+    "version": "4.10.3",
+    "width": 1280,
+    "overflow": 0,
+    "passes": 21,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": [],
+    "errors": []
+  },
+  {
+    "name": "Research Papers",
+    "mode": "light",
+    "version": "4.10.3",
+    "width": 1280,
+    "overflow": 0,
+    "passes": 22,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": [],
+    "errors": []
+  },
+  {
+    "name": "Claim Verification",
+    "mode": "light",
+    "version": "4.10.3",
+    "width": 1280,
+    "overflow": 0,
+    "passes": 21,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": [],
+    "errors": []
+  },
+  {
+    "name": "Experiments",
+    "mode": "light",
+    "version": "4.10.3",
+    "width": 1280,
+    "overflow": 0,
+    "passes": 21,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": [],
+    "errors": []
+  },
+  {
+    "name": "Agent Workflow",
+    "mode": "light",
+    "version": "4.10.3",
+    "width": 1280,
+    "overflow": 0,
+    "passes": 21,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": [],
+    "errors": []
+  },
+  {
+    "name": "Dashboard",
+    "mode": "dark",
+    "version": "4.10.3",
+    "width": 390,
+    "overflow": 0,
+    "passes": 25,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": [],
+    "errors": []
+  },
+  {
+    "name": "Research Workspaces",
+    "mode": "dark",
+    "version": "4.10.3",
+    "width": 390,
+    "overflow": 0,
+    "passes": 21,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": [],
+    "errors": []
+  },
+  {
+    "name": "Workspace overview",
+    "mode": "dark",
+    "version": "4.10.3",
+    "width": 390,
+    "overflow": 0,
+    "passes": 21,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": [],
+    "errors": []
+  },
+  {
+    "name": "Paper Library",
+    "mode": "dark",
+    "version": "4.10.3",
+    "width": 390,
+    "overflow": 0,
+    "passes": 26,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": [],
+    "errors": []
+  },
+  {
+    "name": "Paper Analysis",
+    "mode": "dark",
+    "version": "4.10.3",
+    "width": 390,
+    "overflow": 0,
+    "passes": 26,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": [],
+    "errors": []
+  },
+  {
+    "name": "Dataset Library",
+    "mode": "dark",
+    "version": "4.10.3",
+    "width": 390,
+    "overflow": 0,
+    "passes": 22,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": [],
+    "errors": []
+  },
+  {
+    "name": "Research Assistant",
+    "mode": "dark",
+    "version": "4.10.3",
+    "width": 390,
+    "overflow": 0,
+    "passes": 22,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": [],
+    "errors": []
+  },
+  {
+    "name": "Research Discovery",
+    "mode": "dark",
+    "version": "4.10.3",
+    "width": 390,
+    "overflow": 0,
+    "passes": 21,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": [],
+    "errors": []
+  },
+  {
+    "name": "Scientific Claims",
+    "mode": "dark",
+    "version": "4.10.3",
+    "width": 390,
+    "overflow": 0,
+    "passes": 21,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": [],
+    "errors": []
+  },
+  {
+    "name": "Knowledge Graph",
+    "mode": "dark",
+    "version": "4.10.3",
+    "width": 390,
+    "overflow": 0,
+    "passes": 23,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": ".networkCanvas",
+            "why": "Fix all of the following:\n  aria-label attribute cannot be used on a div with no valid role attribute."
+          }
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "name": "Paper Comparison",
+    "mode": "dark",
+    "version": "4.10.3",
+    "width": 390,
+    "overflow": 0,
+    "passes": 21,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": [],
+    "errors": []
+  },
+  {
+    "name": "Research Gaps",
+    "mode": "dark",
+    "version": "4.10.3",
+    "width": 390,
+    "overflow": 0,
+    "passes": 22,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": [],
+    "errors": []
+  },
+  {
+    "name": "Dataset Intelligence",
+    "mode": "dark",
+    "version": "4.10.3",
+    "width": 390,
+    "overflow": 0,
+    "passes": 28,
+    "incomplete": [
+      "aria-prohibited-attr",
+      "color-contrast"
+    ],
+    "violations": [
+      {
+        "id": "scrollable-region-focusable",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": "section:nth-child(4) > .tableWrap",
+            "why": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+          }
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "name": "Experiment Studio",
+    "mode": "dark",
+    "version": "4.10.3",
+    "width": 390,
+    "overflow": 0,
+    "passes": 24,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": [],
+    "errors": []
+  },
+  {
+    "name": "Experiment History",
+    "mode": "dark",
+    "version": "4.10.3",
+    "width": 390,
+    "overflow": 0,
+    "passes": 21,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": [],
+    "errors": []
+  },
+  {
+    "name": "Verification Reports",
+    "mode": "dark",
+    "version": "4.10.3",
+    "width": 390,
+    "overflow": 0,
+    "passes": 21,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": [],
+    "errors": []
+  },
+  {
+    "name": "Autonomous Research",
+    "mode": "dark",
+    "version": "4.10.3",
+    "width": 390,
+    "overflow": 0,
+    "passes": 24,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": [],
+    "errors": []
+  },
+  {
+    "name": "Agent Activity",
+    "mode": "dark",
+    "version": "4.10.3",
+    "width": 390,
+    "overflow": 0,
+    "passes": 24,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": [],
+    "errors": []
+  },
+  {
+    "name": "Approval Center",
+    "mode": "dark",
+    "version": "4.10.3",
+    "width": 390,
+    "overflow": 0,
+    "passes": 20,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": [],
+    "errors": []
+  },
+  {
+    "name": "Code Repair Lab",
+    "mode": "dark",
+    "version": "4.10.3",
+    "width": 390,
+    "overflow": 0,
+    "passes": 20,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": [],
+    "errors": []
+  },
+  {
+    "name": "Optimization Lab",
+    "mode": "dark",
+    "version": "4.10.3",
+    "width": 390,
+    "overflow": 0,
+    "passes": 21,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": [],
+    "errors": []
+  },
+  {
+    "name": "Hypothesis Lab",
+    "mode": "dark",
+    "version": "4.10.3",
+    "width": 390,
+    "overflow": 0,
+    "passes": 22,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": [],
+    "errors": []
+  },
+  {
+    "name": "Research Reports",
+    "mode": "dark",
+    "version": "4.10.3",
+    "width": 390,
+    "overflow": 0,
+    "passes": 21,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": [],
+    "errors": []
+  },
+  {
+    "name": "Research Memory",
+    "mode": "dark",
+    "version": "4.10.3",
+    "width": 390,
+    "overflow": 0,
+    "passes": 21,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": [],
+    "errors": []
+  },
+  {
+    "name": "Autonomous Reports",
+    "mode": "dark",
+    "version": "4.10.3",
+    "width": 390,
+    "overflow": 0,
+    "passes": 23,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": [],
+    "errors": []
+  },
+  {
+    "name": "Evaluation",
+    "mode": "dark",
+    "version": "4.10.3",
+    "width": 390,
+    "overflow": 0,
+    "passes": 27,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": [
+      {
+        "id": "scrollable-region-focusable",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": ".tableWrap",
+            "why": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+          }
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "name": "Operations",
+    "mode": "dark",
+    "version": "4.10.3",
+    "width": 390,
+    "overflow": 0,
+    "passes": 20,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": [],
+    "errors": []
+  },
+  {
+    "name": "Settings",
+    "mode": "dark",
+    "version": "4.10.3",
+    "width": 390,
+    "overflow": 0,
+    "passes": 21,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": [],
+    "errors": []
+  },
+  {
+    "name": "Research Papers",
+    "mode": "dark",
+    "version": "4.10.3",
+    "width": 390,
+    "overflow": 0,
+    "passes": 21,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": [],
+    "errors": []
+  },
+  {
+    "name": "Claim Verification",
+    "mode": "dark",
+    "version": "4.10.3",
+    "width": 390,
+    "overflow": 0,
+    "passes": 20,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": [],
+    "errors": []
+  },
+  {
+    "name": "Experiments",
+    "mode": "dark",
+    "version": "4.10.3",
+    "width": 390,
+    "overflow": 0,
+    "passes": 20,
+    "incomplete": [],
+    "violations": [],
+    "errors": []
+  },
+  {
+    "name": "Agent Workflow",
+    "mode": "dark",
+    "version": "4.10.3",
+    "width": 390,
+    "overflow": 0,
+    "passes": 20,
+    "incomplete": [],
+    "violations": [],
+    "errors": []
+  }
+]

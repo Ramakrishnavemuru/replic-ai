@@ -1,0 +1,8 @@
+# Activity, limits and replay
+
+The timeline follows SQL events. An event includes its monotonic database ID, workflow, agent, stage action, UTC timestamp, duration when measured, status, optional tool, related artifact IDs and a safe error class. Job start comes from the worker's recorded start. No timers synthesize progress. The browser consumes `GET /api/v1/workflows/{id}/stream` with SSE. The session reconnects with Last-Event-ID. An authenticated `events?after=` query provides replay. A short-lived stream checks ownership on opening and reads small batches.
+
+Defaults are 80 stages, 300 tool calls, three optional provider calls, 32,000 reserved tokens, six external calls, eight retrieval operations, one graph hop, three repair attempts, 20 runs, 12 optimization trials, 2,400 worker seconds and 512 MiB for generated worker artifacts. Review the live capability endpoint for environment-specific CPU, memory and deadlines. A workflow can have only one active worker job. At submission it reserves the full sandbox timeout and 32 MiB. Observation reconciles measured time and rounded artifact size. Human waiting, scheduling and SQL document storage are outside the worker budget. Provider retries are disabled for the optional focus selection. Token reservations are reconciled when usage is available. No monetary estimates are shown.
+
+Exhaustion interrupts the workflow with a recorded reason. Changes to an active protocol require a new draft. External services have their own deadlines. The in-process MCP deadline rejects late responses and rolls back writes but cannot preempt a stuck native extension. Use a process supervisor and SQL monitoring in deployment.
+

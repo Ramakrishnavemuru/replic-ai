@@ -1,0 +1,420 @@
+{
+  "status": 200,
+  "workflow": {
+    "workspace_id": 1,
+    "owner_id": 1,
+    "request_key": "followup-2026-cancellation",
+    "objective": "Control test of cancellation during an active Wine validation trial. No final evaluation.",
+    "kind": "optimization",
+    "inputs": {
+      "workspace_id": 1,
+      "objective": "Control test of cancellation during an active Wine validation trial. No final evaluation.",
+      "workflow_type": "optimization",
+      "paper_ids": [
+        1,
+        2
+      ],
+      "claim_id": "aab0a3da-b92b-447d-874a-b7b8bce1d320",
+      "dataset_version_id": "1c413fd4-01f9-4d06-9508-0bd0a451ae78",
+      "baseline_id": "4e0c5590-c4be-412e-9e6b-eb2c67d4d595",
+      "gap_id": null,
+      "settings": null,
+      "depth": 6,
+      "mode": "automatic",
+      "discovery_provider": null,
+      "use_ai": false,
+      "memory": true,
+      "reflection": true,
+      "budget": {
+        "tool_calls": 300,
+        "steps": 80,
+        "llm_calls": 3,
+        "tokens": 32000,
+        "external": 6,
+        "retrievals": 8,
+        "graph_depth": 1,
+        "repairs": 3,
+        "runs": 20,
+        "trials": 12,
+        "seconds": 2400,
+        "concurrent": 1,
+        "artifact_mb": 512
+      },
+      "search": {
+        "metric": "silhouette",
+        "sampler": "grid",
+        "seed": 42,
+        "trials": 1,
+        "seconds": 240,
+        "candidates": [
+          {
+            "hyperparameters": {
+              "n_clusters": 3,
+              "n_init": 10,
+              "init": "k-means++"
+            }
+          }
+        ]
+      },
+      "request_key": "followup-2026-cancellation"
+    },
+    "status": "cancelled",
+    "stage": "trials",
+    "state": {
+      "plan": [
+        "discovery",
+        "retrieval",
+        "comparison",
+        "optimization",
+        "trials",
+        "selection",
+        "submission",
+        "observation",
+        "report"
+      ],
+      "baseline_id": "4e0c5590-c4be-412e-9e6b-eb2c67d4d595",
+      "snapshot_id": null,
+      "gate_id": "f4f25f4c-fff7-4096-a1a4-73eb61ea3ddc",
+      "job_ids": [
+        "80c6c369-130c-4be7-a083-acd5a40fc7d0",
+        "1de6c9e2-b56f-4b29-8fec-c1e4c306f1a3"
+      ],
+      "active_id": null,
+      "results": [
+        "78ac7370-2bbc-4977-b6db-4a0ef1726401",
+        "aa869f03-ba24-4d87-9a2a-f2819507976e"
+      ],
+      "study_id": "0a3178a8-9b58-4ee0-bbfe-9f9ff0bc7c57",
+      "hypothesis_id": null,
+      "verification_id": null,
+      "evidence": [
+        "7dd91815-f787-5fa8-8dd8-78f103cce329",
+        "a497cdeb-7f10-54db-9557-4bd3a8aa322d",
+        "2a638d4c-67a2-5178-be0e-b0c2e1c7499b",
+        "d768fe22-d177-5d98-a61e-2a9261218ffe",
+        "c4c55224-00d3-589a-90c5-f7a53aed578d",
+        "cc34aec3-b86c-5c4c-a75a-5c2d329cda55"
+      ],
+      "retries": {},
+      "focus": "measurement",
+      "resume_status": null,
+      "reserved": {}
+    },
+    "limits": {
+      "tool_calls": 300,
+      "steps": 80,
+      "llm_calls": 3,
+      "tokens": 32000,
+      "external": 6,
+      "retrievals": 8,
+      "graph_depth": 1,
+      "repairs": 3,
+      "runs": 20,
+      "trials": 12,
+      "seconds": 2400,
+      "concurrent": 1,
+      "artifact_mb": 512
+    },
+    "used": {
+      "steps": 8,
+      "tool_calls": 17,
+      "retrievals": 1,
+      "runs": 2,
+      "seconds": 4,
+      "artifact_mb": 2,
+      "trials": 1
+    },
+    "reason": "",
+    "updated_at": "2026-12-23T05:16:38.754199+00:00",
+    "revision": 39,
+    "id": "5698b84d-6160-489c-99b3-a30fcccf0958",
+    "created_at": "2026-12-23T05:10:37.110869+00:00"
+  },
+  "study": {
+    "baseline_id": "4e0c5590-c4be-412e-9e6b-eb2c67d4d595",
+    "spec": {
+      "baseline_id": "4e0c5590-c4be-412e-9e6b-eb2c67d4d595",
+      "version_id": "1c413fd4-01f9-4d06-9508-0bd0a451ae78",
+      "metric": "silhouette",
+      "direction": "maximize",
+      "sampler": "grid",
+      "seed": 42,
+      "trials": 1,
+      "seconds": 240,
+      "maximum_worker_seconds": 180,
+      "tie_break": "Lowest measured CPU seconds among tied candidates",
+      "protocol": "One validation control plus sampled candidates. Inner 80/20 split on baseline training rows only. Preprocessing fit on inner training rows.",
+      "limitation": "The original benchmark was already used. Final evaluation is exploratory and requires separate approval.",
+      "development_sha256": "a9f82ae0e49c87be98ac050a7e1687d8325bea1fb226bbfc3d2de0c5b041eb0a",
+      "candidates": [
+        {
+          "algorithm": "kmeans",
+          "hyperparameters": {
+            "n_clusters": 2,
+            "init": "k-means++",
+            "n_init": 10,
+            "max_iter": 300,
+            "tol": 0.0001,
+            "algorithm": "lloyd"
+          },
+          "scaling": "standard",
+          "balance": "none",
+          "features": [
+            "alcohol",
+            "malic_acid",
+            "ash",
+            "alcalinity_of_ash",
+            "magnesium",
+            "total_phenols",
+            "flavanoids",
+            "nonflavanoid_phenols",
+            "proanthocyanins",
+            "color_intensity",
+            "hue",
+            "od280/od315_of_diluted_wines",
+            "proline"
+          ]
+        },
+        {
+          "algorithm": "kmeans",
+          "hyperparameters": {
+            "n_clusters": 3,
+            "init": "k-means++",
+            "n_init": 10,
+            "max_iter": 300,
+            "tol": 0.0001,
+            "algorithm": "lloyd"
+          },
+          "scaling": "standard",
+          "balance": "none",
+          "features": [
+            "alcohol",
+            "malic_acid",
+            "ash",
+            "alcalinity_of_ash",
+            "magnesium",
+            "total_phenols",
+            "flavanoids",
+            "nonflavanoid_phenols",
+            "proanthocyanins",
+            "color_intensity",
+            "hue",
+            "od280/od315_of_diluted_wines",
+            "proline"
+          ]
+        }
+      ],
+      "ids": [
+        "258288a0-8feb-4754-859e-ac6ef7035282",
+        "3fc04f56-13b8-41f1-9cdd-2f7abc3c9ac4"
+      ]
+    },
+    "status": "cancelled",
+    "results": {
+      "completed": 1,
+      "successful": 1,
+      "failed": 0,
+      "pruned": 0,
+      "baseline_validation": 0.24401634598915029,
+      "best_validation": 0.22011437293207375,
+      "difference": -0.02390197305707653,
+      "absolute_difference": 0.02390197305707653,
+      "relative_improvement": -0.09795234397182263,
+      "improved": false,
+      "best_configuration": {
+        "algorithm": "kmeans",
+        "hyperparameters": {
+          "n_clusters": 3,
+          "init": "k-means++",
+          "n_init": 10,
+          "max_iter": 300,
+          "tol": 0.0001,
+          "algorithm": "lloyd"
+        },
+        "scaling": "standard",
+        "balance": "none",
+        "features": [
+          "alcohol",
+          "malic_acid",
+          "ash",
+          "alcalinity_of_ash",
+          "magnesium",
+          "total_phenols",
+          "flavanoids",
+          "nonflavanoid_phenols",
+          "proanthocyanins",
+          "color_intensity",
+          "hue",
+          "od280/od315_of_diluted_wines",
+          "proline"
+        ]
+      },
+      "best_trial_id": "5db3ca4e-a9ba-4983-93dd-aa4cad4b6fc1",
+      "total_cpu_seconds": 1.3186419999999996,
+      "peak_kib": 157492,
+      "total_duration": 3.085281,
+      "limitation": "The original benchmark was already used. Final evaluation is exploratory and requires separate approval."
+    },
+    "gate_id": "f4f25f4c-fff7-4096-a1a4-73eb61ea3ddc",
+    "flow_id": "5698b84d-6160-489c-99b3-a30fcccf0958",
+    "id": "0a3178a8-9b58-4ee0-bbfe-9f9ff0bc7c57",
+    "created_at": "2026-12-23T05:10:37.721997+00:00",
+    "trials": [
+      {
+        "study_id": "0a3178a8-9b58-4ee0-bbfe-9f9ff0bc7c57",
+        "number": -1,
+        "job_id": "80c6c369-130c-4be7-a083-acd5a40fc7d0",
+        "params": {
+          "candidate": 0,
+          "configuration": {
+            "algorithm": "kmeans",
+            "hyperparameters": {
+              "n_clusters": 2,
+              "init": "k-means++",
+              "n_init": 10,
+              "max_iter": 300,
+              "tol": 0.0001,
+              "algorithm": "lloyd"
+            },
+            "scaling": "standard",
+            "balance": "none",
+            "features": [
+              "alcohol",
+              "malic_acid",
+              "ash",
+              "alcalinity_of_ash",
+              "magnesium",
+              "total_phenols",
+              "flavanoids",
+              "nonflavanoid_phenols",
+              "proanthocyanins",
+              "color_intensity",
+              "hue",
+              "od280/od315_of_diluted_wines",
+              "proline"
+            ]
+          }
+        },
+        "status": "completed",
+        "value": 0.24401634598915029,
+        "cost": {
+          "artifact_mb": 1,
+          "seconds": 2,
+          "training_seconds": 0.013504022999995868,
+          "inference_seconds": 5.420000093181443e-07,
+          "cpu_seconds": 0.6813099999999999,
+          "peak_kib": 157464,
+          "duration": 1.648437
+        },
+        "id": "ac13245a-0db9-49b4-becd-7b2a3f89ce0f",
+        "created_at": "2026-12-23T05:13:25.645581+00:00",
+        "run_id": "78ac7370-2bbc-4977-b6db-4a0ef1726401"
+      },
+      {
+        "study_id": "0a3178a8-9b58-4ee0-bbfe-9f9ff0bc7c57",
+        "number": 0,
+        "job_id": "1de6c9e2-b56f-4b29-8fec-c1e4c306f1a3",
+        "params": {
+          "journal": [
+            {
+              "op_code": 0,
+              "worker_id": "a2d7870c-af9a-41f0-822a-be08c3aea302-8443795904",
+              "study_name": "0a3178a8-9b58-4ee0-bbfe-9f9ff0bc7c57",
+              "directions": [
+                2
+              ]
+            },
+            {
+              "op_code": 4,
+              "worker_id": "a2d7870c-af9a-41f0-822a-be08c3aea302-8443795904",
+              "study_id": 0,
+              "datetime_start": "2026-12-23T10:43:27.555176"
+            },
+            {
+              "op_code": 9,
+              "worker_id": "a2d7870c-af9a-41f0-822a-be08c3aea302-8443795904",
+              "trial_id": 0,
+              "system_attr": {
+                "search_space": {
+                  "candidate": [
+                    1
+                  ]
+                }
+              }
+            },
+            {
+              "op_code": 9,
+              "worker_id": "a2d7870c-af9a-41f0-822a-be08c3aea302-8443795904",
+              "trial_id": 0,
+              "system_attr": {
+                "grid_id": 0
+              }
+            },
+            {
+              "op_code": 5,
+              "worker_id": "a2d7870c-af9a-41f0-822a-be08c3aea302-8443795904",
+              "trial_id": 0,
+              "param_name": "candidate",
+              "param_value_internal": 0,
+              "distribution": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [1]}}"
+            },
+            {
+              "op_code": 6,
+              "worker_id": "694b8f31-2d30-4c08-b498-761f55efe636-8443795904",
+              "trial_id": 0,
+              "state": 1,
+              "values": [
+                0.22011437293207375
+              ],
+              "datetime_complete": "2026-12-23T10:43:59.739444"
+            }
+          ],
+          "candidate": 1,
+          "configuration": {
+            "algorithm": "kmeans",
+            "hyperparameters": {
+              "n_clusters": 3,
+              "init": "k-means++",
+              "n_init": 10,
+              "max_iter": 300,
+              "tol": 0.0001,
+              "algorithm": "lloyd"
+            },
+            "scaling": "standard",
+            "balance": "none",
+            "features": [
+              "alcohol",
+              "malic_acid",
+              "ash",
+              "alcalinity_of_ash",
+              "magnesium",
+              "total_phenols",
+              "flavanoids",
+              "nonflavanoid_phenols",
+              "proanthocyanins",
+              "color_intensity",
+              "hue",
+              "od280/od315_of_diluted_wines",
+              "proline"
+            ]
+          }
+        },
+        "status": "completed",
+        "value": 0.22011437293207375,
+        "cost": {
+          "artifact_mb": 1,
+          "seconds": 2,
+          "training_seconds": 0.012090153999992026,
+          "inference_seconds": 2.499999993688107e-07,
+          "cpu_seconds": 0.6373319999999999,
+          "peak_kib": 157492,
+          "duration": 1.436844
+        },
+        "id": "5db3ca4e-a9ba-4983-93dd-aa4cad4b6fc1",
+        "created_at": "2026-12-23T05:13:27.555670+00:00",
+        "run_id": "aa869f03-ba24-4d87-9a2a-f2819507976e"
+      }
+    ]
+  },
+  "scope": "Closed after both measurements, without selection or further jobs."
+}

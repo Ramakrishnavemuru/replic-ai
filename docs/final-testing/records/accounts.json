@@ -1,0 +1,10 @@
+{
+  "unauthorized": 401,
+  "entry_ms": 505,
+  "invalid": "Enter a valid email and a password of at least 12 characters to create an account.",
+  "account": true,
+  "duplicate": "Email already registered",
+  "invalid_password": "Invalid credentials",
+  "login": true,
+  "invalid_pdf": "Choose nonempty PDF files up to 50 MB each."
+}

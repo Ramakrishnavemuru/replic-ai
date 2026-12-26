@@ -1,0 +1,4 @@
+{
+  "persisted": true,
+  "diff": "--- original\n\n+++ proposed\n\n@@ -1,4 +1,4 @@\n\n-# Reviewed configuration SHA-256 7116485d24be68a6d08e260bfdb4c4b2273bbb2e1ee33f56859092a0ee218733\n\n+# Reviewed configuration SHA-256 256b31c3f5ac3f1bf6a93d15addde56b8c8951363ae8bd55bc10e66f5b626ffc\n\n \"\"\"ReplicAI trusted template v1. Inputs and split IDs are fixed before approval.\"\"\"\n\n \n\n import json\n\n@@ -385,7 +385,7 @@\n\n     \"z\"\n\n   ],\n\n   \"hyperparameters\": {\n\n-    \"n_neighbors\": 20\n\n+    \"n_neighbors\": 5\n\n   },\n\n   \"preprocessing\": {\n\n     \"balance\": \"under\",\n"
+}

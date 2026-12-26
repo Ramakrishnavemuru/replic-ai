@@ -1,0 +1,234 @@
+{
+  "eba4db9a-b032-4f03-928c-bacde7034eb9": {
+    "NetworkMode": "none",
+    "Memory": 805306368,
+    "MemorySwap": 805306368,
+    "CpuQuota": 100000,
+    "CpuPeriod": 100000,
+    "NanoCpus": 1000000000,
+    "PidsLimit": 64,
+    "ReadonlyRootfs": true,
+    "CapDrop": [
+      "CAP_CHOWN",
+      "CAP_DAC_OVERRIDE",
+      "CAP_FOWNER",
+      "CAP_FSETID",
+      "CAP_KILL",
+      "CAP_NET_BIND_SERVICE",
+      "CAP_SETFCAP",
+      "CAP_SETGID",
+      "CAP_SETPCAP",
+      "CAP_SETUID",
+      "CAP_SYS_CHROOT"
+    ],
+    "SecurityOpt": [
+      "no-new-privileges"
+    ],
+    "user": "65534:65534",
+    "image": "58664acb780406952b52c2dd9ad0ec4f72df7e35135dce0d99e16cd5ef8ad8c7",
+    "state": "running"
+  },
+  "57803967-3e6f-4ed9-90cb-33cb3f82e4a0": {
+    "NetworkMode": "none",
+    "Memory": 805306368,
+    "MemorySwap": 805306368,
+    "CpuQuota": 100000,
+    "CpuPeriod": 100000,
+    "NanoCpus": 1000000000,
+    "PidsLimit": 64,
+    "ReadonlyRootfs": true,
+    "CapDrop": [
+      "CAP_CHOWN",
+      "CAP_DAC_OVERRIDE",
+      "CAP_FOWNER",
+      "CAP_FSETID",
+      "CAP_KILL",
+      "CAP_NET_BIND_SERVICE",
+      "CAP_SETFCAP",
+      "CAP_SETGID",
+      "CAP_SETPCAP",
+      "CAP_SETUID",
+      "CAP_SYS_CHROOT"
+    ],
+    "SecurityOpt": [
+      "no-new-privileges"
+    ],
+    "user": "65534:65534",
+    "image": "58664acb780406952b52c2dd9ad0ec4f72df7e35135dce0d99e16cd5ef8ad8c7",
+    "state": "running"
+  },
+  "f0454252-c89c-4549-990e-4310b17c4d3d": {
+    "NetworkMode": "none",
+    "Memory": 805306368,
+    "MemorySwap": 805306368,
+    "CpuQuota": 100000,
+    "CpuPeriod": 100000,
+    "NanoCpus": 1000000000,
+    "PidsLimit": 64,
+    "ReadonlyRootfs": true,
+    "CapDrop": [
+      "CAP_CHOWN",
+      "CAP_DAC_OVERRIDE",
+      "CAP_FOWNER",
+      "CAP_FSETID",
+      "CAP_KILL",
+      "CAP_NET_BIND_SERVICE",
+      "CAP_SETFCAP",
+      "CAP_SETGID",
+      "CAP_SETPCAP",
+      "CAP_SETUID",
+      "CAP_SYS_CHROOT"
+    ],
+    "SecurityOpt": [
+      "no-new-privileges"
+    ],
+    "user": "65534:65534",
+    "image": "58664acb780406952b52c2dd9ad0ec4f72df7e35135dce0d99e16cd5ef8ad8c7",
+    "state": "running"
+  },
+  "3ded11b9-5e50-482a-a401-4d46e64b2977": {
+    "NetworkMode": "none",
+    "Memory": 805306368,
+    "MemorySwap": 805306368,
+    "CpuQuota": 100000,
+    "CpuPeriod": 100000,
+    "NanoCpus": 1000000000,
+    "PidsLimit": 64,
+    "ReadonlyRootfs": true,
+    "CapDrop": [
+      "CAP_CHOWN",
+      "CAP_DAC_OVERRIDE",
+      "CAP_FOWNER",
+      "CAP_FSETID",
+      "CAP_KILL",
+      "CAP_NET_BIND_SERVICE",
+      "CAP_SETFCAP",
+      "CAP_SETGID",
+      "CAP_SETPCAP",
+      "CAP_SETUID",
+      "CAP_SYS_CHROOT"
+    ],
+    "SecurityOpt": [
+      "no-new-privileges"
+    ],
+    "user": "65534:65534",
+    "image": "58664acb780406952b52c2dd9ad0ec4f72df7e35135dce0d99e16cd5ef8ad8c7",
+    "state": "running"
+  },
+  "3f6233fb-6daa-4e7a-bd3e-368d7bb7d3f7": {
+    "NetworkMode": "none",
+    "Memory": 805306368,
+    "MemorySwap": 805306368,
+    "CpuQuota": 100000,
+    "CpuPeriod": 100000,
+    "NanoCpus": 1000000000,
+    "PidsLimit": 64,
+    "ReadonlyRootfs": true,
+    "CapDrop": [
+      "CAP_CHOWN",
+      "CAP_DAC_OVERRIDE",
+      "CAP_FOWNER",
+      "CAP_FSETID",
+      "CAP_KILL",
+      "CAP_NET_BIND_SERVICE",
+      "CAP_SETFCAP",
+      "CAP_SETGID",
+      "CAP_SETPCAP",
+      "CAP_SETUID",
+      "CAP_SYS_CHROOT"
+    ],
+    "SecurityOpt": [
+      "no-new-privileges"
+    ],
+    "user": "65534:65534",
+    "image": "58664acb780406952b52c2dd9ad0ec4f72df7e35135dce0d99e16cd5ef8ad8c7",
+    "state": "running"
+  },
+  "4e8650ed-1415-45d8-8dd3-0bae111b2a73": {
+    "NetworkMode": "none",
+    "Memory": 805306368,
+    "MemorySwap": 805306368,
+    "CpuQuota": 100000,
+    "CpuPeriod": 100000,
+    "NanoCpus": 1000000000,
+    "PidsLimit": 64,
+    "ReadonlyRootfs": true,
+    "CapDrop": [
+      "CAP_CHOWN",
+      "CAP_DAC_OVERRIDE",
+      "CAP_FOWNER",
+      "CAP_FSETID",
+      "CAP_KILL",
+      "CAP_NET_BIND_SERVICE",
+      "CAP_SETFCAP",
+      "CAP_SETGID",
+      "CAP_SETPCAP",
+      "CAP_SETUID",
+      "CAP_SYS_CHROOT"
+    ],
+    "SecurityOpt": [
+      "no-new-privileges"
+    ],
+    "user": "65534:65534",
+    "image": "58664acb780406952b52c2dd9ad0ec4f72df7e35135dce0d99e16cd5ef8ad8c7",
+    "state": "running"
+  },
+  "4e0c5590-c4be-412e-9e6b-eb2c67d4d595": {
+    "NetworkMode": "none",
+    "Memory": 805306368,
+    "MemorySwap": 805306368,
+    "CpuQuota": 100000,
+    "CpuPeriod": 100000,
+    "NanoCpus": 1000000000,
+    "PidsLimit": 64,
+    "ReadonlyRootfs": true,
+    "CapDrop": [
+      "CAP_CHOWN",
+      "CAP_DAC_OVERRIDE",
+      "CAP_FOWNER",
+      "CAP_FSETID",
+      "CAP_KILL",
+      "CAP_NET_BIND_SERVICE",
+      "CAP_SETFCAP",
+      "CAP_SETGID",
+      "CAP_SETPCAP",
+      "CAP_SETUID",
+      "CAP_SYS_CHROOT"
+    ],
+    "SecurityOpt": [
+      "no-new-privileges"
+    ],
+    "user": "65534:65534",
+    "image": "58664acb780406952b52c2dd9ad0ec4f72df7e35135dce0d99e16cd5ef8ad8c7",
+    "state": "running"
+  },
+  "56a95c02-d9b8-4876-a4ed-4ade69de541e": {
+    "NetworkMode": "none",
+    "Memory": 805306368,
+    "MemorySwap": 805306368,
+    "CpuQuota": 100000,
+    "CpuPeriod": 100000,
+    "NanoCpus": 1000000000,
+    "PidsLimit": 64,
+    "ReadonlyRootfs": true,
+    "CapDrop": [
+      "CAP_CHOWN",
+      "CAP_DAC_OVERRIDE",
+      "CAP_FOWNER",
+      "CAP_FSETID",
+      "CAP_KILL",
+      "CAP_NET_BIND_SERVICE",
+      "CAP_SETFCAP",
+      "CAP_SETGID",
+      "CAP_SETPCAP",
+      "CAP_SETUID",
+      "CAP_SYS_CHROOT"
+    ],
+    "SecurityOpt": [
+      "no-new-privileges"
+    ],
+    "user": "65534:65534",
+    "image": "58664acb780406952b52c2dd9ad0ec4f72df7e35135dce0d99e16cd5ef8ad8c7",
+    "state": "running"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "id": "fbd29a11-bc54-420f-bc12-d467ad57c8a7",
+  "plan_id": "fe751295-ca1d-4ebf-a58f-108a76a9d324",
+  "name": "Research · candidate 1",
+  "version": 1,
+  "automation": {
+    "workflow_id": "50e87014-2911-4511-928b-d2a2d2bb866c",
+    "operation": "candidate 1",
+    "role": "validation",
+    "development_sha256": "a9f82ae0e49c87be98ac050a7e1687d8325bea1fb226bbfc3d2de0c5b041eb0a",
+    "baseline_id": "4e0c5590-c4be-412e-9e6b-eb2c67d4d595",
+    "partition": "validation",
+    "inductive": true
+  },
+  "algorithm": "kmeans",
+  "paper": "Feature Standardization and K-Means Clustering on Iris and Wine",
+  "dataset": "Wine",
+  "dataset_version": 1,
+  "seed": 42,
+  "status": "cancelled",
+  "error": "Cancelled by reviewer",
+  "exit_code": -9,
+  "created_at": "2026-12-23T05:15:28.461971+00:00",
+  "started_at": "2026-12-23T05:15:28.644968+00:00",
+  "duration": 1.131756,
+  "metrics": {},
+  "verification_status": "not_verified",
+  "verification_id": null,
+  "manifest": {
+    "image_id": "7640f4bbc5baa2e8c8381bfa7af94cd8028c0f09ce7449533f44a6f95e311b50",
+    "review": {
+      "decision": "approved",
+      "reviewed_by": 1,
+      "reviewed_at": "2026-12-23T05:15:26.710572+00:00",
+      "note": "Approved operation 7f72d65f-d295-40f6-b7d2-e35b023e55c6",
+      "warning_review": "acknowledged",
+      "findings": []
+    },
+    "limits": {
+      "image_id": "7640f4bbc5baa2e8c8381bfa7af94cd8028c0f09ce7449533f44a6f95e311b50",
+      "timeout": 90,
+      "memory_mb": 768,
+      "cpus": 1,
+      "pids": 64,
+      "output_bytes": 8388608,
+      "network": "none",
+      "uid": 65534,
+      "extended": true
+    },
+    "approval_id": "122f4b3a-aae2-48ab-a8f4-1c9a02eaa560",
+    "fingerprint": "138e060848a867a1bb9b53877f7cd977cca6a5d30d4c5d42c7604285e4d355a4",
+    "config_version": 1,
+    "code_hash": "dc7e55d99bfb8ffbc0b3521e2e8a6f6250fbda2ca17153a4d05f20b4b78c1d1d",
+    "dataset_sha256": "380c9275f43fdaeada5c66ef9c7a6e70bb36b6516570c81622e4ab99546366af",
+    "mounted_table_sha256": "a9f82ae0e49c87be98ac050a7e1687d8325bea1fb226bbfc3d2de0c5b041eb0a",
+    "split_hash": "e178aacb3f76fc7bba98fa58e5e45b54f14fbccf44e2b01cea7576a23460082f",
+    "preflight_attempts": 1
+  },
+  "logs": "",
+  "events": [
+    {
+      "status": "queued",
+      "message": "Approved workflow operation",
+      "at": "2026-12-23T05:15:28.512016+00:00"
+    },
+    {
+      "status": "preparing_sandbox",
+      "message": "Checking approval and input hashes",
+      "at": "2026-12-23T05:15:28.646025+00:00"
+    },
+    {
+      "status": "running",
+      "message": "Submitted to isolated Podman runtime",
+      "at": "2026-12-23T05:15:28.952935+00:00"
+    },
+    {
+      "status": "cancelling",
+      "message": "Workflow cancelled",
+      "at": "2026-12-23T05:15:28.976812+00:00"
+    },
+    {
+      "status": "cancelled",
+      "message": "Cancelled by reviewer",
+      "at": "2026-12-23T05:15:29.777453+00:00"
+    }
+  ],
+  "artifacts": [
+    {
+      "name": "execution.log",
+      "size": 22,
+      "sha256": "3df178bedfe053736a7c732a728605f08c110a3743f94377191fa81db5fa4c58"
+    },
+    {
+      "name": "execution_manifest.json",
+      "size": 1058,
+      "sha256": "7c432fd62d69abc257dc41172a8c85d31a43f94ea0f42a6f7f3697a937754693"
+    }
+  ]
+}

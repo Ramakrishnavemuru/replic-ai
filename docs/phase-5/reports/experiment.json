@@ -1,0 +1,2128 @@
+{
+  "title": "Experiment reproduction",
+  "kind": "experiment",
+  "version": 1,
+  "workspace": "Reproduction tests",
+  "workspace_id": 1,
+  "key": "ff76aa2e-c069-4bb4-b9b3-60af8d7a85e7",
+  "generated": "2026-12-21T11:28:01.947109+00:00",
+  "conclusion": "Verification snapshot · inconclusive",
+  "rows": [
+    [
+      "Execution",
+      "completed",
+      "Research · repair 1"
+    ],
+    [
+      "Method",
+      "Role",
+      "repair"
+    ],
+    [
+      "Reported",
+      "96653e31-7cb7-4e9d-b0be-cdf8ae4b79be",
+      "claim text = The synthetic classifier achieved 94% accuracy on Example Set.  /  claim type = performance  /  algorithm = Synthetic classifier  /  dataset = Example Set  /  metric = accuracy  /  reported value = 94.0  /  unit = percent  /  experimental settings = None recorded  /  testable = True  /  missing information = Dataset version  /  basis = reported"
+    ],
+    [
+      "Approved",
+      "dataset version",
+      "1"
+    ],
+    [
+      "Approved",
+      "algorithm",
+      "knn"
+    ],
+    [
+      "Approved",
+      "hyperparameters",
+      "n neighbors = 5"
+    ],
+    [
+      "Approved",
+      "features",
+      "x · z"
+    ],
+    [
+      "Approved",
+      "preprocessing",
+      "missing values = median  /  scaling = standard  /  encoding = one_hot  /  categorical = None recorded  /  numeric = x · z  /  balance = under  /  outliers = none  /  remove constants = False  /  pca = Not reported"
+    ],
+    [
+      "Approved",
+      "split configuration",
+      "strategy = stratified  /  test size = 0.2  /  validation size = 0.15  /  folds = 5  /  random seed = 42  /  group column = Not reported  /  time column = Not reported"
+    ],
+    [
+      "Approved",
+      "verification tolerance",
+      "accuracy = 0.02  /  balanced accuracy = 0.02"
+    ],
+    [
+      "Approved",
+      "methodology deviations",
+      "Algorithm differs or is not reported. Treat as an approximation. · KNN neighborhood changed after failed training. New experimental configuration."
+    ],
+    [
+      "Approved",
+      "limitations",
+      "Floating point libraries, CPU and thread scheduling can affect repeatability. · Classification reports pool held-out predictions. Scalar metrics use the unweighted fold mean."
+    ],
+    [
+      "Dataset",
+      "Example Set",
+      "be3ba23b6bd134667d9bb35b93833d6c1c77efd669a7733aa9d6eea7282d77ff"
+    ],
+    [
+      "Code",
+      "Version 1",
+      "e309c9d094c1a608bba5ca4e7e3018f0238e683b94050a3fb58c13c71ebb8df5"
+    ],
+    [
+      "Execution",
+      "Environment",
+      "python = 3.11.18  /  machine = aarch64  /  versions = numpy = 2.2.6  /  pandas = 2.3.3  /  scikit-learn = 1.5.2  /  scipy = 1.13.1"
+    ],
+    [
+      "Measured",
+      "accuracy",
+      "1.0"
+    ],
+    [
+      "Measured",
+      "balanced_accuracy",
+      "1.0"
+    ],
+    [
+      "Comparison",
+      "accuracy",
+      "published = 94.0  /  observed = 100.0  /  signed = 6.0  /  absolute = 6.0  /  relative = 0.06382978723404255  /  unit = percentage points  /  tolerance = 2.0  /  within = False  /  direction = higher"
+    ],
+    [
+      "Conditions",
+      "insufficient_information",
+      "Different random_seed · Missing or ambiguous algorithm · Missing or ambiguous dataset_version · Missing or ambiguous features · Missing or ambiguous hardware · Missing or ambiguous hyperparameters · Missing or ambiguous metric_definition · Missing or ambiguous preprocessing · Missing or ambiguous protocol · Missing or ambiguous samples · Missing or ambiguous software_dependencies · Missing or ambiguous split · Missing or ambiguous statistics · Missing or ambiguous target_column · Missing or ambiguous task · Metric needs an accepted, literal source citation · Outside the predefined absolute tolerance. One run cannot establish contradiction."
+    ],
+    [
+      "Limits",
+      "Interpretation",
+      "Floating point libraries, CPU and thread scheduling can affect repeatability. · Classification reports pool held-out predictions. Scalar metrics use the unweighted fold mean. · No causal attribution. Repeated runs on shared data are dependent. No population confidence interval is inferred. · A dataset name alone does not establish identity. Missing evidence and unreviewed claims limit conclusions."
+    ],
+    [
+      "Citation",
+      "Source · p. 2",
+      "The synthetic classifier achieved 94% accuracy on Example Set."
+    ],
+    [
+      "Interpretation",
+      "Limits",
+      "Verification snapshot · inconclusive"
+    ]
+  ],
+  "sources": [
+    {
+      "page_number": 2,
+      "section": "Results",
+      "evidence_text": "The synthetic classifier achieved 94% accuracy on Example Set."
+    }
+  ],
+  "chart": [],
+  "record": {
+    "run": {
+      "id": "ff76aa2e-c069-4bb4-b9b3-60af8d7a85e7",
+      "plan_id": "0d0cf985-faaa-4e06-bef7-3880e983bd41",
+      "name": "Research · repair 1",
+      "version": 1,
+      "automation": {
+        "workflow_id": "8c6e0236-f74b-40ef-a74a-ae60f7b1472c",
+        "operation": "repair 1",
+        "role": "repair"
+      },
+      "algorithm": "knn",
+      "paper": "Synthetic Research Study",
+      "dataset": "Example Set",
+      "dataset_version": 1,
+      "seed": 42,
+      "status": "completed",
+      "error": null,
+      "exit_code": 0,
+      "created_at": "2026-12-21T11:27:44.985456+00:00",
+      "started_at": "2026-12-21T11:27:45.033321+00:00",
+      "duration": 1.628754,
+      "metrics": {
+        "accuracy": {
+          "value": 1.0,
+          "status": "measured",
+          "folds": [
+            1.0
+          ],
+          "aggregation": "unweighted fold mean",
+          "split": "stratified",
+          "definition": "accuracy"
+        },
+        "balanced_accuracy": {
+          "value": 1.0,
+          "status": "measured",
+          "folds": [
+            1.0
+          ],
+          "aggregation": "unweighted fold mean",
+          "split": "stratified",
+          "definition": "balanced accuracy"
+        }
+      },
+      "verification_status": "inconclusive",
+      "verification_id": "b56ddd33-8cac-4f5f-968a-49dd37868551",
+      "manifest": {
+        "image_id": "cedd0ddc0a0f0c6de690b2bbfaed963f882261a99f27f7956a9662d3eb6bdc37",
+        "review": {
+          "decision": "approved",
+          "reviewed_by": 1,
+          "reviewed_at": "2026-12-21T11:27:44.964830+00:00",
+          "warning_review": "acknowledged",
+          "findings": []
+        },
+        "limits": {
+          "image_id": "cedd0ddc0a0f0c6de690b2bbfaed963f882261a99f27f7956a9662d3eb6bdc37",
+          "timeout": 90,
+          "memory_mb": 768,
+          "cpus": 1,
+          "pids": 64,
+          "output_bytes": 8388608,
+          "network": "none",
+          "uid": 65534,
+          "extended": true
+        },
+        "approval_id": "95e6bded-04ae-4591-a276-21537af33a2e",
+        "fingerprint": "742ca0c008df793cb338a2519c7085bd7ca8b74ac9fcc1fab10598750f5c7645",
+        "config_version": 1,
+        "code_hash": "e309c9d094c1a608bba5ca4e7e3018f0238e683b94050a3fb58c13c71ebb8df5",
+        "dataset_sha256": "be3ba23b6bd134667d9bb35b93833d6c1c77efd669a7733aa9d6eea7282d77ff",
+        "mounted_table_sha256": "55d01af6ee5b6fef236271be3f54df882411343931dd4c90377cd87dfe1e11bd",
+        "split_hash": "67ef72c8b04fc46f794392b490bf1870cb94f30ed242fe810110c6e40db2e17a",
+        "preflight_attempts": 1,
+        "resources": {
+          "training_seconds": 0.002963023000006615,
+          "inference_seconds": 0.0015840949999983422,
+          "seconds": 0.010030077999999776,
+          "cpu_seconds": 0.7851899999999999,
+          "peak_kib": 157020
+        },
+        "environment": {
+          "python": "3.11.18",
+          "machine": "aarch64",
+          "versions": {
+            "numpy": "2.2.6",
+            "pandas": "2.3.3",
+            "scikit-learn": "1.5.2",
+            "scipy": "1.13.1"
+          }
+        },
+        "classes": [
+          "0",
+          "1"
+        ],
+        "confusion": [
+          [
+            6,
+            0
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "classification_report": {
+          "0": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 6.0
+          },
+          "1": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 2.0
+          },
+          "accuracy": 1.0,
+          "macro avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 8.0
+          },
+          "weighted avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 8.0
+          }
+        },
+        "roc": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.5
+          ],
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.3333333333333333,
+            1.0
+          ],
+          [
+            1.0,
+            1.0
+          ]
+        ],
+        "pr": [
+          [
+            1.0,
+            0.25
+          ],
+          [
+            1.0,
+            0.5
+          ],
+          [
+            1.0,
+            0.6666666666666666
+          ],
+          [
+            1.0,
+            1.0
+          ],
+          [
+            0.5,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "logs": "Fitting training partition 1\nEvaluated partition 1",
+      "events": [
+        {
+          "status": "queued",
+          "message": "Approved workflow operation",
+          "at": "2026-12-21T11:27:45.031684+00:00"
+        },
+        {
+          "status": "preparing_sandbox",
+          "message": "Checking approval and input hashes",
+          "at": "2026-12-21T11:27:45.033944+00:00"
+        },
+        {
+          "status": "running",
+          "message": "Submitted to isolated Podman runtime",
+          "at": "2026-12-21T11:27:45.327152+00:00"
+        },
+        {
+          "status": "running",
+          "message": "Fitting training partition 1\nEvaluated partition 1",
+          "at": "2026-12-21T11:27:46.351483+00:00"
+        },
+        {
+          "status": "evaluating",
+          "message": "Validating prediction rows, metrics and environment",
+          "at": "2026-12-21T11:27:46.657334+00:00"
+        },
+        {
+          "status": "completed",
+          "message": "Validated measurements available for verification",
+          "at": "2026-12-21T11:27:46.662230+00:00"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "experiment_config.json",
+          "size": 8343,
+          "sha256": "fb53e40ddd544244b103792eba1325f0f0619b736f181e4d58585bb00d8e7d8f"
+        },
+        {
+          "name": "experiment.py",
+          "size": 13197,
+          "sha256": "e309c9d094c1a608bba5ca4e7e3018f0238e683b94050a3fb58c13c71ebb8df5"
+        },
+        {
+          "name": "predictions.csv",
+          "size": 158,
+          "sha256": "85f7259bf9e55936d99b8f9a3ef21c39e8ceeb2ad82f4c3d4297a1201531a5b1"
+        },
+        {
+          "name": "resource_usage.json",
+          "size": 165,
+          "sha256": "9ec11db20f35b91ddc359ace7a9f63c22290e6489df3f4bd5daefb271d6b8523"
+        },
+        {
+          "name": "fit_diagnostics.json",
+          "size": 66,
+          "sha256": "6a4be5dbf3b1c23b9d3254eabad4fcd275bcc84b10b48226f540c7394e196b09"
+        },
+        {
+          "name": "indices.json",
+          "size": 148,
+          "sha256": "67ef72c8b04fc46f794392b490bf1870cb94f30ed242fe810110c6e40db2e17a"
+        },
+        {
+          "name": "confusion_matrix.json",
+          "size": 13,
+          "sha256": "a9e99416a1c3cc943f86cd95417c311c99f795e67a3ba9dc6068692184a44eab"
+        },
+        {
+          "name": "classification_report.json",
+          "size": 291,
+          "sha256": "c2e5a27d127d937b861889774a56e2248f0c921ea0e593df7e81cf940fbdf9cd"
+        },
+        {
+          "name": "roc.json",
+          "size": 66,
+          "sha256": "6295db2c7b448fd639c41d87a3a2c7617cd802f7e99c8cf9734d949d1766814c"
+        },
+        {
+          "name": "pr.json",
+          "size": 77,
+          "sha256": "d4c54bc3fdb5ed3a9d28846f3254814040d145f9d5ccdcc043f22a9303d38e35"
+        },
+        {
+          "name": "metrics.json",
+          "size": 301,
+          "sha256": "8096c7da2032e4684ec8db24d71ac1fda75b30fe519e16fc07c7abbbee660af3"
+        },
+        {
+          "name": "execution.log",
+          "size": 100,
+          "sha256": "c4f791e1d3c851211c5e38332972f6c9191b42209189003d3a9f9b42f0c9bef4"
+        },
+        {
+          "name": "execution_manifest.json",
+          "size": 1894,
+          "sha256": "1db1a9e9b90573a644aa27f52fc9f941c3b0bbbd45135120f979bc59d32c3c10"
+        }
+      ]
+    },
+    "configuration": {
+      "features": [
+        "x",
+        "z"
+      ],
+      "split_configuration": {
+        "strategy": "stratified",
+        "test_size": 0.2,
+        "validation_size": 0.15,
+        "folds": 5,
+        "random_seed": 42,
+        "group_column": null,
+        "time_column": null
+      },
+      "algorithm": "knn",
+      "hyperparameters": {
+        "n_neighbors": 5
+      },
+      "preprocessing": {
+        "missing_values": "median",
+        "scaling": "standard",
+        "encoding": "one_hot",
+        "categorical": [],
+        "numeric": [
+          "x",
+          "z"
+        ],
+        "balance": "under",
+        "outliers": "none",
+        "remove_constants": false,
+        "pca": null
+      },
+      "evaluation_metrics": [
+        "accuracy",
+        "balanced_accuracy"
+      ],
+      "verification_tolerance": {
+        "accuracy": 0.02,
+        "balanced_accuracy": 0.02
+      },
+      "assumptions": [],
+      "methodology_deviations": [
+        "Algorithm differs or is not reported. Treat as an approximation.",
+        "KNN neighborhood changed after failed training. New experimental configuration."
+      ],
+      "positive_label": null,
+      "experiment_id": "0d0cf985-faaa-4e06-bef7-3880e983bd41",
+      "version": 1,
+      "workspace_id": 1,
+      "paper_id": 1,
+      "paper_title": "Synthetic Research Study",
+      "paper_sha256": "6f7e70755db5cd2e2d0e0f28b5d36fe4ee6b25ccc947f7ca3830154df5e25379",
+      "claim_id": "96653e31-7cb7-4e9d-b0be-cdf8ae4b79be",
+      "objective": "The synthetic classifier achieved 94% accuracy on Example Set.",
+      "dataset_id": "f88d1622-989b-401b-8c27-dcb1413aa246",
+      "dataset_version": 1,
+      "dataset": {
+        "id": "f88d1622-989b-401b-8c27-dcb1413aa246",
+        "workspace_id": 1,
+        "owner_id": 1,
+        "name": "Example Set",
+        "description": "",
+        "archived": false,
+        "version": 1,
+        "version_id": "202b3fad-f7e7-4a81-8443-eb686675bbde",
+        "paper_id": 1,
+        "claim_id": "96653e31-7cb7-4e9d-b0be-cdf8ae4b79be",
+        "created_at": "2026-12-21T11:27:42.238808+00:00",
+        "status": "analyzed",
+        "sha256": "be3ba23b6bd134667d9bb35b93833d6c1c77efd669a7733aa9d6eea7282d77ff",
+        "filename": "test.csv",
+        "format": "csv",
+        "bytes": 299,
+        "table_hash": "55d01af6ee5b6fef236271be3f54df882411343931dd4c90377cd87dfe1e11bd",
+        "source": {
+          "provider": "upload",
+          "version": "",
+          "license": ""
+        },
+        "task_type": "classification",
+        "target_column": "y",
+        "rows": 40,
+        "features": 2,
+        "warnings": 0
+      },
+      "task_type": "classification",
+      "target_column": "y",
+      "baseline": "logistic_regression",
+      "quality_hash": "2d998e9347ebc0328e7a9c7a1a9894b77740595e92dd31a16039eb4057faaf61",
+      "split_id": "cd06485f-4c98-48e7-b312-1bf6e786173d",
+      "split_hash": "67ef72c8b04fc46f794392b490bf1870cb94f30ed242fe810110c6e40db2e17a",
+      "leakage": [],
+      "origins": {
+        "features": "user specified",
+        "split_configuration.strategy": "user specified",
+        "split_configuration.test_size": "user specified",
+        "split_configuration.validation_size": "user specified",
+        "split_configuration.folds": "user specified",
+        "split_configuration.random_seed": "user specified",
+        "split_configuration.group_column": "user specified",
+        "split_configuration.time_column": "user specified",
+        "algorithm": "user specified",
+        "hyperparameters.n_neighbors": "user specified",
+        "preprocessing.missing_values": "user specified",
+        "preprocessing.scaling": "user specified",
+        "preprocessing.encoding": "user specified",
+        "preprocessing.categorical": "user specified",
+        "preprocessing.numeric": "user specified",
+        "preprocessing.balance": "user specified",
+        "preprocessing.outliers": "user specified",
+        "preprocessing.remove_constants": "user specified",
+        "preprocessing.pca": "user specified",
+        "evaluation_metrics": "user specified",
+        "verification_tolerance.accuracy": "user specified",
+        "verification_tolerance.balanced_accuracy": "user specified",
+        "assumptions": "user specified",
+        "methodology_deviations": "user specified",
+        "positive_label": "user specified",
+        "task_type": "user specified",
+        "target_column": "user specified",
+        "dataset_id": "user specified",
+        "objective": "reported",
+        "published_results": "reported",
+        "dependencies": "proposed assumption",
+        "resources": "proposed assumption",
+        "baseline": "proposed assumption"
+      },
+      "published_results": [
+        {
+          "id": "96653e31-7cb7-4e9d-b0be-cdf8ae4b79be",
+          "version": 1,
+          "review": "pending",
+          "reported": {
+            "claim_text": "The synthetic classifier achieved 94% accuracy on Example Set.",
+            "claim_type": "performance",
+            "algorithm": "Synthetic classifier",
+            "dataset": "Example Set",
+            "metric": "accuracy",
+            "reported_value": 94.0,
+            "unit": "percent",
+            "experimental_settings": {},
+            "testable": true,
+            "missing_information": [
+              "Dataset version"
+            ],
+            "basis": "reported"
+          },
+          "evidence": [
+            {
+              "page_number": 2,
+              "section": "Results",
+              "evidence_text": "The synthetic classifier achieved 94% accuracy on Example Set."
+            }
+          ]
+        }
+      ],
+      "sources": {
+        "retrieved": [
+          {
+            "chunk_id": "6bde6803-576c-5d40-b1df-76131e627a2c",
+            "paper_id": 1,
+            "paper_title": "Synthetic Research Study",
+            "page_number": 2,
+            "section": "Results",
+            "evidence_text": "The synthetic classifier achieved 94% accuracy on Example Set.",
+            "content_type": "scientific_claim",
+            "source_version": 1,
+            "source_element_ids": [
+              "96653e31-7cb7-4e9d-b0be-cdf8ae4b79be",
+              1
+            ],
+            "claim_id": "96653e31-7cb7-4e9d-b0be-cdf8ae4b79be",
+            "review": "pending",
+            "relationships": []
+          },
+          {
+            "chunk_id": "62fc8a78-a233-5535-81f0-fbadeb24b97c",
+            "paper_id": 1,
+            "paper_title": "Synthetic Research Study",
+            "page_number": 2,
+            "section": "Methodology",
+            "evidence_text": "Method Accuracy =Example 94% Figure 1. Synthetic diagram",
+            "content_type": "methodology",
+            "source_version": 1,
+            "source_element_ids": [
+              7,
+              8,
+              9
+            ],
+            "relationships": []
+          },
+          {
+            "chunk_id": "d9a1977f-f285-5493-b73a-1922dd6383e4",
+            "paper_id": 1,
+            "paper_title": "Synthetic Research Study",
+            "page_number": 2,
+            "section": "Table",
+            "evidence_text": "Table 1. Results Method = =Example | Accuracy = 94%",
+            "content_type": "table",
+            "source_version": 1,
+            "source_element_ids": [
+              1
+            ],
+            "columns": [
+              "Method",
+              "Accuracy"
+            ],
+            "row": [
+              "=Example",
+              "94%"
+            ],
+            "row_index": 0,
+            "relationships": []
+          },
+          {
+            "chunk_id": "9c828883-67f5-56b1-ae8f-f887e1440d28",
+            "paper_id": 1,
+            "paper_title": "Synthetic Research Study",
+            "page_number": 1,
+            "section": "Experimental Setup",
+            "evidence_text": "2. Experimental Setup Dataset name: Example Set Random seed: 27 Batch size: 8",
+            "content_type": "methodology",
+            "source_version": 1,
+            "source_element_ids": [
+              4
+            ],
+            "relationships": []
+          },
+          {
+            "chunk_id": "9dc84556-e9b3-541a-a1a0-5db1e7d7c90d",
+            "paper_id": 1,
+            "paper_title": "Synthetic Research Study",
+            "page_number": 1,
+            "section": null,
+            "evidence_text": "Synthetic Research Study",
+            "content_type": "text",
+            "source_version": 1,
+            "source_element_ids": [
+              1
+            ],
+            "relationships": []
+          }
+        ],
+        "facts": {
+          "dataset": [
+            {
+              "value": "Example Set",
+              "page": 1,
+              "chunk_id": "9c828883-67f5-56b1-ae8f-f887e1440d28"
+            },
+            {
+              "value": "Example Set",
+              "page": 2,
+              "chunk_id": "6bde6803-576c-5d40-b1df-76131e627a2c"
+            }
+          ],
+          "random_seed": [
+            {
+              "value": "27",
+              "page": 1,
+              "chunk_id": "9c828883-67f5-56b1-ae8f-f887e1440d28"
+            }
+          ],
+          "batch_size": [
+            {
+              "value": "8",
+              "page": 1,
+              "chunk_id": "9c828883-67f5-56b1-ae8f-f887e1440d28"
+            }
+          ],
+          "metric": [
+            {
+              "value": "accuracy",
+              "page": 2,
+              "chunk_id": "83993603-6fe0-52a4-b288-3d88ac950776"
+            },
+            {
+              "value": "Accuracy",
+              "page": 2,
+              "chunk_id": "d9a1977f-f285-5493-b73a-1922dd6383e4"
+            },
+            {
+              "value": "accuracy",
+              "page": 2,
+              "chunk_id": "6bde6803-576c-5d40-b1df-76131e627a2c"
+            }
+          ],
+          "measurement": [
+            {
+              "value": "94% accuracy",
+              "page": 2,
+              "chunk_id": "83993603-6fe0-52a4-b288-3d88ac950776"
+            },
+            {
+              "value": "Accuracy = 94%",
+              "page": 2,
+              "chunk_id": "d9a1977f-f285-5493-b73a-1922dd6383e4"
+            },
+            {
+              "value": "94% accuracy",
+              "page": 2,
+              "chunk_id": "6bde6803-576c-5d40-b1df-76131e627a2c"
+            }
+          ],
+          "algorithm": [
+            {
+              "value": "=Example",
+              "page": 2,
+              "chunk_id": "d9a1977f-f285-5493-b73a-1922dd6383e4"
+            },
+            {
+              "value": "Synthetic classifier",
+              "page": 2,
+              "chunk_id": "6bde6803-576c-5d40-b1df-76131e627a2c"
+            }
+          ]
+        },
+        "graph": [
+          {
+            "subject": "=Example",
+            "relation": "EVALUATED_USING",
+            "object": "accuracy",
+            "basis": "inferred",
+            "chunk_id": "d9a1977f-f285-5493-b73a-1922dd6383e4"
+          },
+          {
+            "subject": "Accuracy = 94%",
+            "relation": "ASSOCIATED_WITH",
+            "object": "=Example",
+            "basis": "inferred",
+            "chunk_id": "d9a1977f-f285-5493-b73a-1922dd6383e4"
+          },
+          {
+            "subject": "The synthetic classifier achieved 94% accuracy on Example Set.",
+            "relation": "CONCERNS",
+            "object": "Example Set",
+            "basis": "inferred",
+            "chunk_id": "6bde6803-576c-5d40-b1df-76131e627a2c"
+          },
+          {
+            "subject": "Synthetic classifier",
+            "relation": "EVALUATED_USING",
+            "object": "accuracy",
+            "basis": "inferred",
+            "chunk_id": "6bde6803-576c-5d40-b1df-76131e627a2c"
+          },
+          {
+            "subject": "94% accuracy",
+            "relation": "ASSOCIATED_WITH",
+            "object": "Synthetic classifier",
+            "basis": "inferred",
+            "chunk_id": "6bde6803-576c-5d40-b1df-76131e627a2c"
+          }
+        ],
+        "requirements": "",
+        "ai": null
+      },
+      "resources": {
+        "image_id": "cedd0ddc0a0f0c6de690b2bbfaed963f882261a99f27f7956a9662d3eb6bdc37",
+        "timeout": 90,
+        "memory_mb": 768,
+        "cpus": 1,
+        "pids": 64,
+        "output_bytes": 8388608,
+        "network": "none",
+        "uid": 65534,
+        "extended": true
+      },
+      "dependencies": {
+        "numpy": "2.2.6",
+        "scipy": "1.13.1",
+        "pandas": "2.3.3",
+        "scikit-learn": "1.5.2"
+      },
+      "limitations": [
+        "Floating point libraries, CPU and thread scheduling can affect repeatability.",
+        "Classification reports pool held-out predictions. Scalar metrics use the unweighted fold mean."
+      ],
+      "automation": {
+        "workflow_id": "8c6e0236-f74b-40ef-a74a-ae60f7b1472c",
+        "operation": "repair 1",
+        "role": "repair"
+      }
+    },
+    "validation": {
+      "valid": true,
+      "errors": [],
+      "checks": [
+        "Pydantic settings",
+        "split integrity",
+        "AST",
+        "imports",
+        "template",
+        "Ruff"
+      ],
+      "code_hash": "e309c9d094c1a608bba5ca4e7e3018f0238e683b94050a3fb58c13c71ebb8df5",
+      "template_version": 1
+    },
+    "verification": {
+      "status": "inconclusive",
+      "paper": "Synthetic Research Study",
+      "claims": [
+        {
+          "id": "96653e31-7cb7-4e9d-b0be-cdf8ae4b79be",
+          "version": 1,
+          "review": "pending",
+          "reported": {
+            "claim_text": "The synthetic classifier achieved 94% accuracy on Example Set.",
+            "claim_type": "performance",
+            "algorithm": "Synthetic classifier",
+            "dataset": "Example Set",
+            "metric": "accuracy",
+            "reported_value": 94.0,
+            "unit": "percent",
+            "experimental_settings": {},
+            "testable": true,
+            "missing_information": [
+              "Dataset version"
+            ],
+            "basis": "reported"
+          },
+          "evidence": [
+            {
+              "page_number": 2,
+              "section": "Results",
+              "evidence_text": "The synthetic classifier achieved 94% accuracy on Example Set."
+            }
+          ]
+        }
+      ],
+      "comparison": [
+        {
+          "claim_id": "96653e31-7cb7-4e9d-b0be-cdf8ae4b79be",
+          "metric": "accuracy",
+          "original_value": 94.0,
+          "original_unit": "percent",
+          "measured": 1.0,
+          "difference": {
+            "published": 94.0,
+            "observed": 100.0,
+            "signed": 6.0,
+            "absolute": 6.0,
+            "relative": 0.06382978723404255,
+            "unit": "percentage points",
+            "tolerance": 2.0,
+            "within": false,
+            "direction": "higher"
+          },
+          "aggregate": {
+            "n": 1,
+            "seeds": 1,
+            "mean": 1.0,
+            "std": null,
+            "min": 1.0,
+            "max": 1.0,
+            "confidence_interval": null
+          },
+          "aggregate_difference": {
+            "published": 94.0,
+            "observed": 100.0,
+            "signed": 6.0,
+            "absolute": 6.0,
+            "relative": 0.06382978723404255,
+            "unit": "percentage points",
+            "tolerance": 2.0,
+            "within": false,
+            "direction": "higher"
+          },
+          "status": "inconclusive",
+          "comparability": {
+            "grade": "insufficient_information",
+            "missing": [
+              "algorithm",
+              "dataset_version",
+              "features",
+              "hardware",
+              "hyperparameters",
+              "metric_definition",
+              "preprocessing",
+              "protocol",
+              "samples",
+              "software_dependencies",
+              "split",
+              "statistics",
+              "target_column",
+              "task"
+            ],
+            "different": [
+              "random_seed"
+            ],
+            "reported": {
+              "dataset": [
+                "exampleset"
+              ],
+              "dataset_version": [],
+              "samples": [],
+              "algorithm": [
+                "example",
+                "synthetic_classifier"
+              ],
+              "task": [],
+              "target_column": [],
+              "features": [],
+              "split": [],
+              "protocol": [],
+              "random_seed": [
+                "27"
+              ],
+              "metric_definition": [],
+              "hyperparameters": [],
+              "preprocessing": [],
+              "hardware": [],
+              "software_dependencies": [],
+              "statistics": []
+            },
+            "executed": {
+              "dataset": "Example Set",
+              "dataset_version": "",
+              "samples": 40,
+              "algorithm": "knn",
+              "task": "classification",
+              "target_column": "y",
+              "features": "x, z",
+              "split": "80/20",
+              "protocol": "stratified",
+              "random_seed": 42,
+              "metric_definition": "accuracy",
+              "hyperparameters": "n_neighbors=5",
+              "preprocessing": "balance=under, categorical=[], encoding=one_hot, missing_values=median, numeric=['x', 'z'], outliers=none, pca=None, remove_constants=False, scaling=standard",
+              "hardware": "aarch64",
+              "software_dependencies": "numpy=2.2.6, pandas=2.3.3, scikit-learn=1.5.2, scipy=1.13.1",
+              "statistics": "single evaluation"
+            },
+            "phase_two": {
+              "status": "insufficient_experimental_information",
+              "different": [
+                "random_seed"
+              ],
+              "missing": [
+                "dataset_version",
+                "split",
+                "protocol",
+                "metric_definition",
+                "preprocessing",
+                "task",
+                "hyperparameters",
+                "statistics"
+              ],
+              "reasons": [
+                "Different random_seed",
+                "Missing or ambiguous dataset_version",
+                "Missing or ambiguous split",
+                "Missing or ambiguous protocol",
+                "Missing or ambiguous metric_definition",
+                "Missing or ambiguous preprocessing",
+                "Missing or ambiguous task",
+                "Missing or ambiguous hyperparameters",
+                "Missing or ambiguous statistics"
+              ]
+            }
+          },
+          "explanation": [
+            "Different random_seed",
+            "Missing or ambiguous algorithm",
+            "Missing or ambiguous dataset_version",
+            "Missing or ambiguous features",
+            "Missing or ambiguous hardware",
+            "Missing or ambiguous hyperparameters",
+            "Missing or ambiguous metric_definition",
+            "Missing or ambiguous preprocessing",
+            "Missing or ambiguous protocol",
+            "Missing or ambiguous samples",
+            "Missing or ambiguous software_dependencies",
+            "Missing or ambiguous split",
+            "Missing or ambiguous statistics",
+            "Missing or ambiguous target_column",
+            "Missing or ambiguous task",
+            "Metric needs an accepted, literal source citation",
+            "Outside the predefined absolute tolerance. One run cannot establish contradiction."
+          ]
+        }
+      ],
+      "discrepancies": [
+        {
+          "setting": "random_seed",
+          "claim_id": "96653e31-7cb7-4e9d-b0be-cdf8ae4b79be",
+          "observed_difference": {
+            "published": 94.0,
+            "observed": 100.0,
+            "signed": 6.0,
+            "absolute": 6.0,
+            "relative": 0.06382978723404255,
+            "unit": "percentage points",
+            "tolerance": 2.0,
+            "within": false,
+            "direction": "higher"
+          },
+          "basis": "documented mismatch",
+          "evidence": {
+            "reported": [
+              "27"
+            ],
+            "actual": 42
+          },
+          "recommendation": "Review the cited methods and confirm random seed. Its effect is hypothetical."
+        },
+        {
+          "setting": "algorithm",
+          "claim_id": "96653e31-7cb7-4e9d-b0be-cdf8ae4b79be",
+          "observed_difference": {
+            "published": 94.0,
+            "observed": 100.0,
+            "signed": 6.0,
+            "absolute": 6.0,
+            "relative": 0.06382978723404255,
+            "unit": "percentage points",
+            "tolerance": 2.0,
+            "within": false,
+            "direction": "higher"
+          },
+          "basis": "missing evidence",
+          "evidence": {
+            "reported": [
+              "example",
+              "synthetic_classifier"
+            ],
+            "actual": "knn"
+          },
+          "recommendation": "Review the cited methods and confirm algorithm. Its effect is hypothetical."
+        },
+        {
+          "setting": "dataset_version",
+          "claim_id": "96653e31-7cb7-4e9d-b0be-cdf8ae4b79be",
+          "observed_difference": {
+            "published": 94.0,
+            "observed": 100.0,
+            "signed": 6.0,
+            "absolute": 6.0,
+            "relative": 0.06382978723404255,
+            "unit": "percentage points",
+            "tolerance": 2.0,
+            "within": false,
+            "direction": "higher"
+          },
+          "basis": "missing evidence",
+          "evidence": {
+            "reported": [],
+            "actual": ""
+          },
+          "recommendation": "Review the cited methods and confirm dataset version. Its effect is hypothetical."
+        },
+        {
+          "setting": "features",
+          "claim_id": "96653e31-7cb7-4e9d-b0be-cdf8ae4b79be",
+          "observed_difference": {
+            "published": 94.0,
+            "observed": 100.0,
+            "signed": 6.0,
+            "absolute": 6.0,
+            "relative": 0.06382978723404255,
+            "unit": "percentage points",
+            "tolerance": 2.0,
+            "within": false,
+            "direction": "higher"
+          },
+          "basis": "missing evidence",
+          "evidence": {
+            "reported": [],
+            "actual": "x, z"
+          },
+          "recommendation": "Review the cited methods and confirm features. Its effect is hypothetical."
+        },
+        {
+          "setting": "hardware",
+          "claim_id": "96653e31-7cb7-4e9d-b0be-cdf8ae4b79be",
+          "observed_difference": {
+            "published": 94.0,
+            "observed": 100.0,
+            "signed": 6.0,
+            "absolute": 6.0,
+            "relative": 0.06382978723404255,
+            "unit": "percentage points",
+            "tolerance": 2.0,
+            "within": false,
+            "direction": "higher"
+          },
+          "basis": "missing evidence",
+          "evidence": {
+            "reported": [],
+            "actual": "aarch64"
+          },
+          "recommendation": "Review the cited methods and confirm hardware. Its effect is hypothetical."
+        },
+        {
+          "setting": "hyperparameters",
+          "claim_id": "96653e31-7cb7-4e9d-b0be-cdf8ae4b79be",
+          "observed_difference": {
+            "published": 94.0,
+            "observed": 100.0,
+            "signed": 6.0,
+            "absolute": 6.0,
+            "relative": 0.06382978723404255,
+            "unit": "percentage points",
+            "tolerance": 2.0,
+            "within": false,
+            "direction": "higher"
+          },
+          "basis": "missing evidence",
+          "evidence": {
+            "reported": [],
+            "actual": "n_neighbors=5"
+          },
+          "recommendation": "Review the cited methods and confirm hyperparameters. Its effect is hypothetical."
+        },
+        {
+          "setting": "metric_definition",
+          "claim_id": "96653e31-7cb7-4e9d-b0be-cdf8ae4b79be",
+          "observed_difference": {
+            "published": 94.0,
+            "observed": 100.0,
+            "signed": 6.0,
+            "absolute": 6.0,
+            "relative": 0.06382978723404255,
+            "unit": "percentage points",
+            "tolerance": 2.0,
+            "within": false,
+            "direction": "higher"
+          },
+          "basis": "missing evidence",
+          "evidence": {
+            "reported": [],
+            "actual": "accuracy"
+          },
+          "recommendation": "Review the cited methods and confirm metric definition. Its effect is hypothetical."
+        },
+        {
+          "setting": "preprocessing",
+          "claim_id": "96653e31-7cb7-4e9d-b0be-cdf8ae4b79be",
+          "observed_difference": {
+            "published": 94.0,
+            "observed": 100.0,
+            "signed": 6.0,
+            "absolute": 6.0,
+            "relative": 0.06382978723404255,
+            "unit": "percentage points",
+            "tolerance": 2.0,
+            "within": false,
+            "direction": "higher"
+          },
+          "basis": "missing evidence",
+          "evidence": {
+            "reported": [],
+            "actual": "balance=under, categorical=[], encoding=one_hot, missing_values=median, numeric=['x', 'z'], outliers=none, pca=None, remove_constants=False, scaling=standard"
+          },
+          "recommendation": "Review the cited methods and confirm preprocessing. Its effect is hypothetical."
+        },
+        {
+          "setting": "protocol",
+          "claim_id": "96653e31-7cb7-4e9d-b0be-cdf8ae4b79be",
+          "observed_difference": {
+            "published": 94.0,
+            "observed": 100.0,
+            "signed": 6.0,
+            "absolute": 6.0,
+            "relative": 0.06382978723404255,
+            "unit": "percentage points",
+            "tolerance": 2.0,
+            "within": false,
+            "direction": "higher"
+          },
+          "basis": "missing evidence",
+          "evidence": {
+            "reported": [],
+            "actual": "stratified"
+          },
+          "recommendation": "Review the cited methods and confirm protocol. Its effect is hypothetical."
+        },
+        {
+          "setting": "samples",
+          "claim_id": "96653e31-7cb7-4e9d-b0be-cdf8ae4b79be",
+          "observed_difference": {
+            "published": 94.0,
+            "observed": 100.0,
+            "signed": 6.0,
+            "absolute": 6.0,
+            "relative": 0.06382978723404255,
+            "unit": "percentage points",
+            "tolerance": 2.0,
+            "within": false,
+            "direction": "higher"
+          },
+          "basis": "missing evidence",
+          "evidence": {
+            "reported": [],
+            "actual": 40
+          },
+          "recommendation": "Review the cited methods and confirm samples. Its effect is hypothetical."
+        },
+        {
+          "setting": "software_dependencies",
+          "claim_id": "96653e31-7cb7-4e9d-b0be-cdf8ae4b79be",
+          "observed_difference": {
+            "published": 94.0,
+            "observed": 100.0,
+            "signed": 6.0,
+            "absolute": 6.0,
+            "relative": 0.06382978723404255,
+            "unit": "percentage points",
+            "tolerance": 2.0,
+            "within": false,
+            "direction": "higher"
+          },
+          "basis": "missing evidence",
+          "evidence": {
+            "reported": [],
+            "actual": "numpy=2.2.6, pandas=2.3.3, scikit-learn=1.5.2, scipy=1.13.1"
+          },
+          "recommendation": "Review the cited methods and confirm software dependencies. Its effect is hypothetical."
+        },
+        {
+          "setting": "split",
+          "claim_id": "96653e31-7cb7-4e9d-b0be-cdf8ae4b79be",
+          "observed_difference": {
+            "published": 94.0,
+            "observed": 100.0,
+            "signed": 6.0,
+            "absolute": 6.0,
+            "relative": 0.06382978723404255,
+            "unit": "percentage points",
+            "tolerance": 2.0,
+            "within": false,
+            "direction": "higher"
+          },
+          "basis": "missing evidence",
+          "evidence": {
+            "reported": [],
+            "actual": "80/20"
+          },
+          "recommendation": "Review the cited methods and confirm split. Its effect is hypothetical."
+        },
+        {
+          "setting": "statistics",
+          "claim_id": "96653e31-7cb7-4e9d-b0be-cdf8ae4b79be",
+          "observed_difference": {
+            "published": 94.0,
+            "observed": 100.0,
+            "signed": 6.0,
+            "absolute": 6.0,
+            "relative": 0.06382978723404255,
+            "unit": "percentage points",
+            "tolerance": 2.0,
+            "within": false,
+            "direction": "higher"
+          },
+          "basis": "missing evidence",
+          "evidence": {
+            "reported": [],
+            "actual": "single evaluation"
+          },
+          "recommendation": "Review the cited methods and confirm statistics. Its effect is hypothetical."
+        },
+        {
+          "setting": "target_column",
+          "claim_id": "96653e31-7cb7-4e9d-b0be-cdf8ae4b79be",
+          "observed_difference": {
+            "published": 94.0,
+            "observed": 100.0,
+            "signed": 6.0,
+            "absolute": 6.0,
+            "relative": 0.06382978723404255,
+            "unit": "percentage points",
+            "tolerance": 2.0,
+            "within": false,
+            "direction": "higher"
+          },
+          "basis": "missing evidence",
+          "evidence": {
+            "reported": [],
+            "actual": "y"
+          },
+          "recommendation": "Review the cited methods and confirm target column. Its effect is hypothetical."
+        },
+        {
+          "setting": "task",
+          "claim_id": "96653e31-7cb7-4e9d-b0be-cdf8ae4b79be",
+          "observed_difference": {
+            "published": 94.0,
+            "observed": 100.0,
+            "signed": 6.0,
+            "absolute": 6.0,
+            "relative": 0.06382978723404255,
+            "unit": "percentage points",
+            "tolerance": 2.0,
+            "within": false,
+            "direction": "higher"
+          },
+          "basis": "missing evidence",
+          "evidence": {
+            "reported": [],
+            "actual": "classification"
+          },
+          "recommendation": "Review the cited methods and confirm task. Its effect is hypothetical."
+        },
+        {
+          "setting": "protocol review",
+          "basis": "documented deviation",
+          "evidence": "Algorithm differs or is not reported. Treat as an approximation.",
+          "recommendation": "Inspect the approved version and cited methods. The impact is unknown."
+        },
+        {
+          "setting": "protocol review",
+          "basis": "documented deviation",
+          "evidence": "KNN neighborhood changed after failed training. New experimental configuration.",
+          "recommendation": "Inspect the approved version and cited methods. The impact is unknown."
+        },
+        {
+          "setting": "class imbalance",
+          "basis": "hypothesis",
+          "evidence": {
+            "counts": [
+              {
+                "label": "0",
+                "count": 30,
+                "percent": 75.0
+              },
+              {
+                "label": "1",
+                "count": 10,
+                "percent": 25.0
+              }
+            ],
+            "majority": "0",
+            "minority": "1",
+            "imbalance_ratio": 3.0,
+            "classes": 2
+          },
+          "recommendation": "Check class prevalence and averaging."
+        }
+      ],
+      "configuration": {
+        "features": [
+          "x",
+          "z"
+        ],
+        "split_configuration": {
+          "strategy": "stratified",
+          "test_size": 0.2,
+          "validation_size": 0.15,
+          "folds": 5,
+          "random_seed": 42,
+          "group_column": null,
+          "time_column": null
+        },
+        "algorithm": "knn",
+        "hyperparameters": {
+          "n_neighbors": 5
+        },
+        "preprocessing": {
+          "missing_values": "median",
+          "scaling": "standard",
+          "encoding": "one_hot",
+          "categorical": [],
+          "numeric": [
+            "x",
+            "z"
+          ],
+          "balance": "under",
+          "outliers": "none",
+          "remove_constants": false,
+          "pca": null
+        },
+        "evaluation_metrics": [
+          "accuracy",
+          "balanced_accuracy"
+        ],
+        "verification_tolerance": {
+          "accuracy": 0.02,
+          "balanced_accuracy": 0.02
+        },
+        "assumptions": [],
+        "methodology_deviations": [
+          "Algorithm differs or is not reported. Treat as an approximation.",
+          "KNN neighborhood changed after failed training. New experimental configuration."
+        ],
+        "positive_label": null,
+        "experiment_id": "0d0cf985-faaa-4e06-bef7-3880e983bd41",
+        "version": 1,
+        "workspace_id": 1,
+        "paper_id": 1,
+        "paper_title": "Synthetic Research Study",
+        "paper_sha256": "6f7e70755db5cd2e2d0e0f28b5d36fe4ee6b25ccc947f7ca3830154df5e25379",
+        "claim_id": "96653e31-7cb7-4e9d-b0be-cdf8ae4b79be",
+        "objective": "The synthetic classifier achieved 94% accuracy on Example Set.",
+        "dataset_id": "f88d1622-989b-401b-8c27-dcb1413aa246",
+        "dataset_version": 1,
+        "dataset": {
+          "id": "f88d1622-989b-401b-8c27-dcb1413aa246",
+          "workspace_id": 1,
+          "owner_id": 1,
+          "name": "Example Set",
+          "description": "",
+          "archived": false,
+          "version": 1,
+          "version_id": "202b3fad-f7e7-4a81-8443-eb686675bbde",
+          "paper_id": 1,
+          "claim_id": "96653e31-7cb7-4e9d-b0be-cdf8ae4b79be",
+          "created_at": "2026-12-21T11:27:42.238808+00:00",
+          "status": "analyzed",
+          "sha256": "be3ba23b6bd134667d9bb35b93833d6c1c77efd669a7733aa9d6eea7282d77ff",
+          "filename": "test.csv",
+          "format": "csv",
+          "bytes": 299,
+          "table_hash": "55d01af6ee5b6fef236271be3f54df882411343931dd4c90377cd87dfe1e11bd",
+          "source": {
+            "provider": "upload",
+            "version": "",
+            "license": ""
+          },
+          "task_type": "classification",
+          "target_column": "y",
+          "rows": 40,
+          "features": 2,
+          "warnings": 0
+        },
+        "task_type": "classification",
+        "target_column": "y",
+        "baseline": "logistic_regression",
+        "quality_hash": "2d998e9347ebc0328e7a9c7a1a9894b77740595e92dd31a16039eb4057faaf61",
+        "split_id": "cd06485f-4c98-48e7-b312-1bf6e786173d",
+        "split_hash": "67ef72c8b04fc46f794392b490bf1870cb94f30ed242fe810110c6e40db2e17a",
+        "leakage": [],
+        "origins": {
+          "features": "user specified",
+          "split_configuration.strategy": "user specified",
+          "split_configuration.test_size": "user specified",
+          "split_configuration.validation_size": "user specified",
+          "split_configuration.folds": "user specified",
+          "split_configuration.random_seed": "user specified",
+          "split_configuration.group_column": "user specified",
+          "split_configuration.time_column": "user specified",
+          "algorithm": "user specified",
+          "hyperparameters.n_neighbors": "user specified",
+          "preprocessing.missing_values": "user specified",
+          "preprocessing.scaling": "user specified",
+          "preprocessing.encoding": "user specified",
+          "preprocessing.categorical": "user specified",
+          "preprocessing.numeric": "user specified",
+          "preprocessing.balance": "user specified",
+          "preprocessing.outliers": "user specified",
+          "preprocessing.remove_constants": "user specified",
+          "preprocessing.pca": "user specified",
+          "evaluation_metrics": "user specified",
+          "verification_tolerance.accuracy": "user specified",
+          "verification_tolerance.balanced_accuracy": "user specified",
+          "assumptions": "user specified",
+          "methodology_deviations": "user specified",
+          "positive_label": "user specified",
+          "task_type": "user specified",
+          "target_column": "user specified",
+          "dataset_id": "user specified",
+          "objective": "reported",
+          "published_results": "reported",
+          "dependencies": "proposed assumption",
+          "resources": "proposed assumption",
+          "baseline": "proposed assumption"
+        },
+        "published_results": [
+          {
+            "id": "96653e31-7cb7-4e9d-b0be-cdf8ae4b79be",
+            "version": 1,
+            "review": "pending",
+            "reported": {
+              "claim_text": "The synthetic classifier achieved 94% accuracy on Example Set.",
+              "claim_type": "performance",
+              "algorithm": "Synthetic classifier",
+              "dataset": "Example Set",
+              "metric": "accuracy",
+              "reported_value": 94.0,
+              "unit": "percent",
+              "experimental_settings": {},
+              "testable": true,
+              "missing_information": [
+                "Dataset version"
+              ],
+              "basis": "reported"
+            },
+            "evidence": [
+              {
+                "page_number": 2,
+                "section": "Results",
+                "evidence_text": "The synthetic classifier achieved 94% accuracy on Example Set."
+              }
+            ]
+          }
+        ],
+        "sources": {
+          "retrieved": [
+            {
+              "chunk_id": "6bde6803-576c-5d40-b1df-76131e627a2c",
+              "paper_id": 1,
+              "paper_title": "Synthetic Research Study",
+              "page_number": 2,
+              "section": "Results",
+              "evidence_text": "The synthetic classifier achieved 94% accuracy on Example Set.",
+              "content_type": "scientific_claim",
+              "source_version": 1,
+              "source_element_ids": [
+                "96653e31-7cb7-4e9d-b0be-cdf8ae4b79be",
+                1
+              ],
+              "claim_id": "96653e31-7cb7-4e9d-b0be-cdf8ae4b79be",
+              "review": "pending",
+              "relationships": []
+            },
+            {
+              "chunk_id": "62fc8a78-a233-5535-81f0-fbadeb24b97c",
+              "paper_id": 1,
+              "paper_title": "Synthetic Research Study",
+              "page_number": 2,
+              "section": "Methodology",
+              "evidence_text": "Method Accuracy =Example 94% Figure 1. Synthetic diagram",
+              "content_type": "methodology",
+              "source_version": 1,
+              "source_element_ids": [
+                7,
+                8,
+                9
+              ],
+              "relationships": []
+            },
+            {
+              "chunk_id": "d9a1977f-f285-5493-b73a-1922dd6383e4",
+              "paper_id": 1,
+              "paper_title": "Synthetic Research Study",
+              "page_number": 2,
+              "section": "Table",
+              "evidence_text": "Table 1. Results Method = =Example | Accuracy = 94%",
+              "content_type": "table",
+              "source_version": 1,
+              "source_element_ids": [
+                1
+              ],
+              "columns": [
+                "Method",
+                "Accuracy"
+              ],
+              "row": [
+                "=Example",
+                "94%"
+              ],
+              "row_index": 0,
+              "relationships": []
+            },
+            {
+              "chunk_id": "9c828883-67f5-56b1-ae8f-f887e1440d28",
+              "paper_id": 1,
+              "paper_title": "Synthetic Research Study",
+              "page_number": 1,
+              "section": "Experimental Setup",
+              "evidence_text": "2. Experimental Setup Dataset name: Example Set Random seed: 27 Batch size: 8",
+              "content_type": "methodology",
+              "source_version": 1,
+              "source_element_ids": [
+                4
+              ],
+              "relationships": []
+            },
+            {
+              "chunk_id": "9dc84556-e9b3-541a-a1a0-5db1e7d7c90d",
+              "paper_id": 1,
+              "paper_title": "Synthetic Research Study",
+              "page_number": 1,
+              "section": null,
+              "evidence_text": "Synthetic Research Study",
+              "content_type": "text",
+              "source_version": 1,
+              "source_element_ids": [
+                1
+              ],
+              "relationships": []
+            }
+          ],
+          "facts": {
+            "dataset": [
+              {
+                "value": "Example Set",
+                "page": 1,
+                "chunk_id": "9c828883-67f5-56b1-ae8f-f887e1440d28"
+              },
+              {
+                "value": "Example Set",
+                "page": 2,
+                "chunk_id": "6bde6803-576c-5d40-b1df-76131e627a2c"
+              }
+            ],
+            "random_seed": [
+              {
+                "value": "27",
+                "page": 1,
+                "chunk_id": "9c828883-67f5-56b1-ae8f-f887e1440d28"
+              }
+            ],
+            "batch_size": [
+              {
+                "value": "8",
+                "page": 1,
+                "chunk_id": "9c828883-67f5-56b1-ae8f-f887e1440d28"
+              }
+            ],
+            "metric": [
+              {
+                "value": "accuracy",
+                "page": 2,
+                "chunk_id": "83993603-6fe0-52a4-b288-3d88ac950776"
+              },
+              {
+                "value": "Accuracy",
+                "page": 2,
+                "chunk_id": "d9a1977f-f285-5493-b73a-1922dd6383e4"
+              },
+              {
+                "value": "accuracy",
+                "page": 2,
+                "chunk_id": "6bde6803-576c-5d40-b1df-76131e627a2c"
+              }
+            ],
+            "measurement": [
+              {
+                "value": "94% accuracy",
+                "page": 2,
+                "chunk_id": "83993603-6fe0-52a4-b288-3d88ac950776"
+              },
+              {
+                "value": "Accuracy = 94%",
+                "page": 2,
+                "chunk_id": "d9a1977f-f285-5493-b73a-1922dd6383e4"
+              },
+              {
+                "value": "94% accuracy",
+                "page": 2,
+                "chunk_id": "6bde6803-576c-5d40-b1df-76131e627a2c"
+              }
+            ],
+            "algorithm": [
+              {
+                "value": "=Example",
+                "page": 2,
+                "chunk_id": "d9a1977f-f285-5493-b73a-1922dd6383e4"
+              },
+              {
+                "value": "Synthetic classifier",
+                "page": 2,
+                "chunk_id": "6bde6803-576c-5d40-b1df-76131e627a2c"
+              }
+            ]
+          },
+          "graph": [
+            {
+              "subject": "=Example",
+              "relation": "EVALUATED_USING",
+              "object": "accuracy",
+              "basis": "inferred",
+              "chunk_id": "d9a1977f-f285-5493-b73a-1922dd6383e4"
+            },
+            {
+              "subject": "Accuracy = 94%",
+              "relation": "ASSOCIATED_WITH",
+              "object": "=Example",
+              "basis": "inferred",
+              "chunk_id": "d9a1977f-f285-5493-b73a-1922dd6383e4"
+            },
+            {
+              "subject": "The synthetic classifier achieved 94% accuracy on Example Set.",
+              "relation": "CONCERNS",
+              "object": "Example Set",
+              "basis": "inferred",
+              "chunk_id": "6bde6803-576c-5d40-b1df-76131e627a2c"
+            },
+            {
+              "subject": "Synthetic classifier",
+              "relation": "EVALUATED_USING",
+              "object": "accuracy",
+              "basis": "inferred",
+              "chunk_id": "6bde6803-576c-5d40-b1df-76131e627a2c"
+            },
+            {
+              "subject": "94% accuracy",
+              "relation": "ASSOCIATED_WITH",
+              "object": "Synthetic classifier",
+              "basis": "inferred",
+              "chunk_id": "6bde6803-576c-5d40-b1df-76131e627a2c"
+            }
+          ],
+          "requirements": "",
+          "ai": null
+        },
+        "resources": {
+          "image_id": "cedd0ddc0a0f0c6de690b2bbfaed963f882261a99f27f7956a9662d3eb6bdc37",
+          "timeout": 90,
+          "memory_mb": 768,
+          "cpus": 1,
+          "pids": 64,
+          "output_bytes": 8388608,
+          "network": "none",
+          "uid": 65534,
+          "extended": true
+        },
+        "dependencies": {
+          "numpy": "2.2.6",
+          "scipy": "1.13.1",
+          "pandas": "2.3.3",
+          "scikit-learn": "1.5.2"
+        },
+        "limitations": [
+          "Floating point libraries, CPU and thread scheduling can affect repeatability.",
+          "Classification reports pool held-out predictions. Scalar metrics use the unweighted fold mean."
+        ],
+        "automation": {
+          "workflow_id": "8c6e0236-f74b-40ef-a74a-ae60f7b1472c",
+          "operation": "repair 1",
+          "role": "repair"
+        }
+      },
+      "quality": {
+        "rows": 40,
+        "features": 2,
+        "memory_bytes": 1092,
+        "types": {
+          "numeric": 3
+        },
+        "columns": {
+          "x": {
+            "type": "numeric",
+            "unique": 40,
+            "missing": 0,
+            "missing_pct": 0.0,
+            "placeholders": {},
+            "min": 0.0,
+            "max": 39.0,
+            "mean": 19.5,
+            "median": 19.5,
+            "std": 11.69045194450012,
+            "variance": 136.66666666666666,
+            "q1": 9.75,
+            "q3": 29.25,
+            "iqr": 19.5,
+            "skewness": 0.0,
+            "histogram": [
+              4,
+              3,
+              3,
+              3,
+              4,
+              3,
+              3,
+              3,
+              4,
+              3,
+              3,
+              4
+            ],
+            "edges": [
+              0.0,
+              3.25,
+              6.5,
+              9.75,
+              13.0,
+              16.25,
+              19.5,
+              22.75,
+              26.0,
+              29.25,
+              32.5,
+              35.75,
+              39.0
+            ],
+            "iqr_outliers": 0,
+            "z_outliers": 0
+          },
+          "z": {
+            "type": "numeric",
+            "unique": 23,
+            "missing": 0,
+            "missing_pct": 0.0,
+            "placeholders": {},
+            "min": 0.0,
+            "max": 22.0,
+            "mean": 11.225,
+            "median": 11.0,
+            "std": 6.844378190932527,
+            "variance": 46.845512820512816,
+            "q1": 5.0,
+            "q3": 17.0,
+            "iqr": 12.0,
+            "skewness": -0.0333912213608618,
+            "histogram": [
+              3,
+              4,
+              4,
+              2,
+              4,
+              2,
+              3,
+              3,
+              4,
+              3,
+              4,
+              4
+            ],
+            "edges": [
+              0.0,
+              1.8333333333333333,
+              3.6666666666666665,
+              5.5,
+              7.333333333333333,
+              9.166666666666666,
+              11.0,
+              12.833333333333332,
+              14.666666666666666,
+              16.5,
+              18.333333333333332,
+              20.166666666666664,
+              22.0
+            ],
+            "iqr_outliers": 0,
+            "z_outliers": 0
+          },
+          "y": {
+            "type": "numeric",
+            "unique": 2,
+            "missing": 0,
+            "missing_pct": 0.0,
+            "placeholders": {},
+            "min": 0.0,
+            "max": 1.0,
+            "mean": 0.25,
+            "median": 0.0,
+            "std": 0.4385290096535146,
+            "variance": 0.19230769230769232,
+            "q1": 0.0,
+            "q3": 0.25,
+            "iqr": 0.25,
+            "skewness": 1.2001846579990925,
+            "histogram": [
+              30,
+              10
+            ],
+            "edges": [
+              0.0,
+              0.5,
+              1.0
+            ],
+            "iqr_outliers": 10,
+            "z_outliers": 0
+          }
+        },
+        "missing_rows": 0,
+        "patterns": [],
+        "duplicates": 0,
+        "repeated_features": 0,
+        "distribution": {
+          "counts": [
+            {
+              "label": "0",
+              "count": 30,
+              "percent": 75.0
+            },
+            {
+              "label": "1",
+              "count": 10,
+              "percent": 25.0
+            }
+          ],
+          "majority": "0",
+          "minority": "1",
+          "imbalance_ratio": 3.0,
+          "classes": 2
+        },
+        "correlations": {
+          "x": {
+            "x": 1.0,
+            "z": 0.02259223569418009,
+            "y": 0.750234484920533
+          },
+          "z": {
+            "x": 0.02259223569418009,
+            "z": 1.0,
+            "y": 0.023492852925530775
+          },
+          "y": {
+            "x": 0.750234484920533,
+            "z": 0.023492852925530775,
+            "y": 1.0
+          }
+        },
+        "quality": [],
+        "leakage": [],
+        "recommendations": [
+          "Verify the unit of observation and any preprocessing done before upload.",
+          "Consider balanced accuracy, macro F1 and stratified splitting.",
+          "Inspect outliers before choosing robust scaling or training-only clipping."
+        ],
+        "limitations": [
+          "Top 20 missing patterns and 100 classes shown. Blank and common placeholder tokens interpreted as missing.",
+          "Pearson and IQR diagnostics are exploratory. Independence and upstream fitting need review."
+        ]
+      },
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "checks": [
+          "Pydantic settings",
+          "split integrity",
+          "AST",
+          "imports",
+          "template",
+          "Ruff"
+        ],
+        "code_hash": "e309c9d094c1a608bba5ca4e7e3018f0238e683b94050a3fb58c13c71ebb8df5",
+        "template_version": 1
+      },
+      "run_id": "ff76aa2e-c069-4bb4-b9b3-60af8d7a85e7",
+      "completed_at": "2026-12-21T11:27:46.662075+00:00",
+      "metrics": {
+        "accuracy": {
+          "value": 1.0,
+          "status": "measured",
+          "folds": [
+            1.0
+          ],
+          "aggregation": "unweighted fold mean",
+          "split": "stratified",
+          "definition": "accuracy"
+        },
+        "balanced_accuracy": {
+          "value": 1.0,
+          "status": "measured",
+          "folds": [
+            1.0
+          ],
+          "aggregation": "unweighted fold mean",
+          "split": "stratified",
+          "definition": "balanced accuracy"
+        }
+      },
+      "manifest": {
+        "image_id": "cedd0ddc0a0f0c6de690b2bbfaed963f882261a99f27f7956a9662d3eb6bdc37",
+        "review": {
+          "decision": "approved",
+          "reviewed_by": 1,
+          "reviewed_at": "2026-12-21T11:27:44.964830+00:00",
+          "warning_review": "acknowledged",
+          "findings": []
+        },
+        "limits": {
+          "image_id": "cedd0ddc0a0f0c6de690b2bbfaed963f882261a99f27f7956a9662d3eb6bdc37",
+          "timeout": 90,
+          "memory_mb": 768,
+          "cpus": 1,
+          "pids": 64,
+          "output_bytes": 8388608,
+          "network": "none",
+          "uid": 65534,
+          "extended": true
+        },
+        "approval_id": "95e6bded-04ae-4591-a276-21537af33a2e",
+        "fingerprint": "742ca0c008df793cb338a2519c7085bd7ca8b74ac9fcc1fab10598750f5c7645",
+        "config_version": 1,
+        "code_hash": "e309c9d094c1a608bba5ca4e7e3018f0238e683b94050a3fb58c13c71ebb8df5",
+        "dataset_sha256": "be3ba23b6bd134667d9bb35b93833d6c1c77efd669a7733aa9d6eea7282d77ff",
+        "mounted_table_sha256": "55d01af6ee5b6fef236271be3f54df882411343931dd4c90377cd87dfe1e11bd",
+        "split_hash": "67ef72c8b04fc46f794392b490bf1870cb94f30ed242fe810110c6e40db2e17a",
+        "preflight_attempts": 1,
+        "resources": {
+          "training_seconds": 0.002963023000006615,
+          "inference_seconds": 0.0015840949999983422,
+          "seconds": 0.010030077999999776,
+          "cpu_seconds": 0.7851899999999999,
+          "peak_kib": 157020
+        },
+        "environment": {
+          "python": "3.11.18",
+          "machine": "aarch64",
+          "versions": {
+            "numpy": "2.2.6",
+            "pandas": "2.3.3",
+            "scikit-learn": "1.5.2",
+            "scipy": "1.13.1"
+          }
+        },
+        "classes": [
+          "0",
+          "1"
+        ],
+        "confusion": [
+          [
+            6,
+            0
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "classification_report": {
+          "0": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 6.0
+          },
+          "1": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 2.0
+          },
+          "accuracy": 1.0,
+          "macro avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 8.0
+          },
+          "weighted avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 8.0
+          }
+        },
+        "roc": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.5
+          ],
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.3333333333333333,
+            1.0
+          ],
+          [
+            1.0,
+            1.0
+          ]
+        ],
+        "pr": [
+          [
+            1.0,
+            0.25
+          ],
+          [
+            1.0,
+            0.5
+          ],
+          [
+            1.0,
+            0.6666666666666666
+          ],
+          [
+            1.0,
+            1.0
+          ],
+          [
+            0.5,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "runs": [
+        {
+          "id": "ff76aa2e-c069-4bb4-b9b3-60af8d7a85e7",
+          "seed": 42,
+          "metrics": {
+            "accuracy": {
+              "value": 1.0,
+              "status": "measured",
+              "folds": [
+                1.0
+              ],
+              "aggregation": "unweighted fold mean",
+              "split": "stratified",
+              "definition": "accuracy"
+            },
+            "balanced_accuracy": {
+              "value": 1.0,
+              "status": "measured",
+              "folds": [
+                1.0
+              ],
+              "aggregation": "unweighted fold mean",
+              "split": "stratified",
+              "definition": "balanced accuracy"
+            }
+          }
+        }
+      ],
+      "limitations": [
+        "Floating point libraries, CPU and thread scheduling can affect repeatability.",
+        "Classification reports pool held-out predictions. Scalar metrics use the unweighted fold mean.",
+        "No causal attribution. Repeated runs on shared data are dependent. No population confidence interval is inferred.",
+        "A dataset name alone does not establish identity. Missing evidence and unreviewed claims limit conclusions."
+      ]
+    }
+  }
+}

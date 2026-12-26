@@ -1,0 +1,1 @@
+{"accuracy":{"aggregation":"unweighted fold mean","definition":"accuracy","folds":[0.8571428571428571],"split":"validation","status":"measured","value":0.8571428571428571},"balanced_accuracy":{"aggregation":"unweighted fold mean","definition":"balanced accuracy","folds":[0.9],"split":"validation","status":"measured","value":0.9}}

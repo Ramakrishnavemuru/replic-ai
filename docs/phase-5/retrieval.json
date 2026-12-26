@@ -1,0 +1,1680 @@
+{
+  "k": 3,
+  "documents": 2,
+  "chunks": 16,
+  "methods": {
+    "keyword": {
+      "averages": {
+        "precision": 0.5556,
+        "recall": 0.75,
+        "mrr": 0.8333,
+        "ndcg": 0.7942,
+        "citation_correctness": 0.7222,
+        "evidence_coverage": 0.8333,
+        "quote_faithfulness": 1.0,
+        "answer_completeness": 0.8333,
+        "retrieval_ms": 1.8917,
+        "total_ms": 2.4783
+      },
+      "runs": [
+        {
+          "question": "Which dataset was used?",
+          "context": [
+            "Synthetic Trial 94 \u00b7 2. Experimental Setup Dataset name: Example Set Random seed: 27 Batch size: 8",
+            "Synthetic Trial 89 \u00b7 2. Experimental Setup Dataset name: Example Set Random seed: 27 Batch size: 8"
+          ],
+          "page": 1,
+          "passage": "Dataset name: Example Set",
+          "methods": [
+            "bm25"
+          ],
+          "reranking": "off",
+          "warnings": [
+            "Showing matching source passages. Check their relevance in the PDF."
+          ],
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "citation_correctness": 1.0,
+          "evidence_coverage": 1.0,
+          "quote_faithfulness": 1.0,
+          "answer_completeness": 1.0,
+          "retrieval_ms": 4.45,
+          "total_ms": 5.23
+        },
+        {
+          "question": "What was the random seed?",
+          "context": [
+            "Synthetic Trial 94 \u00b7 2. Experimental Setup Dataset name: Example Set Random seed: 27 Batch size: 8",
+            "Synthetic Trial 89 \u00b7 2. Experimental Setup Dataset name: Example Set Random seed: 27 Batch size: 8"
+          ],
+          "page": 1,
+          "passage": "Random seed: 27",
+          "methods": [
+            "bm25"
+          ],
+          "reranking": "off",
+          "warnings": [
+            "Showing matching source passages. Check their relevance in the PDF."
+          ],
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "citation_correctness": 1.0,
+          "evidence_coverage": 1.0,
+          "quote_faithfulness": 1.0,
+          "answer_completeness": 1.0,
+          "retrieval_ms": 1.62,
+          "total_ms": 2.22
+        },
+        {
+          "question": "What accuracy was reported?",
+          "context": [
+            "Synthetic Trial 89 \u00b7 Table 1. Results Method = =Example | Accuracy = 89%",
+            "Synthetic Trial 94 \u00b7 Table 1. Results Method = =Example | Accuracy = 94%",
+            "Synthetic Trial 89 \u00b7 Method Accuracy =Example 89% Figure 1. Synthetic diagram"
+          ],
+          "page": 2,
+          "passage": "accuracy on Example Set",
+          "methods": [
+            "bm25"
+          ],
+          "reranking": "off",
+          "warnings": [
+            "Showing matching source passages. Check their relevance in the PDF."
+          ],
+          "precision": 0.0,
+          "recall": 0.0,
+          "mrr": 0,
+          "ndcg": 0.0,
+          "citation_correctness": 0.0,
+          "evidence_coverage": 0.0,
+          "quote_faithfulness": 1.0,
+          "answer_completeness": 0.0,
+          "retrieval_ms": 1.26,
+          "total_ms": 1.81
+        },
+        {
+          "question": "What is the figure caption?",
+          "context": [
+            "Synthetic Trial 89 \u00b7 Figure 1. Synthetic diagram",
+            "Synthetic Trial 94 \u00b7 Figure 1. Synthetic diagram"
+          ],
+          "page": 2,
+          "passage": "Figure 1. Synthetic diagram",
+          "methods": [
+            "bm25"
+          ],
+          "reranking": "off",
+          "warnings": [
+            "Inspect the original figure. Model descriptions are uncertain and cannot establish chart values.",
+            "Showing matching source passages. Check their relevance in the PDF."
+          ],
+          "precision": 0.6666666666666666,
+          "recall": 0.5,
+          "mrr": 1.0,
+          "ndcg": 0.7653606369886217,
+          "citation_correctness": 1.0,
+          "evidence_coverage": 1.0,
+          "quote_faithfulness": 1.0,
+          "answer_completeness": 1.0,
+          "retrieval_ms": 1.13,
+          "total_ms": 1.63
+        },
+        {
+          "question": "Which method is in the accuracy table?",
+          "context": [
+            "Synthetic Trial 89 \u00b7 Table 1. Results Method = =Example | Accuracy = 89%",
+            "Synthetic Trial 94 \u00b7 Table 1. Results Method = =Example | Accuracy = 94%",
+            "Synthetic Trial 89 \u00b7 Method Accuracy =Example 89% Figure 1. Synthetic diagram"
+          ],
+          "page": 2,
+          "passage": "Method = =Example",
+          "methods": [
+            "bm25"
+          ],
+          "reranking": "off",
+          "warnings": [
+            "Showing matching source passages. Check their relevance in the PDF."
+          ],
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "citation_correctness": 0.6666666666666666,
+          "evidence_coverage": 1.0,
+          "quote_faithfulness": 1.0,
+          "answer_completeness": 1.0,
+          "retrieval_ms": 1.08,
+          "total_ms": 1.63
+        },
+        {
+          "question": "Which papers evaluated a synthetic classifier on Example Set?",
+          "context": [
+            "Synthetic Trial 89 \u00b7 III. Results The synthetic classifier achieved 89% accuracy on Example Set. Table 1. Results",
+            "Synthetic Trial 94 \u00b7 III. Results The synthetic classifier achieved 94% accuracy on Example Set. Table 1. Results",
+            "Synthetic Trial 94 \u00b7 2. Experimental Setup Dataset name: Example Set Random seed: 27 Batch size: 8"
+          ],
+          "page": 2,
+          "passage": "synthetic classifier achieved",
+          "methods": [
+            "bm25"
+          ],
+          "reranking": "off",
+          "warnings": [
+            "Showing matching source passages. Check their relevance in the PDF."
+          ],
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "citation_correctness": 0.6666666666666666,
+          "evidence_coverage": 1.0,
+          "quote_faithfulness": 1.0,
+          "answer_completeness": 1.0,
+          "retrieval_ms": 1.81,
+          "total_ms": 2.35
+        }
+      ],
+      "beir": {
+        "ndcg": 0.79423,
+        "precision": 0.55556,
+        "recall": 0.75,
+        "mrr": 0.83333
+      }
+    },
+    "vector": {
+      "averages": {
+        "precision": 0.5556,
+        "recall": 0.75,
+        "mrr": 0.8333,
+        "ndcg": 0.7942,
+        "citation_correctness": 0.7222,
+        "evidence_coverage": 0.8333,
+        "quote_faithfulness": 1.0,
+        "answer_completeness": 0.8333,
+        "retrieval_ms": 8.9733,
+        "total_ms": 9.785
+      },
+      "runs": [
+        {
+          "question": "Which dataset was used?",
+          "context": [
+            "Synthetic Trial 94 \u00b7 2. Experimental Setup Dataset name: Example Set Random seed: 27 Batch size: 8",
+            "Synthetic Trial 89 \u00b7 2. Experimental Setup Dataset name: Example Set Random seed: 27 Batch size: 8",
+            "Synthetic Trial 89 \u00b7 III. Results The synthetic classifier achieved 89% accuracy on Example Set. Table 1. Results"
+          ],
+          "page": 1,
+          "passage": "Dataset name: Example Set",
+          "methods": [
+            "vector"
+          ],
+          "reranking": "off",
+          "warnings": [
+            "Showing matching source passages. Check their relevance in the PDF."
+          ],
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "citation_correctness": 0.6666666666666666,
+          "evidence_coverage": 1.0,
+          "quote_faithfulness": 1.0,
+          "answer_completeness": 1.0,
+          "retrieval_ms": 17.16,
+          "total_ms": 18.69
+        },
+        {
+          "question": "What was the random seed?",
+          "context": [
+            "Synthetic Trial 94 \u00b7 2. Experimental Setup Dataset name: Example Set Random seed: 27 Batch size: 8",
+            "Synthetic Trial 89 \u00b7 2. Experimental Setup Dataset name: Example Set Random seed: 27 Batch size: 8",
+            "Synthetic Trial 89 \u00b7 Synthetic Trial 89"
+          ],
+          "page": 1,
+          "passage": "Random seed: 27",
+          "methods": [
+            "vector"
+          ],
+          "reranking": "off",
+          "warnings": [
+            "Showing matching source passages. Check their relevance in the PDF."
+          ],
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "citation_correctness": 1.0,
+          "evidence_coverage": 1.0,
+          "quote_faithfulness": 1.0,
+          "answer_completeness": 1.0,
+          "retrieval_ms": 8.05,
+          "total_ms": 8.84
+        },
+        {
+          "question": "What accuracy was reported?",
+          "context": [
+            "Synthetic Trial 94 \u00b7 Table 1. Results Method = =Example | Accuracy = 94%",
+            "Synthetic Trial 89 \u00b7 Table 1. Results Method = =Example | Accuracy = 89%",
+            "Synthetic Trial 89 \u00b7 Method Accuracy =Example 89% Figure 1. Synthetic diagram"
+          ],
+          "page": 2,
+          "passage": "accuracy on Example Set",
+          "methods": [
+            "vector"
+          ],
+          "reranking": "off",
+          "warnings": [
+            "Showing matching source passages. Check their relevance in the PDF."
+          ],
+          "precision": 0.0,
+          "recall": 0.0,
+          "mrr": 0,
+          "ndcg": 0.0,
+          "citation_correctness": 0.0,
+          "evidence_coverage": 0.0,
+          "quote_faithfulness": 1.0,
+          "answer_completeness": 0.0,
+          "retrieval_ms": 7.29,
+          "total_ms": 7.97
+        },
+        {
+          "question": "What is the figure caption?",
+          "context": [
+            "Synthetic Trial 94 \u00b7 Figure 1. Synthetic diagram",
+            "Synthetic Trial 89 \u00b7 Figure 1. Synthetic diagram",
+            "Synthetic Trial 89 \u00b7 Synthetic Trial 89"
+          ],
+          "page": 2,
+          "passage": "Figure 1. Synthetic diagram",
+          "methods": [
+            "vector"
+          ],
+          "reranking": "off",
+          "warnings": [
+            "Inspect the original figure. Model descriptions are uncertain and cannot establish chart values.",
+            "Showing matching source passages. Check their relevance in the PDF."
+          ],
+          "precision": 0.6666666666666666,
+          "recall": 0.5,
+          "mrr": 1.0,
+          "ndcg": 0.7653606369886217,
+          "citation_correctness": 1.0,
+          "evidence_coverage": 1.0,
+          "quote_faithfulness": 1.0,
+          "answer_completeness": 1.0,
+          "retrieval_ms": 7.01,
+          "total_ms": 7.63
+        },
+        {
+          "question": "Which method is in the accuracy table?",
+          "context": [
+            "Synthetic Trial 94 \u00b7 Table 1. Results Method = =Example | Accuracy = 94%",
+            "Synthetic Trial 89 \u00b7 Table 1. Results Method = =Example | Accuracy = 89%",
+            "Synthetic Trial 89 \u00b7 Method Accuracy =Example 89% Figure 1. Synthetic diagram"
+          ],
+          "page": 2,
+          "passage": "Method = =Example",
+          "methods": [
+            "vector"
+          ],
+          "reranking": "off",
+          "warnings": [
+            "Showing matching source passages. Check their relevance in the PDF."
+          ],
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "citation_correctness": 0.6666666666666666,
+          "evidence_coverage": 1.0,
+          "quote_faithfulness": 1.0,
+          "answer_completeness": 1.0,
+          "retrieval_ms": 6.59,
+          "total_ms": 7.22
+        },
+        {
+          "question": "Which papers evaluated a synthetic classifier on Example Set?",
+          "context": [
+            "Synthetic Trial 89 \u00b7 III. Results The synthetic classifier achieved 89% accuracy on Example Set. Table 1. Results",
+            "Synthetic Trial 94 \u00b7 III. Results The synthetic classifier achieved 94% accuracy on Example Set. Table 1. Results",
+            "Synthetic Trial 94 \u00b7 1. Introduction This study is synthetic."
+          ],
+          "page": 2,
+          "passage": "synthetic classifier achieved",
+          "methods": [
+            "vector"
+          ],
+          "reranking": "off",
+          "warnings": [
+            "Showing matching source passages. Check their relevance in the PDF."
+          ],
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "citation_correctness": 1.0,
+          "evidence_coverage": 1.0,
+          "quote_faithfulness": 1.0,
+          "answer_completeness": 1.0,
+          "retrieval_ms": 7.74,
+          "total_ms": 8.36
+        }
+      ],
+      "beir": {
+        "ndcg": 0.79423,
+        "precision": 0.55556,
+        "recall": 0.75,
+        "mrr": 0.83333
+      }
+    },
+    "hybrid": {
+      "averages": {
+        "precision": 0.5556,
+        "recall": 0.75,
+        "mrr": 0.8333,
+        "ndcg": 0.7942,
+        "citation_correctness": 0.6667,
+        "evidence_coverage": 0.8333,
+        "quote_faithfulness": 1.0,
+        "answer_completeness": 0.8333,
+        "retrieval_ms": 6.46,
+        "total_ms": 7.0717
+      },
+      "runs": [
+        {
+          "question": "Which dataset was used?",
+          "context": [
+            "Synthetic Trial 94 \u00b7 2. Experimental Setup Dataset name: Example Set Random seed: 27 Batch size: 8",
+            "Synthetic Trial 89 \u00b7 2. Experimental Setup Dataset name: Example Set Random seed: 27 Batch size: 8",
+            "Synthetic Trial 89 \u00b7 III. Results The synthetic classifier achieved 89% accuracy on Example Set. Table 1. Results"
+          ],
+          "page": 1,
+          "passage": "Dataset name: Example Set",
+          "methods": [
+            "vector",
+            "bm25",
+            "rrf"
+          ],
+          "reranking": "off",
+          "warnings": [
+            "Showing matching source passages. Check their relevance in the PDF."
+          ],
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "citation_correctness": 0.6666666666666666,
+          "evidence_coverage": 1.0,
+          "quote_faithfulness": 1.0,
+          "answer_completeness": 1.0,
+          "retrieval_ms": 6.46,
+          "total_ms": 7.09
+        },
+        {
+          "question": "What was the random seed?",
+          "context": [
+            "Synthetic Trial 94 \u00b7 2. Experimental Setup Dataset name: Example Set Random seed: 27 Batch size: 8",
+            "Synthetic Trial 89 \u00b7 2. Experimental Setup Dataset name: Example Set Random seed: 27 Batch size: 8",
+            "Synthetic Trial 89 \u00b7 Synthetic Trial 89"
+          ],
+          "page": 1,
+          "passage": "Random seed: 27",
+          "methods": [
+            "vector",
+            "bm25",
+            "rrf"
+          ],
+          "reranking": "off",
+          "warnings": [
+            "Showing matching source passages. Check their relevance in the PDF."
+          ],
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "citation_correctness": 1.0,
+          "evidence_coverage": 1.0,
+          "quote_faithfulness": 1.0,
+          "answer_completeness": 1.0,
+          "retrieval_ms": 6.31,
+          "total_ms": 6.92
+        },
+        {
+          "question": "What accuracy was reported?",
+          "context": [
+            "Synthetic Trial 89 \u00b7 Table 1. Results Method = =Example | Accuracy = 89%",
+            "Synthetic Trial 94 \u00b7 Table 1. Results Method = =Example | Accuracy = 94%",
+            "Synthetic Trial 89 \u00b7 Method Accuracy =Example 89% Figure 1. Synthetic diagram"
+          ],
+          "page": 2,
+          "passage": "accuracy on Example Set",
+          "methods": [
+            "vector",
+            "bm25",
+            "rrf"
+          ],
+          "reranking": "off",
+          "warnings": [
+            "Showing matching source passages. Check their relevance in the PDF."
+          ],
+          "precision": 0.0,
+          "recall": 0.0,
+          "mrr": 0,
+          "ndcg": 0.0,
+          "citation_correctness": 0.0,
+          "evidence_coverage": 0.0,
+          "quote_faithfulness": 1.0,
+          "answer_completeness": 0.0,
+          "retrieval_ms": 6.49,
+          "total_ms": 7.11
+        },
+        {
+          "question": "What is the figure caption?",
+          "context": [
+            "Synthetic Trial 89 \u00b7 Figure 1. Synthetic diagram",
+            "Synthetic Trial 94 \u00b7 Figure 1. Synthetic diagram",
+            "Synthetic Trial 89 \u00b7 Synthetic Trial 89"
+          ],
+          "page": 2,
+          "passage": "Figure 1. Synthetic diagram",
+          "methods": [
+            "vector",
+            "bm25",
+            "rrf"
+          ],
+          "reranking": "off",
+          "warnings": [
+            "Inspect the original figure. Model descriptions are uncertain and cannot establish chart values.",
+            "Showing matching source passages. Check their relevance in the PDF."
+          ],
+          "precision": 0.6666666666666666,
+          "recall": 0.5,
+          "mrr": 1.0,
+          "ndcg": 0.7653606369886217,
+          "citation_correctness": 1.0,
+          "evidence_coverage": 1.0,
+          "quote_faithfulness": 1.0,
+          "answer_completeness": 1.0,
+          "retrieval_ms": 6.42,
+          "total_ms": 7.02
+        },
+        {
+          "question": "Which method is in the accuracy table?",
+          "context": [
+            "Synthetic Trial 89 \u00b7 Table 1. Results Method = =Example | Accuracy = 89%",
+            "Synthetic Trial 94 \u00b7 Table 1. Results Method = =Example | Accuracy = 94%",
+            "Synthetic Trial 89 \u00b7 Method Accuracy =Example 89% Figure 1. Synthetic diagram"
+          ],
+          "page": 2,
+          "passage": "Method = =Example",
+          "methods": [
+            "vector",
+            "bm25",
+            "rrf"
+          ],
+          "reranking": "off",
+          "warnings": [
+            "Showing matching source passages. Check their relevance in the PDF."
+          ],
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "citation_correctness": 0.6666666666666666,
+          "evidence_coverage": 1.0,
+          "quote_faithfulness": 1.0,
+          "answer_completeness": 1.0,
+          "retrieval_ms": 6.34,
+          "total_ms": 6.92
+        },
+        {
+          "question": "Which papers evaluated a synthetic classifier on Example Set?",
+          "context": [
+            "Synthetic Trial 89 \u00b7 III. Results The synthetic classifier achieved 89% accuracy on Example Set. Table 1. Results",
+            "Synthetic Trial 94 \u00b7 III. Results The synthetic classifier achieved 94% accuracy on Example Set. Table 1. Results",
+            "Synthetic Trial 89 \u00b7 Method Accuracy =Example 89% Figure 1. Synthetic diagram"
+          ],
+          "page": 2,
+          "passage": "synthetic classifier achieved",
+          "methods": [
+            "vector",
+            "bm25",
+            "rrf"
+          ],
+          "reranking": "off",
+          "warnings": [
+            "Showing matching source passages. Check their relevance in the PDF."
+          ],
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "citation_correctness": 0.6666666666666666,
+          "evidence_coverage": 1.0,
+          "quote_faithfulness": 1.0,
+          "answer_completeness": 1.0,
+          "retrieval_ms": 6.74,
+          "total_ms": 7.37
+        }
+      ],
+      "beir": {
+        "ndcg": 0.79423,
+        "precision": 0.55556,
+        "recall": 0.75,
+        "mrr": 0.83333
+      }
+    },
+    "hybrid_reranked": {
+      "averages": {
+        "precision": 0.6667,
+        "recall": 0.9167,
+        "mrr": 1.0,
+        "ndcg": 0.9609,
+        "citation_correctness": 0.8333,
+        "evidence_coverage": 1.0,
+        "quote_faithfulness": 1.0,
+        "answer_completeness": 1.0,
+        "retrieval_ms": 51.5317,
+        "total_ms": 52.2833
+      },
+      "runs": [
+        {
+          "question": "Which dataset was used?",
+          "context": [
+            "Synthetic Trial 94 \u00b7 2. Experimental Setup Dataset name: Example Set Random seed: 27 Batch size: 8",
+            "Synthetic Trial 89 \u00b7 2. Experimental Setup Dataset name: Example Set Random seed: 27 Batch size: 8",
+            "Synthetic Trial 94 \u00b7 Synthetic Trial 94"
+          ],
+          "page": 1,
+          "passage": "Dataset name: Example Set",
+          "methods": [
+            "vector",
+            "bm25",
+            "rrf"
+          ],
+          "reranking": "cross_encoder",
+          "warnings": [
+            "Showing matching source passages. Check their relevance in the PDF."
+          ],
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "citation_correctness": 1.0,
+          "evidence_coverage": 1.0,
+          "quote_faithfulness": 1.0,
+          "answer_completeness": 1.0,
+          "retrieval_ms": 179.89,
+          "total_ms": 180.61
+        },
+        {
+          "question": "What was the random seed?",
+          "context": [
+            "Synthetic Trial 94 \u00b7 2. Experimental Setup Dataset name: Example Set Random seed: 27 Batch size: 8",
+            "Synthetic Trial 89 \u00b7 2. Experimental Setup Dataset name: Example Set Random seed: 27 Batch size: 8",
+            "Synthetic Trial 94 \u00b7 Synthetic Trial 94"
+          ],
+          "page": 1,
+          "passage": "Random seed: 27",
+          "methods": [
+            "vector",
+            "bm25",
+            "rrf"
+          ],
+          "reranking": "cross_encoder",
+          "warnings": [
+            "Showing matching source passages. Check their relevance in the PDF."
+          ],
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "citation_correctness": 1.0,
+          "evidence_coverage": 1.0,
+          "quote_faithfulness": 1.0,
+          "answer_completeness": 1.0,
+          "retrieval_ms": 25.09,
+          "total_ms": 25.87
+        },
+        {
+          "question": "What accuracy was reported?",
+          "context": [
+            "Synthetic Trial 94 \u00b7 III. Results The synthetic classifier achieved 94% accuracy on Example Set. Table 1. Results",
+            "Synthetic Trial 89 \u00b7 III. Results The synthetic classifier achieved 89% accuracy on Example Set. Table 1. Results",
+            "Synthetic Trial 94 \u00b7 Table 1. Results Method = =Example | Accuracy = 94%"
+          ],
+          "page": 2,
+          "passage": "accuracy on Example Set",
+          "methods": [
+            "vector",
+            "bm25",
+            "rrf"
+          ],
+          "reranking": "cross_encoder",
+          "warnings": [
+            "Showing matching source passages. Check their relevance in the PDF."
+          ],
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "citation_correctness": 0.6666666666666666,
+          "evidence_coverage": 1.0,
+          "quote_faithfulness": 1.0,
+          "answer_completeness": 1.0,
+          "retrieval_ms": 25.26,
+          "total_ms": 26.03
+        },
+        {
+          "question": "What is the figure caption?",
+          "context": [
+            "Synthetic Trial 89 \u00b7 Figure 1. Synthetic diagram",
+            "Synthetic Trial 94 \u00b7 Figure 1. Synthetic diagram",
+            "Synthetic Trial 94 \u00b7 1. Introduction This study is synthetic."
+          ],
+          "page": 2,
+          "passage": "Figure 1. Synthetic diagram",
+          "methods": [
+            "vector",
+            "bm25",
+            "rrf"
+          ],
+          "reranking": "cross_encoder",
+          "warnings": [
+            "Inspect the original figure. Model descriptions are uncertain and cannot establish chart values.",
+            "Showing matching source passages. Check their relevance in the PDF."
+          ],
+          "precision": 0.6666666666666666,
+          "recall": 0.5,
+          "mrr": 1.0,
+          "ndcg": 0.7653606369886217,
+          "citation_correctness": 1.0,
+          "evidence_coverage": 1.0,
+          "quote_faithfulness": 1.0,
+          "answer_completeness": 1.0,
+          "retrieval_ms": 25.54,
+          "total_ms": 26.29
+        },
+        {
+          "question": "Which method is in the accuracy table?",
+          "context": [
+            "Synthetic Trial 94 \u00b7 Table 1. Results Method = =Example | Accuracy = 94%",
+            "Synthetic Trial 89 \u00b7 Table 1. Results Method = =Example | Accuracy = 89%",
+            "Synthetic Trial 94 \u00b7 Method Accuracy =Example 94% Figure 1. Synthetic diagram"
+          ],
+          "page": 2,
+          "passage": "Method = =Example",
+          "methods": [
+            "vector",
+            "bm25",
+            "rrf"
+          ],
+          "reranking": "cross_encoder",
+          "warnings": [
+            "Showing matching source passages. Check their relevance in the PDF."
+          ],
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "citation_correctness": 0.6666666666666666,
+          "evidence_coverage": 1.0,
+          "quote_faithfulness": 1.0,
+          "answer_completeness": 1.0,
+          "retrieval_ms": 25.35,
+          "total_ms": 26.1
+        },
+        {
+          "question": "Which papers evaluated a synthetic classifier on Example Set?",
+          "context": [
+            "Synthetic Trial 89 \u00b7 III. Results The synthetic classifier achieved 89% accuracy on Example Set. Table 1. Results",
+            "Synthetic Trial 94 \u00b7 III. Results The synthetic classifier achieved 94% accuracy on Example Set. Table 1. Results",
+            "Synthetic Trial 89 \u00b7 Method Accuracy =Example 89% Figure 1. Synthetic diagram"
+          ],
+          "page": 2,
+          "passage": "synthetic classifier achieved",
+          "methods": [
+            "vector",
+            "bm25",
+            "rrf"
+          ],
+          "reranking": "cross_encoder",
+          "warnings": [
+            "Showing matching source passages. Check their relevance in the PDF."
+          ],
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "citation_correctness": 0.6666666666666666,
+          "evidence_coverage": 1.0,
+          "quote_faithfulness": 1.0,
+          "answer_completeness": 1.0,
+          "retrieval_ms": 28.06,
+          "total_ms": 28.8
+        }
+      ],
+      "beir": {
+        "ndcg": 0.96089,
+        "precision": 0.66667,
+        "recall": 0.91667,
+        "mrr": 1.0
+      }
+    },
+    "graph": {
+      "averages": {
+        "precision": 0.5556,
+        "recall": 0.75,
+        "mrr": 0.8889,
+        "ndcg": 0.7808,
+        "citation_correctness": 0.6944,
+        "evidence_coverage": 0.8333,
+        "quote_faithfulness": 1.0,
+        "answer_completeness": 0.8333,
+        "retrieval_ms": 51.19,
+        "total_ms": 51.8917
+      },
+      "runs": [
+        {
+          "question": "Which dataset was used?",
+          "context": [
+            "Synthetic Trial 94 \u00b7 2. Experimental Setup Dataset name: Example Set Random seed: 27 Batch size: 8",
+            "Synthetic Trial 89 \u00b7 2. Experimental Setup Dataset name: Example Set Random seed: 27 Batch size: 8",
+            "Synthetic Trial 89 \u00b7 III. Results The synthetic classifier achieved 89% accuracy on Example Set. Table 1. Results"
+          ],
+          "page": 1,
+          "passage": "Dataset name: Example Set",
+          "methods": [
+            "neo4j",
+            "vector",
+            "bm25",
+            "rrf"
+          ],
+          "reranking": "off",
+          "warnings": [
+            "Showing matching source passages. Check their relevance in the PDF."
+          ],
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "citation_correctness": 0.6666666666666666,
+          "evidence_coverage": 1.0,
+          "quote_faithfulness": 1.0,
+          "answer_completeness": 1.0,
+          "retrieval_ms": 63.1,
+          "total_ms": 63.76
+        },
+        {
+          "question": "What was the random seed?",
+          "context": [
+            "Synthetic Trial 94 \u00b7 2. Experimental Setup Dataset name: Example Set Random seed: 27 Batch size: 8",
+            "Synthetic Trial 89 \u00b7 2. Experimental Setup Dataset name: Example Set Random seed: 27 Batch size: 8",
+            "Synthetic Trial 89 \u00b7 III. Results The synthetic classifier achieved 89% accuracy on Example Set. Table 1. Results"
+          ],
+          "page": 1,
+          "passage": "Random seed: 27",
+          "methods": [
+            "neo4j",
+            "vector",
+            "bm25",
+            "rrf"
+          ],
+          "reranking": "off",
+          "warnings": [
+            "Showing matching source passages. Check their relevance in the PDF."
+          ],
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "citation_correctness": 1.0,
+          "evidence_coverage": 1.0,
+          "quote_faithfulness": 1.0,
+          "answer_completeness": 1.0,
+          "retrieval_ms": 141.32,
+          "total_ms": 142.05
+        },
+        {
+          "question": "What accuracy was reported?",
+          "context": [
+            "Synthetic Trial 89 \u00b7 Table 1. Results Method = =Example | Accuracy = 89%",
+            "Synthetic Trial 94 \u00b7 Table 1. Results Method = =Example | Accuracy = 94%",
+            "Synthetic Trial 89 \u00b7 III. Results The synthetic classifier achieved 89% accuracy on Example Set. Table 1. Results"
+          ],
+          "page": 2,
+          "passage": "accuracy on Example Set",
+          "methods": [
+            "neo4j",
+            "vector",
+            "bm25",
+            "rrf"
+          ],
+          "reranking": "off",
+          "warnings": [
+            "Showing matching source passages. Check their relevance in the PDF."
+          ],
+          "precision": 0.3333333333333333,
+          "recall": 0.5,
+          "mrr": 0.3333333333333333,
+          "ndcg": 0.3065735963827292,
+          "citation_correctness": 0.3333333333333333,
+          "evidence_coverage": 0.5,
+          "quote_faithfulness": 1.0,
+          "answer_completeness": 0.5,
+          "retrieval_ms": 60.36,
+          "total_ms": 61.08
+        },
+        {
+          "question": "What is the figure caption?",
+          "context": [
+            "Synthetic Trial 89 \u00b7 Figure 1. Synthetic diagram",
+            "Synthetic Trial 94 \u00b7 Figure 1. Synthetic diagram",
+            "Synthetic Trial 89 \u00b7 Synthetic Trial 89"
+          ],
+          "page": 2,
+          "passage": "Figure 1. Synthetic diagram",
+          "methods": [
+            "neo4j",
+            "vector",
+            "bm25",
+            "rrf"
+          ],
+          "reranking": "off",
+          "warnings": [
+            "Inspect the original figure. Model descriptions are uncertain and cannot establish chart values.",
+            "Showing matching source passages. Check their relevance in the PDF."
+          ],
+          "precision": 0.6666666666666666,
+          "recall": 0.5,
+          "mrr": 1.0,
+          "ndcg": 0.7653606369886217,
+          "citation_correctness": 1.0,
+          "evidence_coverage": 1.0,
+          "quote_faithfulness": 1.0,
+          "answer_completeness": 1.0,
+          "retrieval_ms": 10.75,
+          "total_ms": 11.42
+        },
+        {
+          "question": "Which method is in the accuracy table?",
+          "context": [
+            "Synthetic Trial 89 \u00b7 Table 1. Results Method = =Example | Accuracy = 89%",
+            "Synthetic Trial 94 \u00b7 Table 1. Results Method = =Example | Accuracy = 94%",
+            "Synthetic Trial 89 \u00b7 III. Results The synthetic classifier achieved 89% accuracy on Example Set. Table 1. Results"
+          ],
+          "page": 2,
+          "passage": "Method = =Example",
+          "methods": [
+            "neo4j",
+            "vector",
+            "bm25",
+            "rrf"
+          ],
+          "reranking": "off",
+          "warnings": [
+            "Showing matching source passages. Check their relevance in the PDF."
+          ],
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "citation_correctness": 0.6666666666666666,
+          "evidence_coverage": 1.0,
+          "quote_faithfulness": 1.0,
+          "answer_completeness": 1.0,
+          "retrieval_ms": 15.74,
+          "total_ms": 16.44
+        },
+        {
+          "question": "Which papers evaluated a synthetic classifier on Example Set?",
+          "context": [
+            "Synthetic Trial 89 \u00b7 III. Results The synthetic classifier achieved 89% accuracy on Example Set. Table 1. Results",
+            "Synthetic Trial 94 \u00b7 2. Experimental Setup Dataset name: Example Set Random seed: 27 Batch size: 8",
+            "Synthetic Trial 89 \u00b7 Table 1. Results Method = =Example | Accuracy = 89%"
+          ],
+          "page": 2,
+          "passage": "synthetic classifier achieved",
+          "methods": [
+            "neo4j",
+            "vector",
+            "bm25",
+            "rrf"
+          ],
+          "reranking": "off",
+          "warnings": [
+            "Showing matching source passages. Check their relevance in the PDF."
+          ],
+          "precision": 0.3333333333333333,
+          "recall": 0.5,
+          "mrr": 1.0,
+          "ndcg": 0.6131471927654584,
+          "citation_correctness": 0.5,
+          "evidence_coverage": 0.5,
+          "quote_faithfulness": 1.0,
+          "answer_completeness": 0.5,
+          "retrieval_ms": 15.87,
+          "total_ms": 16.6
+        }
+      ],
+      "beir": {
+        "ndcg": 0.78085,
+        "precision": 0.55556,
+        "recall": 0.75,
+        "mrr": 0.88889
+      }
+    },
+    "automatic": {
+      "averages": {
+        "precision": 0.5,
+        "recall": 0.6667,
+        "mrr": 0.8333,
+        "ndcg": 0.7298,
+        "citation_correctness": 0.6389,
+        "evidence_coverage": 0.75,
+        "quote_faithfulness": 1.0,
+        "answer_completeness": 0.75,
+        "retrieval_ms": 10.3067,
+        "total_ms": 10.9767
+      },
+      "runs": [
+        {
+          "question": "Which dataset was used?",
+          "context": [
+            "Synthetic Trial 94 \u00b7 2. Experimental Setup Dataset name: Example Set Random seed: 27 Batch size: 8",
+            "Synthetic Trial 89 \u00b7 2. Experimental Setup Dataset name: Example Set Random seed: 27 Batch size: 8",
+            "Synthetic Trial 89 \u00b7 III. Results The synthetic classifier achieved 89% accuracy on Example Set. Table 1. Results"
+          ],
+          "page": 1,
+          "passage": "Dataset name: Example Set",
+          "methods": [
+            "vector",
+            "bm25",
+            "rrf"
+          ],
+          "reranking": "off",
+          "warnings": [
+            "Showing matching source passages. Check their relevance in the PDF."
+          ],
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "citation_correctness": 0.6666666666666666,
+          "evidence_coverage": 1.0,
+          "quote_faithfulness": 1.0,
+          "answer_completeness": 1.0,
+          "retrieval_ms": 7.39,
+          "total_ms": 8.07
+        },
+        {
+          "question": "What was the random seed?",
+          "context": [
+            "Synthetic Trial 94 \u00b7 2. Experimental Setup Dataset name: Example Set Random seed: 27 Batch size: 8",
+            "Synthetic Trial 89 \u00b7 2. Experimental Setup Dataset name: Example Set Random seed: 27 Batch size: 8",
+            "Synthetic Trial 89 \u00b7 Synthetic Trial 89"
+          ],
+          "page": 1,
+          "passage": "Random seed: 27",
+          "methods": [
+            "vector"
+          ],
+          "reranking": "off",
+          "warnings": [
+            "Showing matching source passages. Check their relevance in the PDF."
+          ],
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "citation_correctness": 1.0,
+          "evidence_coverage": 1.0,
+          "quote_faithfulness": 1.0,
+          "answer_completeness": 1.0,
+          "retrieval_ms": 14.4,
+          "total_ms": 15.11
+        },
+        {
+          "question": "What accuracy was reported?",
+          "context": [
+            "Synthetic Trial 89 \u00b7 Table 1. Results Method = =Example | Accuracy = 89%",
+            "Synthetic Trial 94 \u00b7 Table 1. Results Method = =Example | Accuracy = 94%",
+            "Synthetic Trial 89 \u00b7 Method Accuracy =Example 89% Figure 1. Synthetic diagram"
+          ],
+          "page": 2,
+          "passage": "accuracy on Example Set",
+          "methods": [
+            "vector",
+            "bm25",
+            "rrf"
+          ],
+          "reranking": "off",
+          "warnings": [
+            "Showing matching source passages. Check their relevance in the PDF."
+          ],
+          "precision": 0.0,
+          "recall": 0.0,
+          "mrr": 0,
+          "ndcg": 0.0,
+          "citation_correctness": 0.0,
+          "evidence_coverage": 0.0,
+          "quote_faithfulness": 1.0,
+          "answer_completeness": 0.0,
+          "retrieval_ms": 9.47,
+          "total_ms": 10.17
+        },
+        {
+          "question": "What is the figure caption?",
+          "context": [
+            "Synthetic Trial 89 \u00b7 Figure 1. Synthetic diagram",
+            "Synthetic Trial 94 \u00b7 Figure 1. Synthetic diagram",
+            "Synthetic Trial 89 \u00b7 Synthetic Trial 89"
+          ],
+          "page": 2,
+          "passage": "Figure 1. Synthetic diagram",
+          "methods": [
+            "vector",
+            "bm25",
+            "rrf"
+          ],
+          "reranking": "off",
+          "warnings": [
+            "Inspect the original figure. Model descriptions are uncertain and cannot establish chart values.",
+            "Showing matching source passages. Check their relevance in the PDF."
+          ],
+          "precision": 0.6666666666666666,
+          "recall": 0.5,
+          "mrr": 1.0,
+          "ndcg": 0.7653606369886217,
+          "citation_correctness": 1.0,
+          "evidence_coverage": 1.0,
+          "quote_faithfulness": 1.0,
+          "answer_completeness": 1.0,
+          "retrieval_ms": 6.88,
+          "total_ms": 7.49
+        },
+        {
+          "question": "Which method is in the accuracy table?",
+          "context": [
+            "Synthetic Trial 89 \u00b7 Table 1. Results Method = =Example | Accuracy = 89%",
+            "Synthetic Trial 94 \u00b7 Table 1. Results Method = =Example | Accuracy = 94%",
+            "Synthetic Trial 89 \u00b7 Method Accuracy =Example 89% Figure 1. Synthetic diagram"
+          ],
+          "page": 2,
+          "passage": "Method = =Example",
+          "methods": [
+            "vector",
+            "bm25",
+            "rrf"
+          ],
+          "reranking": "off",
+          "warnings": [
+            "Showing matching source passages. Check their relevance in the PDF."
+          ],
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "citation_correctness": 0.6666666666666666,
+          "evidence_coverage": 1.0,
+          "quote_faithfulness": 1.0,
+          "answer_completeness": 1.0,
+          "retrieval_ms": 6.68,
+          "total_ms": 7.3
+        },
+        {
+          "question": "Which papers evaluated a synthetic classifier on Example Set?",
+          "context": [
+            "Synthetic Trial 89 \u00b7 III. Results The synthetic classifier achieved 89% accuracy on Example Set. Table 1. Results",
+            "Synthetic Trial 94 \u00b7 2. Experimental Setup Dataset name: Example Set Random seed: 27 Batch size: 8",
+            "Synthetic Trial 89 \u00b7 Table 1. Results Method = =Example | Accuracy = 89%"
+          ],
+          "page": 2,
+          "passage": "synthetic classifier achieved",
+          "methods": [
+            "neo4j",
+            "vector",
+            "bm25",
+            "rrf"
+          ],
+          "reranking": "off",
+          "warnings": [
+            "Showing matching source passages. Check their relevance in the PDF."
+          ],
+          "precision": 0.3333333333333333,
+          "recall": 0.5,
+          "mrr": 1.0,
+          "ndcg": 0.6131471927654584,
+          "citation_correctness": 0.5,
+          "evidence_coverage": 0.5,
+          "quote_faithfulness": 1.0,
+          "answer_completeness": 0.5,
+          "retrieval_ms": 17.02,
+          "total_ms": 17.72
+        }
+      ],
+      "beir": {
+        "ndcg": 0.72975,
+        "precision": 0.5,
+        "recall": 0.66667,
+        "mrr": 0.83333
+      }
+    }
+  },
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2@1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "generation": {
+    "model": "qwen2.5:0.5b",
+    "digest": "a8b0c51577010a279d933d14c2a8ab4b268079d44c5c8830c0a93900f1827c67",
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_predict": 80,
+      "num_ctx": 2048
+    },
+    "prompt": "Answer the question briefly. Give all applicable answers. If unknown, say unknown.\nEvidence\n{evidence}\nQuestion\n{question}",
+    "methods": {
+      "no_retrieval": {
+        "runs": [
+          {
+            "question": "Which dataset was used?",
+            "answer": "I'm sorry, but I need more context to answer your question. Could you please provide more details about the dataset you're referring to?",
+            "targets": [
+              "example set"
+            ],
+            "target_recall": 0.0,
+            "tokens": 83,
+            "response_ms": 217.14825000526616
+          },
+          {
+            "question": "What was the random seed?",
+            "answer": "The random seed is a unique number used to initialize the random number generator in programming languages such as Python. It is used to ensure that the same sequence of random numbers is generated every time the program runs. The random seed is typically set to a specific value, such as 12345, to make the sequence of random numbers predictable and reproducible. This is useful for testing and debugging",
+            "targets": [
+              "27"
+            ],
+            "target_recall": 0.0,
+            "tokens": 135,
+            "response_ms": 604.184958996484
+          },
+          {
+            "question": "What accuracy was reported?",
+            "answer": "The accuracy of the evidence provided is unknown.",
+            "targets": [
+              "94%",
+              "89%"
+            ],
+            "target_recall": 0.0,
+            "tokens": 64,
+            "response_ms": 86.45054199587321
+          },
+          {
+            "question": "What is the figure caption?",
+            "answer": "The figure caption is the title or description that appears next to the figure in a drawing or illustration. It typically provides a brief summary or explanation of the figure's content or purpose. For example, if you are creating a drawing of a person, the caption might say \"portrait of a woman.\" If you are creating an illustration of a plant, the caption might say \"flower illustration.\" The caption helps",
+            "targets": [
+              "synthetic diagram"
+            ],
+            "target_recall": 0.0,
+            "tokens": 135,
+            "response_ms": 618.9867080029217
+          },
+          {
+            "question": "Which method is in the accuracy table?",
+            "answer": "To determine which method is in the accuracy table, we need to follow these steps:\n\n1. Identify the accuracy table: The accuracy table is typically found in the documentation or user guide of a software or application.\n\n2. Look for the method in the table: In the accuracy table, look for the method that is listed under the \"Method\" or \"Algorithm\" section.\n\n3. Check the method",
+            "targets": [
+              "=example"
+            ],
+            "target_recall": 0.0,
+            "tokens": 137,
+            "response_ms": 574.9175000019022
+          },
+          {
+            "question": "Which papers evaluated a synthetic classifier on Example Set?",
+            "answer": "To answer the question about which papers evaluated a synthetic classifier on Example Set, I'll need to know the specific classifier and the dataset being evaluated. However, I can provide some general information about the process and the types of papers that might have evaluated such a classifier.\n\n1. **Synthetic Classifier Evaluation Papers**: These papers typically evaluate the performance of a synthetic classifier, which is a type of machine learning",
+            "targets": [
+              "synthetic trial 94",
+              "synthetic trial 89"
+            ],
+            "target_recall": 0.0,
+            "tokens": 139,
+            "response_ms": 623.0390419950709
+          }
+        ],
+        "averages": {
+          "target_recall": 0.0,
+          "tokens": 115.5,
+          "response_ms": 454.1212
+        }
+      },
+      "keyword": {
+        "runs": [
+          {
+            "question": "Which dataset was used?",
+            "answer": "The dataset used in the synthetic trial is the Example Set.",
+            "targets": [
+              "example set"
+            ],
+            "target_recall": 1.0,
+            "tokens": 125,
+            "response_ms": 137.31933299756608
+          },
+          {
+            "question": "What was the random seed?",
+            "answer": "The random seed is 27.",
+            "targets": [
+              "27"
+            ],
+            "target_recall": 1.0,
+            "tokens": 122,
+            "response_ms": 80.24049999736482
+          },
+          {
+            "question": "What accuracy was reported?",
+            "answer": "The accuracy reported for the synthetic trial is 89%.",
+            "targets": [
+              "94%",
+              "89%"
+            ],
+            "target_recall": 0.5,
+            "tokens": 135,
+            "response_ms": 128.7654159953259
+          },
+          {
+            "question": "What is the figure caption?",
+            "answer": "The figure caption for the two synthetic diagrams provided is unknown.",
+            "targets": [
+              "synthetic diagram"
+            ],
+            "target_recall": 0.0,
+            "tokens": 96,
+            "response_ms": 119.20079200469888
+          },
+          {
+            "question": "Which method is in the accuracy table?",
+            "answer": "The method in the accuracy table is Method 89.",
+            "targets": [
+              "=example"
+            ],
+            "target_recall": 0.0,
+            "tokens": 138,
+            "response_ms": 135.85741599788423
+          },
+          {
+            "question": "Which papers evaluated a synthetic classifier on Example Set?",
+            "answer": "To answer the question about which papers evaluated a synthetic classifier on Example Set, I'll need to consider the context and the specific information provided. However, based on the information given:\n\n1. **Synthetic Trial 89** - This suggests that the synthetic classifier was evaluated in a specific trial or set.\n2. **Synthetic Trial 94** - This also suggests that the synthetic classifier",
+            "targets": [
+              "synthetic trial 94",
+              "synthetic trial 89"
+            ],
+            "target_recall": 1.0,
+            "tokens": 226,
+            "response_ms": 632.8126249984722
+          }
+        ],
+        "averages": {
+          "target_recall": 0.5833,
+          "tokens": 140.3333,
+          "response_ms": 205.6993
+        }
+      },
+      "vector": {
+        "runs": [
+          {
+            "question": "Which dataset was used?",
+            "answer": "The dataset used in the synthetic trial is the Example Set.",
+            "targets": [
+              "example set"
+            ],
+            "target_recall": 1.0,
+            "tokens": 154,
+            "response_ms": 146.3832079999824
+          },
+          {
+            "question": "What was the random seed?",
+            "answer": "The random seed was 27.",
+            "targets": [
+              "27"
+            ],
+            "target_recall": 1.0,
+            "tokens": 135,
+            "response_ms": 107.52108299997403
+          },
+          {
+            "question": "What accuracy was reported?",
+            "answer": "The accuracy reported for the synthetic trial is 94%.",
+            "targets": [
+              "94%",
+              "89%"
+            ],
+            "target_recall": 0.5,
+            "tokens": 135,
+            "response_ms": 139.43275000326568
+          },
+          {
+            "question": "What is the figure caption?",
+            "answer": "The figure caption for the given synthetic trial diagrams is unknown.",
+            "targets": [
+              "synthetic diagram"
+            ],
+            "target_recall": 0.0,
+            "tokens": 109,
+            "response_ms": 127.95083400117699
+          },
+          {
+            "question": "Which method is in the accuracy table?",
+            "answer": "The method in the accuracy table is Method 89.",
+            "targets": [
+              "=example"
+            ],
+            "target_recall": 0.0,
+            "tokens": 138,
+            "response_ms": 115.06483399766032
+          },
+          {
+            "question": "Which papers evaluated a synthetic classifier on Example Set?",
+            "answer": "To answer the question, I'll need to identify the papers that evaluated a synthetic classifier on the Example Set. Since the synthetic classifier achieved 89% accuracy on Example Set in the first trial, it's likely that the evaluation was conducted by the same authors or a team that evaluated the synthetic classifier.\n\nWithout specific details about the authors or the evaluation process, I can't provide the exact papers evaluated",
+            "targets": [
+              "synthetic trial 94",
+              "synthetic trial 89"
+            ],
+            "target_recall": 0.0,
+            "tokens": 213,
+            "response_ms": 598.1686669985787
+          }
+        ],
+        "averages": {
+          "target_recall": 0.4167,
+          "tokens": 147.3333,
+          "response_ms": 205.7536
+        }
+      },
+      "hybrid": {
+        "runs": [
+          {
+            "question": "Which dataset was used?",
+            "answer": "The dataset used in the synthetic trial is the Example Set.",
+            "targets": [
+              "example set"
+            ],
+            "target_recall": 1.0,
+            "tokens": 154,
+            "response_ms": 123.08937500432134
+          },
+          {
+            "question": "What was the random seed?",
+            "answer": "The random seed was 27.",
+            "targets": [
+              "27"
+            ],
+            "target_recall": 1.0,
+            "tokens": 135,
+            "response_ms": 92.25499999612104
+          },
+          {
+            "question": "What accuracy was reported?",
+            "answer": "The accuracy reported for the synthetic trial is 89%.",
+            "targets": [
+              "94%",
+              "89%"
+            ],
+            "target_recall": 0.5,
+            "tokens": 135,
+            "response_ms": 105.74549999863608
+          },
+          {
+            "question": "What is the figure caption?",
+            "answer": "The figure caption for the given synthetic trial diagrams is unknown.",
+            "targets": [
+              "synthetic diagram"
+            ],
+            "target_recall": 0.0,
+            "tokens": 109,
+            "response_ms": 130.3417910048552
+          },
+          {
+            "question": "Which method is in the accuracy table?",
+            "answer": "The method in the accuracy table is Method 89.",
+            "targets": [
+              "=example"
+            ],
+            "target_recall": 0.0,
+            "tokens": 138,
+            "response_ms": 107.99920800510328
+          },
+          {
+            "question": "Which papers evaluated a synthetic classifier on Example Set?",
+            "answer": "To answer the question, I'll summarize the relevant information from the provided table:\n\n1. **Synthetic Trial 89**:\n   - Achieved 89% accuracy on Example Set.\n   - Used a synthetic classifier.\n\n2. **Synthetic Trial 94**:\n   - Achieved 94% accuracy on Example Set.\n   - Used a synthetic classifier.\n\n3.",
+            "targets": [
+              "synthetic trial 94",
+              "synthetic trial 89"
+            ],
+            "target_recall": 1.0,
+            "tokens": 219,
+            "response_ms": 621.6907909990451
+          }
+        ],
+        "averages": {
+          "target_recall": 0.5833,
+          "tokens": 148.3333,
+          "response_ms": 196.8536
+        }
+      },
+      "hybrid_reranked": {
+        "runs": [
+          {
+            "question": "Which dataset was used?",
+            "answer": "The dataset used in the synthetic trial is the Example Set.",
+            "targets": [
+              "example set"
+            ],
+            "target_recall": 1.0,
+            "tokens": 138,
+            "response_ms": 288.5540839966992
+          },
+          {
+            "question": "What was the random seed?",
+            "answer": "The random seed was 27.",
+            "targets": [
+              "27"
+            ],
+            "target_recall": 1.0,
+            "tokens": 135,
+            "response_ms": 100.88120799861383
+          },
+          {
+            "question": "What accuracy was reported?",
+            "answer": "The accuracy reported for the synthetic classifier on the Example Set is 94%.",
+            "targets": [
+              "94%",
+              "89%"
+            ],
+            "target_recall": 0.5,
+            "tokens": 152,
+            "response_ms": 181.01804099479457
+          },
+          {
+            "question": "What is the figure caption?",
+            "answer": "The figure caption for the synthetic trial is unknown.",
+            "targets": [
+              "synthetic diagram"
+            ],
+            "target_recall": 0.0,
+            "tokens": 110,
+            "response_ms": 123.43566699403803
+          },
+          {
+            "question": "Which method is in the accuracy table?",
+            "answer": "The method in the accuracy table is Method 94.",
+            "targets": [
+              "=example"
+            ],
+            "target_recall": 0.0,
+            "tokens": 138,
+            "response_ms": 148.96450000101467
+          },
+          {
+            "question": "Which papers evaluated a synthetic classifier on Example Set?",
+            "answer": "To answer the question, I'll summarize the relevant information from the provided table:\n\n1. **Synthetic Trial 89**:\n   - Achieved 89% accuracy on Example Set.\n   - Used a synthetic classifier.\n\n2. **Synthetic Trial 94**:\n   - Achieved 94% accuracy on Example Set.\n   - Used a synthetic classifier.\n\n3.",
+            "targets": [
+              "synthetic trial 94",
+              "synthetic trial 89"
+            ],
+            "target_recall": 1.0,
+            "tokens": 219,
+            "response_ms": 645.2174590012407
+          }
+        ],
+        "averages": {
+          "target_recall": 0.5833,
+          "tokens": 148.6667,
+          "response_ms": 248.0118
+        }
+      },
+      "graph": {
+        "runs": [
+          {
+            "question": "Which dataset was used?",
+            "answer": "The dataset used in the synthetic trial is the Example Set.",
+            "targets": [
+              "example set"
+            ],
+            "target_recall": 1.0,
+            "tokens": 154,
+            "response_ms": 188.70237500504822
+          },
+          {
+            "question": "What was the random seed?",
+            "answer": "The random seed was 27.",
+            "targets": [
+              "27"
+            ],
+            "target_recall": 1.0,
+            "tokens": 151,
+            "response_ms": 222.942333004158
+          },
+          {
+            "question": "What accuracy was reported?",
+            "answer": "The accuracy reported for the synthetic classifier on the Example Set is 89%.",
+            "targets": [
+              "94%",
+              "89%"
+            ],
+            "target_recall": 0.5,
+            "tokens": 146,
+            "response_ms": 215.0288330017775
+          },
+          {
+            "question": "What is the figure caption?",
+            "answer": "The figure caption for the given synthetic trial diagrams is unknown.",
+            "targets": [
+              "synthetic diagram"
+            ],
+            "target_recall": 0.0,
+            "tokens": 109,
+            "response_ms": 124.75454200212145
+          },
+          {
+            "question": "Which method is in the accuracy table?",
+            "answer": "The method in the accuracy table is Synthetic Trial 89.",
+            "targets": [
+              "=example"
+            ],
+            "target_recall": 0.0,
+            "tokens": 146,
+            "response_ms": 129.29545799910323
+          },
+          {
+            "question": "Which papers evaluated a synthetic classifier on Example Set?",
+            "answer": "To answer the question about which papers evaluated a synthetic classifier on Example Set, I'll need to consider the context and the specific information provided. However, based on the information given, I can infer that the synthetic classifier was evaluated in a synthetic trial, which typically involves evaluating a classifier on a synthetic dataset. The dataset used is called Example Set, and the results are presented in Table 1.\n\nGiven",
+            "targets": [
+              "synthetic trial 94",
+              "synthetic trial 89"
+            ],
+            "target_recall": 0.0,
+            "tokens": 220,
+            "response_ms": 627.6197919988423
+          }
+        ],
+        "averages": {
+          "target_recall": 0.4167,
+          "tokens": 154.3333,
+          "response_ms": 251.3906
+        }
+      },
+      "automatic": {
+        "runs": [
+          {
+            "question": "Which dataset was used?",
+            "answer": "The dataset used in the synthetic trial is the Example Set.",
+            "targets": [
+              "example set"
+            ],
+            "target_recall": 1.0,
+            "tokens": 154,
+            "response_ms": 113.99108300625113
+          },
+          {
+            "question": "What was the random seed?",
+            "answer": "The random seed was 27.",
+            "targets": [
+              "27"
+            ],
+            "target_recall": 1.0,
+            "tokens": 135,
+            "response_ms": 101.22562500300351
+          },
+          {
+            "question": "What accuracy was reported?",
+            "answer": "The accuracy reported for the synthetic trial is 89%.",
+            "targets": [
+              "94%",
+              "89%"
+            ],
+            "target_recall": 0.5,
+            "tokens": 135,
+            "response_ms": 116.88629100397695
+          },
+          {
+            "question": "What is the figure caption?",
+            "answer": "The figure caption for the given synthetic trial diagrams is unknown.",
+            "targets": [
+              "synthetic diagram"
+            ],
+            "target_recall": 0.0,
+            "tokens": 109,
+            "response_ms": 104.2949580042134
+          },
+          {
+            "question": "Which method is in the accuracy table?",
+            "answer": "The method in the accuracy table is Method 89.",
+            "targets": [
+              "=example"
+            ],
+            "target_recall": 0.0,
+            "tokens": 138,
+            "response_ms": 117.57070799900684
+          },
+          {
+            "question": "Which papers evaluated a synthetic classifier on Example Set?",
+            "answer": "To answer the question about which papers evaluated a synthetic classifier on Example Set, I'll need to consider the context and the specific information provided. However, based on the information given, I can infer that the synthetic classifier was evaluated in a synthetic trial, which typically involves evaluating a classifier on a specific dataset. Since the dataset is called \"Example Set,\" it's likely that the synthetic classifier was evaluated in",
+            "targets": [
+              "synthetic trial 94",
+              "synthetic trial 89"
+            ],
+            "target_recall": 0.0,
+            "tokens": 220,
+            "response_ms": 599.1608749938594
+          }
+        ],
+        "averages": {
+          "target_recall": 0.4167,
+          "tokens": 148.5,
+          "response_ms": 192.1883
+        }
+      }
+    }
+  },
+  "graph_ready": true,
+  "reranker": "cross-encoder/ms-marco-MiniLM-L-6-v2"
+}

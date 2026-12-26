@@ -1,0 +1,14 @@
+{
+  "workflow_id": "989e056c-604d-4b96-b797-5ca5192bdb8b",
+  "scope": "Internal consistency of the synthetic export only. Source truth and independent validity were not assessed.",
+  "events": 317,
+  "matched_tool_calls": 74,
+  "verified_review_digests": 5,
+  "distinct_runs": 11,
+  "recorded_successful_run_cpu_seconds": 8.567701,
+  "validation_gain": 0.0,
+  "final_exploratory_accuracy": 1.0,
+  "matched_hypothesis_references": 6,
+  "referenced_papers": 2,
+  "paired_gain": 0.0
+}

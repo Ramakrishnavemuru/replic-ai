@@ -1,0 +1,16 @@
+[
+  "README.md",
+  "experiment_config.json",
+  "experiment.py",
+  "dependency_manifest.json",
+  "dataset_manifest.json",
+  "split_manifest.json",
+  "execution_manifest.json",
+  "source_references.json",
+  "verification_report.pdf",
+  "verification_report.json",
+  "resource_usage.json",
+  "metrics.json",
+  "execution.log",
+  "checksums.sha256"
+]

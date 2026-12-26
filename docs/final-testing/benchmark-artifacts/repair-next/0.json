@@ -1,0 +1,426 @@
+{
+  "id": "cae30dd4-e33d-4ced-bd18-e3511cde3670",
+  "name": "Research \u00b7 repair 1",
+  "workspace_id": 2,
+  "claim_id": "8aad33fb-3b12-45cc-883c-dd81af202792",
+  "automation": {
+    "workflow_id": "10c9ad17-befd-4ea4-9071-a2e4834f4f30",
+    "operation": "repair 1",
+    "role": "repair"
+  },
+  "algorithm": "knn",
+  "paper": "Synthetic classification QA",
+  "dataset": "QA imbalanced",
+  "dataset_version": 1,
+  "version": 1,
+  "status": "awaiting_approval",
+  "created_at": "2026-12-22T09:20:30.230390+00:00",
+  "config": {
+    "features": [
+      "x",
+      "z"
+    ],
+    "split_configuration": {
+      "strategy": "stratified",
+      "test_size": 0.2,
+      "validation_size": 0.15,
+      "folds": 5,
+      "random_seed": 42,
+      "group_column": null,
+      "time_column": null
+    },
+    "algorithm": "knn",
+    "hyperparameters": {
+      "n_neighbors": 5
+    },
+    "preprocessing": {
+      "missing_values": "median",
+      "scaling": "standard",
+      "encoding": "one_hot",
+      "categorical": [],
+      "numeric": [
+        "x",
+        "z"
+      ],
+      "balance": "under",
+      "outliers": "none",
+      "remove_constants": false,
+      "pca": null
+    },
+    "evaluation_metrics": [
+      "accuracy",
+      "balanced_accuracy"
+    ],
+    "verification_tolerance": {
+      "accuracy": 0.02,
+      "balanced_accuracy": 0.02
+    },
+    "assumptions": [],
+    "methodology_deviations": [
+      "Algorithm differs or is not reported. Treat as an approximation.",
+      "Dataset differs or is derived.",
+      "KNN neighborhood changed after failed training. New experimental configuration."
+    ],
+    "positive_label": null,
+    "experiment_id": "cae30dd4-e33d-4ced-bd18-e3511cde3670",
+    "version": 1,
+    "workspace_id": 2,
+    "paper_id": 3,
+    "paper_title": "Synthetic classification QA",
+    "paper_sha256": "85e71da7612bebc3d869d3b2ce926ea2b7a992707d0e9ac3cb62f8e3b61a35ca",
+    "claim_id": "8aad33fb-3b12-45cc-883c-dd81af202792",
+    "objective": "Results\nThe synthetic classifier achieved 94% accuracy on Example Set.",
+    "dataset_id": "6a29f6e4-1ecd-4efa-9b12-57f2a42f15e1",
+    "dataset_version": 1,
+    "dataset": {
+      "id": "6a29f6e4-1ecd-4efa-9b12-57f2a42f15e1",
+      "workspace_id": 2,
+      "owner_id": 1,
+      "name": "QA imbalanced",
+      "description": "",
+      "archived": false,
+      "version": 1,
+      "version_id": "adbf2d14-8c85-4313-ad21-28b2f7932be8",
+      "paper_id": null,
+      "claim_id": null,
+      "created_at": "2026-12-22T09:19:01.231002+00:00",
+      "status": "analyzed",
+      "sha256": "725452978d71a4c6a88c4b1f90747b9bf60e3e1682f1897b84d61ab3b00b4788",
+      "filename": "control.csv",
+      "format": "csv",
+      "bytes": 298,
+      "table_hash": "55d01af6ee5b6fef236271be3f54df882411343931dd4c90377cd87dfe1e11bd",
+      "source": {
+        "provider": "upload",
+        "version": "",
+        "license": ""
+      },
+      "task_type": "classification",
+      "target_column": "y",
+      "rows": 40,
+      "features": 2,
+      "warnings": 0
+    },
+    "task_type": "classification",
+    "target_column": "y",
+    "baseline": "logistic_regression",
+    "quality_hash": "2d998e9347ebc0328e7a9c7a1a9894b77740595e92dd31a16039eb4057faaf61",
+    "split_id": "e1e93c94-7e03-40a2-8144-59d103aa3a5d",
+    "split_hash": "67ef72c8b04fc46f794392b490bf1870cb94f30ed242fe810110c6e40db2e17a",
+    "leakage": [],
+    "origins": {
+      "features": "user specified",
+      "split_configuration.strategy": "user specified",
+      "split_configuration.test_size": "user specified",
+      "split_configuration.validation_size": "user specified",
+      "split_configuration.folds": "user specified",
+      "split_configuration.random_seed": "user specified",
+      "split_configuration.group_column": "user specified",
+      "split_configuration.time_column": "user specified",
+      "algorithm": "user specified",
+      "hyperparameters.n_neighbors": "user specified",
+      "preprocessing.missing_values": "user specified",
+      "preprocessing.scaling": "user specified",
+      "preprocessing.encoding": "user specified",
+      "preprocessing.categorical": "user specified",
+      "preprocessing.numeric": "user specified",
+      "preprocessing.balance": "user specified",
+      "preprocessing.outliers": "user specified",
+      "preprocessing.remove_constants": "user specified",
+      "preprocessing.pca": "user specified",
+      "evaluation_metrics": "user specified",
+      "verification_tolerance.accuracy": "user specified",
+      "verification_tolerance.balanced_accuracy": "user specified",
+      "assumptions": "user specified",
+      "methodology_deviations": "user specified",
+      "positive_label": "user specified",
+      "task_type": "user specified",
+      "target_column": "user specified",
+      "dataset_id": "user specified",
+      "objective": "reported",
+      "published_results": "reported",
+      "dependencies": "proposed assumption",
+      "resources": "proposed assumption",
+      "baseline": "proposed assumption"
+    },
+    "published_results": [
+      {
+        "id": "8aad33fb-3b12-45cc-883c-dd81af202792",
+        "version": 1,
+        "review": "pending",
+        "reported": {
+          "claim_text": "Results\nThe synthetic classifier achieved 94% accuracy on Example Set.",
+          "claim_type": "performance",
+          "algorithm": "synthetic classifier",
+          "dataset": "Example Set",
+          "metric": "accuracy",
+          "reported_value": 94.0,
+          "unit": "percent",
+          "experimental_settings": {},
+          "testable": true,
+          "missing_information": [
+            "Dataset source",
+            "Dataset version",
+            "Algorithm details",
+            "Preprocessing",
+            "Train and test split",
+            "Code or implementation",
+            "Computational requirements"
+          ],
+          "basis": "reported"
+        },
+        "evidence": [
+          {
+            "page_number": 2,
+            "section": "Results",
+            "evidence_text": "Results\nThe synthetic classifier achieved 94% accuracy on Example Set."
+          }
+        ]
+      }
+    ],
+    "sources": {
+      "retrieved": [
+        {
+          "chunk_id": "5389a1f5-ea29-5113-9a10-a43318ee7971",
+          "paper_id": 3,
+          "paper_title": "Synthetic classification QA",
+          "page_number": 2,
+          "section": "Results",
+          "evidence_text": "Results The synthetic classifier achieved 94% accuracy on Example Set.",
+          "content_type": "scientific_claim",
+          "source_version": 1,
+          "source_element_ids": [
+            "8aad33fb-3b12-45cc-883c-dd81af202792",
+            57
+          ],
+          "claim_id": "8aad33fb-3b12-45cc-883c-dd81af202792",
+          "review": "pending",
+          "relationships": []
+        },
+        {
+          "chunk_id": "525a597f-fa5a-5986-bdfb-39b388b0551f",
+          "paper_id": 3,
+          "paper_title": "Synthetic classification QA",
+          "page_number": 2,
+          "section": "Table",
+          "evidence_text": "Table 1. Results Method = =Example | Accuracy = 94%",
+          "content_type": "table",
+          "source_version": 1,
+          "source_element_ids": [
+            5
+          ],
+          "columns": [
+            "Method",
+            "Accuracy"
+          ],
+          "row": [
+            "=Example",
+            "94%"
+          ],
+          "row_index": 0,
+          "relationships": []
+        },
+        {
+          "chunk_id": "d45bdee2-b962-5e56-854b-518ab5bf1f1b",
+          "paper_id": 3,
+          "paper_title": "Synthetic classification QA",
+          "page_number": 2,
+          "section": "Methodology",
+          "evidence_text": "Method Accuracy =Example 94% Figure 1. Synthetic diagram",
+          "content_type": "methodology",
+          "source_version": 1,
+          "source_element_ids": [
+            81,
+            82,
+            83
+          ],
+          "relationships": []
+        },
+        {
+          "chunk_id": "ee10d44f-df64-54d3-8074-0ccf0698ed1a",
+          "paper_id": 3,
+          "paper_title": "Synthetic classification QA",
+          "page_number": 1,
+          "section": "Experimental Setup",
+          "evidence_text": "2. Experimental Setup Dataset name: Example Set Random seed: 27 Batch size: 8",
+          "content_type": "methodology",
+          "source_version": 1,
+          "source_element_ids": [
+            78
+          ],
+          "relationships": []
+        },
+        {
+          "chunk_id": "d47ee1cd-8781-5183-aae6-ee4c06c19df1",
+          "paper_id": 3,
+          "paper_title": "Synthetic classification QA",
+          "page_number": 1,
+          "section": null,
+          "evidence_text": "Synthetic classification QA",
+          "content_type": "text",
+          "source_version": 1,
+          "source_element_ids": [
+            75
+          ],
+          "relationships": []
+        }
+      ],
+      "facts": {
+        "dataset": [
+          {
+            "value": "Example Set",
+            "page": 1,
+            "chunk_id": "ee10d44f-df64-54d3-8074-0ccf0698ed1a"
+          },
+          {
+            "value": "Example Set",
+            "page": 2,
+            "chunk_id": "5389a1f5-ea29-5113-9a10-a43318ee7971"
+          }
+        ],
+        "random_seed": [
+          {
+            "value": "27",
+            "page": 1,
+            "chunk_id": "ee10d44f-df64-54d3-8074-0ccf0698ed1a"
+          }
+        ],
+        "batch_size": [
+          {
+            "value": "8",
+            "page": 1,
+            "chunk_id": "ee10d44f-df64-54d3-8074-0ccf0698ed1a"
+          }
+        ],
+        "metric": [
+          {
+            "value": "accuracy",
+            "page": 2,
+            "chunk_id": "af454f48-9a23-5fb6-8235-c5faeafbb50b"
+          },
+          {
+            "value": "Accuracy",
+            "page": 2,
+            "chunk_id": "525a597f-fa5a-5986-bdfb-39b388b0551f"
+          },
+          {
+            "value": "accuracy",
+            "page": 2,
+            "chunk_id": "5389a1f5-ea29-5113-9a10-a43318ee7971"
+          }
+        ],
+        "measurement": [
+          {
+            "value": "94% accuracy",
+            "page": 2,
+            "chunk_id": "af454f48-9a23-5fb6-8235-c5faeafbb50b"
+          },
+          {
+            "value": "Accuracy = 94%",
+            "page": 2,
+            "chunk_id": "525a597f-fa5a-5986-bdfb-39b388b0551f"
+          },
+          {
+            "value": "94% accuracy",
+            "page": 2,
+            "chunk_id": "5389a1f5-ea29-5113-9a10-a43318ee7971"
+          }
+        ],
+        "algorithm": [
+          {
+            "value": "=Example",
+            "page": 2,
+            "chunk_id": "525a597f-fa5a-5986-bdfb-39b388b0551f"
+          },
+          {
+            "value": "synthetic classifier",
+            "page": 2,
+            "chunk_id": "5389a1f5-ea29-5113-9a10-a43318ee7971"
+          }
+        ]
+      },
+      "graph": [
+        {
+          "subject": "=Example",
+          "relation": "EVALUATED_USING",
+          "object": "accuracy",
+          "basis": "inferred",
+          "chunk_id": "525a597f-fa5a-5986-bdfb-39b388b0551f"
+        },
+        {
+          "subject": "Accuracy = 94%",
+          "relation": "ASSOCIATED_WITH",
+          "object": "=Example",
+          "basis": "inferred",
+          "chunk_id": "525a597f-fa5a-5986-bdfb-39b388b0551f"
+        },
+        {
+          "subject": "Results The synthetic classifier achieved 94% accuracy on Example Set.",
+          "relation": "CONCERNS",
+          "object": "Example Set",
+          "basis": "inferred",
+          "chunk_id": "5389a1f5-ea29-5113-9a10-a43318ee7971"
+        },
+        {
+          "subject": "synthetic classifier",
+          "relation": "EVALUATED_USING",
+          "object": "accuracy",
+          "basis": "inferred",
+          "chunk_id": "5389a1f5-ea29-5113-9a10-a43318ee7971"
+        },
+        {
+          "subject": "94% accuracy",
+          "relation": "ASSOCIATED_WITH",
+          "object": "synthetic classifier",
+          "basis": "inferred",
+          "chunk_id": "5389a1f5-ea29-5113-9a10-a43318ee7971"
+        }
+      ],
+      "requirements": "",
+      "ai": null
+    },
+    "resources": {
+      "image_id": "58664acb780406952b52c2dd9ad0ec4f72df7e35135dce0d99e16cd5ef8ad8c7",
+      "timeout": 90,
+      "memory_mb": 768,
+      "cpus": 1,
+      "pids": 64,
+      "output_bytes": 8388608,
+      "network": "none",
+      "uid": 65534,
+      "extended": false
+    },
+    "dependencies": {
+      "numpy": "2.2.6",
+      "scipy": "1.13.1",
+      "pandas": "2.3.3",
+      "scikit-learn": "1.5.2"
+    },
+    "limitations": [
+      "Floating point libraries, CPU and thread scheduling can affect repeatability.",
+      "Classification reports pool held-out predictions. Scalar metrics use the unweighted fold mean."
+    ],
+    "automation": {
+      "workflow_id": "10c9ad17-befd-4ea4-9071-a2e4834f4f30",
+      "operation": "repair 1",
+      "role": "repair"
+    }
+  },
+  "fingerprint": "283451f96c4b52e3655e8f8993ff33e89a45a0bad507cb3f3a3f33b46b265335",
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "checks": [
+      "Pydantic settings",
+      "split integrity",
+      "AST",
+      "imports",
+      "template",
+      "Ruff"
+    ],
+    "code_hash": "bc689ab6ffbc1e33c9151ad059b9eefcd1d264d250a80320cf11434cbfe7767c",
+    "template_version": 1
+  },
+  "code": "# Reviewed configuration SHA-256 256b31c3f5ac3f1bf6a93d15addde56b8c8951363ae8bd55bc10e66f5b626ffc\n\"\"\"ReplicAI trusted template v1. Inputs and split IDs are fixed before approval.\"\"\"\n\nimport json\nimport platform\nimport resource\nimport sys\nimport time\nfrom importlib.metadata import version\nfrom pathlib import Path\nimport numpy as np\nimport pandas as pd\nfrom sklearn import metrics as m, cluster, ensemble, tree, svm, linear_model, neighbors, naive_bayes\nfrom sklearn.compose import ColumnTransformer\nfrom sklearn.decomposition import PCA\nfrom sklearn.feature_selection import VarianceThreshold\nfrom sklearn.impute import SimpleImputer\nfrom sklearn.pipeline import Pipeline\nfrom sklearn.preprocessing import (\n    StandardScaler,\n    MinMaxScaler,\n    RobustScaler,\n    OneHotEncoder,\n    OrdinalEncoder,\n)\nfrom sklearn.base import BaseEstimator, TransformerMixin\n\nstart = time.perf_counter()\nconfig = json.loads(Path(\"/work/config.json\").read_bytes())\ndata = pd.DataFrame(**json.loads(Path(\"/work/table.json\").read_bytes()))\nfolds = json.loads(Path(\"/work/indices.json\").read_bytes())\ntask = config[\"task_type\"]\nclassification = task == \"classification\"\nclustering = task == \"clustering\"\nalgorithm = config[\"algorithm\"]\nseed = config[\"split_configuration\"][\"random_seed\"]\nnp.random.seed(seed)\nprep = config[\"preprocessing\"]\nparams = config[\"hyperparameters\"].copy()\ntarget = config[\"target_column\"]\nX = data[config[\"features\"]].copy()\nfor key in prep[\"categorical\"]:\n    X[key] = X[key].map(lambda x: str(x) if pd.notna(x) else np.nan)\nclasses = []\nif target:\n    if classification or clustering:\n        values = data[target].astype(str)\n        classes = sorted(values.unique())\n        positive = config.get(\"positive_label\")\n        if positive:\n            classes = sorted(classes, key=lambda x: x == positive)\n        y = pd.Categorical(values, categories=classes).codes.astype(int)\n    else:\n        y = data[target].to_numpy(float)\nelse:\n    y = None\n\n\nclass Clip(TransformerMixin, BaseEstimator):\n    def fit(self, x, y=None):\n        lo, hi = np.percentile(x, [25, 75], axis=0)\n        self.limits = (lo - 1.5 * (hi - lo), hi + 1.5 * (hi - lo))\n        return self\n\n    def transform(self, x):\n        return np.clip(x, *self.limits)\n\n\ndef pipeline():\n    scaler = dict(\n        standard=StandardScaler(), minmax=MinMaxScaler(), robust=RobustScaler(), none=\"passthrough\"\n    )\n    numeric = Pipeline(\n        [\n            (\"fill\", SimpleImputer(strategy=prep[\"missing_values\"], keep_empty_features=True)),\n            (\"clip\", Clip() if prep[\"outliers\"] == \"clip_iqr\" else \"passthrough\"),\n            (\"scale\", scaler[prep[\"scaling\"]]),\n        ]\n    )\n    enc = (\n        OneHotEncoder(handle_unknown=\"ignore\", sparse_output=False)\n        if prep[\"encoding\"] == \"one_hot\"\n        else OrdinalEncoder(handle_unknown=\"use_encoded_value\", unknown_value=-1)\n    )\n    categorical = Pipeline(\n        [\n            (\n                \"fill\",\n                SimpleImputer(\n                    strategy=\"most_frequent\"\n                    if prep[\"missing_values\"] != \"constant\"\n                    else \"constant\",\n                    keep_empty_features=True,\n                ),\n            ),\n            (\"encode\", enc),\n        ]\n    )\n    steps = [\n        (\n            \"columns\",\n            ColumnTransformer(\n                [(\"num\", numeric, prep[\"numeric\"]), (\"cat\", categorical, prep[\"categorical\"])]\n            ),\n        )\n    ]\n    if prep[\"remove_constants\"]:\n        steps.append((\"variance\", VarianceThreshold()))\n    if prep[\"pca\"]:\n        steps.append((\"pca\", PCA(n_components=prep[\"pca\"], random_state=seed)))\n    return Pipeline(steps)\n\n\ndef estimator():\n    models = dict(\n        logistic_regression=linear_model.LogisticRegression,\n        decision_tree=tree.DecisionTreeClassifier,\n        random_forest=ensemble.RandomForestClassifier,\n        svm=svm.SVC,\n        knn=neighbors.KNeighborsClassifier,\n        gaussian_nb=naive_bayes.GaussianNB,\n        gradient_boosting=ensemble.GradientBoostingClassifier,\n        linear_regression=linear_model.LinearRegression,\n        ridge=linear_model.Ridge,\n        lasso=linear_model.Lasso,\n        decision_tree_regressor=tree.DecisionTreeRegressor,\n        random_forest_regressor=ensemble.RandomForestRegressor,\n        svr=svm.SVR,\n        gradient_boosting_regressor=ensemble.GradientBoostingRegressor,\n        kmeans=cluster.KMeans,\n        dbscan=cluster.DBSCAN,\n        agglomerative=cluster.AgglomerativeClustering,\n    )\n    if algorithm == \"xgboost\":\n        from xgboost import XGBClassifier\n\n        models[algorithm] = XGBClassifier\n    settings = params.copy()\n    if algorithm == \"svm\":\n        settings[\"probability\"] = True\n    if prep[\"balance\"] == \"class_weight\":\n        settings[\"class_weight\"] = \"balanced\"\n    model = models[algorithm](**settings)\n    if \"random_state\" in model.get_params():\n        model.set_params(random_state=seed)\n    return model\n\n\ndef sample(a, b):\n    if prep[\"balance\"] not in (\"over\", \"under\"):\n        return a, b\n    rng = np.random.default_rng(seed)\n    bins = [np.flatnonzero(b == k) for k in np.unique(b)]\n    count = (max if prep[\"balance\"] == \"over\" else min)(map(len, bins))\n    if count * len(bins) * a.shape[1] > 8000000:\n        raise ValueError(\"Resampling exceeds design limit\")\n    indices = np.concatenate([rng.choice(i, count, replace=len(i) < count) for i in bins])\n    rng.shuffle(indices)\n    return a[indices], b[indices]\n\n\nhistory = []\n\n\ndef neural(a, b, v, w):\n    import torch\n    from torch import nn\n\n    torch.set_num_threads(1)\n    torch.manual_seed(seed)\n    layers = []\n    size = a.shape[1]\n    for _ in range(params[\"layers\"]):\n        layers.extend(\n            [\n                nn.Linear(size, params[\"hidden\"]),\n                nn.Tanh() if params[\"activation\"] == \"tanh\" else nn.ReLU(),\n            ]\n        )\n        size = params[\"hidden\"]\n    net = nn.Sequential(*layers, nn.Linear(size, len(classes) if classification else 1))\n    opt = (torch.optim.Adam if params[\"optimizer\"] == \"adam\" else torch.optim.SGD)(\n        net.parameters(), lr=params[\"learning_rate\"]\n    )\n    loss = nn.CrossEntropyLoss() if classification else nn.MSELoss()\n\n    def labels(z):\n        return torch.tensor(z, dtype=torch.long) if classification else torch.Tensor(z).view(-1, 1)\n\n    a, b, v, w = torch.Tensor(a), labels(b), torch.Tensor(v), labels(w)\n    best = float(\"inf\")\n    for epoch in range(params[\"epochs\"]):\n        since = time.perf_counter()\n        for idx in torch.randperm(len(a)).split(params[\"batch_size\"]):\n            opt.zero_grad()\n            error = loss(net(a[idx]), b[idx])\n            error.backward()\n            opt.step()\n        with torch.no_grad():\n            train, valid = net(a), net(v)\n            score = loss(valid, w).item()\n            info = dict(\n                epoch=epoch + 1,\n                train_loss=loss(train, b).item(),\n                validation_loss=score,\n                seconds=time.perf_counter() - since,\n            )\n            if classification:\n                info.update(\n                    train_accuracy=(train.argmax(1) == b).float().mean().item(),\n                    validation_accuracy=(valid.argmax(1) == w).float().mean().item(),\n                )\n            history.append(info)\n            if score < best:\n                best = score\n                saved = {k: x.clone() for k, x in net.state_dict().items()}\n                at = epoch\n            elif epoch - at >= params[\"patience\"]:\n                break\n    net.load_state_dict(saved)\n    net.train(False)\n    return net\n\n\ndef score(name, b, p, probs, x):\n    if classification:\n        if name == \"accuracy\":\n            return m.accuracy_score(b, p)\n        if name == \"balanced_accuracy\":\n            return m.balanced_accuracy_score(b, p)\n        if name == \"log_loss\":\n            return m.log_loss(b, probs, labels=np.arange(len(classes)))\n        if name in (\"roc_auc\", \"pr_auc\"):\n            if len(np.unique(b)) != len(classes):\n                return None\n            if len(classes) == 2:\n                return (m.roc_auc_score if name == \"roc_auc\" else m.average_precision_score)(\n                    b, probs[:, 1]\n                )\n            if name == \"roc_auc\":\n                return m.roc_auc_score(b, probs, multi_class=\"ovr\", average=\"macro\")\n            return m.average_precision_score(np.eye(len(classes))[b], probs, average=\"macro\")\n        method, _, avg = name.partition(\"_\")\n        if not avg and len(classes) != 2:\n            return None\n        return dict(f1=m.f1_score, precision=m.precision_score, recall=m.recall_score)[method](\n            b, p, average=avg or \"binary\", zero_division=0\n        )\n    if clustering:\n        if name == \"adjusted_rand\":\n            return m.adjusted_rand_score(b, p) if b is not None else None\n        if not 1 < len(set(p)) < len(p):\n            return None\n        return dict(\n            silhouette=m.silhouette_score,\n            davies_bouldin=m.davies_bouldin_score,\n            calinski_harabasz=m.calinski_harabasz_score,\n        )[name](x, p)\n    if name == \"r2\":\n        if len(b) < 2 or np.ptp(b) == 0:\n            return None\n        return m.r2_score(b, p, force_finite=False)\n    return dict(\n        mae=m.mean_absolute_error,\n        mse=m.mean_squared_error,\n        rmse=m.root_mean_squared_error,\n        median_absolute_error=m.median_absolute_error,\n    )[name](b, p)\n\n\nscores = {name: [] for name in config[\"evaluation_metrics\"]}\npredictions = []\ndiagnostics = []\ntraining = inference = 0.0\nfor i, fold in enumerate(folds):\n    print(\"Fitting training partition\", i + 1, file=sys.stderr, flush=True)\n    train, val, test = [np.array(fold[k], dtype=int) for k in [\"train\", \"validation\", \"test\"]]\n    tick = time.perf_counter()\n    transform = pipeline()\n    a = transform.fit_transform(X.iloc[train])\n    diagnostic = dict(train_count=len(train), encoded_width=a.shape[1])\n    if prep[\"numeric\"]:\n        transformer = transform.named_steps[\"columns\"].named_transformers_[\"num\"]\n        diagnostic[\"training_fill\"] = transformer.named_steps[\"fill\"].statistics_.tolist()\n    diagnostics.append(diagnostic)\n    if clustering:\n        test = train\n        x = a\n        p = estimator().fit_predict(a)\n    else:\n        a, labels = sample(a, y[train])\n        if algorithm == \"ann\":\n            model = neural(a, labels, transform.transform(X.iloc[val]), y[val])\n        else:\n            model = estimator().fit(a, labels)\n    training += time.perf_counter() - tick\n    tick = time.perf_counter()\n    probs = None\n    if not clustering:\n        x = transform.transform(X.iloc[test])\n        if algorithm == \"ann\":\n            import torch\n\n            with torch.no_grad():\n                out = model(torch.Tensor(x))\n                if classification:\n                    probs = torch.softmax(out, 1).numpy()\n                p = out.argmax(1).numpy() if classification else out.numpy().ravel()\n        else:\n            p = model.predict(x)\n            if classification:\n                probs = model.predict_proba(x)\n    inference += time.perf_counter() - tick\n    b = y[test] if target else None\n    for name in scores:\n        try:\n            value = score(name, b, p, probs, x)\n            scores[name].append(float(value) if value is not None and np.isfinite(value) else None)\n        except (ValueError, ZeroDivisionError):\n            scores[name].append(None)\n    for j, key in enumerate(test):\n        predictions.append(\n            [\n                i,\n                int(key),\n                b[j].item() if target else None,\n                p[j].item(),\n                float(probs[j, 1]) if classification and len(classes) == 2 else None,\n            ]\n        )\n    print(\"Evaluated partition\", i + 1, file=sys.stderr, flush=True)\n\nresult = {\n    \"predictions\": predictions,\n    \"classes\": classes,\n    \"folds\": scores,\n    \"diagnostics\": diagnostics,\n    \"history\": history,\n}\nif classification:\n    b, p = map(np.array, zip(*[(r[2], r[3]) for r in predictions]))\n    labels = np.arange(len(classes))\n    result[\"confusion\"] = m.confusion_matrix(b, p, labels=labels).tolist()\n    result[\"report\"] = m.classification_report(\n        b, p, labels=labels, output_dict=True, zero_division=0\n    )\n    if len(classes) == len(set(b)) == 2:\n        probability = [r[-1] for r in predictions]\n        fpr, tpr, _ = m.roc_curve(b, probability)\n        precision, recall, _ = m.precision_recall_curve(b, probability)\n        result[\"roc\"] = list(zip(fpr, tpr))\n        result[\"pr\"] = list(zip(recall, precision))\nusage = resource.getrusage(resource.RUSAGE_SELF)\nresult[\"resources\"] = dict(\n    training_seconds=training,\n    inference_seconds=inference,\n    seconds=time.perf_counter() - start,\n    cpu_seconds=usage.ru_utime + usage.ru_stime,\n    peak_kib=usage.ru_maxrss,\n)\nresult[\"environment\"] = dict(\n    python=platform.python_version(),\n    machine=platform.machine(),\n    versions={dep: version(dep) for dep in config[\"dependencies\"]},\n)\noutput = Path(\"/output/result.json\")\noutput.write_text(json.dumps(result, allow_nan=False, separators=(\",\", \":\")))\nsys.stdout.buffer.write(output.read_bytes())\n",
+  "decisions": []
+}

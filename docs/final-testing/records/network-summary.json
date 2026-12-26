@@ -1,0 +1,145 @@
+{
+  "network-accounts2": {
+    "events": 52,
+    "errors": []
+  },
+  "network-data": {
+    "events": 61,
+    "errors": [
+      [
+        "POST",
+        "/api/v1/workspaces/1/papers/upload",
+        409
+      ]
+    ]
+  },
+  "network-entry": {
+    "events": 55,
+    "errors": [
+      [
+        "POST",
+        "/api/v1/auth/register",
+        409
+      ],
+      [
+        "POST",
+        "/api/v1/auth/login",
+        401
+      ]
+    ]
+  },
+  "network-extra": {
+    "events": 43,
+    "errors": [
+      [
+        "POST",
+        "/api/v1/workspaces/2/papers/upload",
+        422
+      ]
+    ]
+  },
+  "network-follow": {
+    "events": 85,
+    "errors": []
+  },
+  "network-ingest": {
+    "events": 98,
+    "errors": [
+      [
+        "POST",
+        "/api/v1/auth/register",
+        409
+      ],
+      [
+        "POST",
+        "/api/v1/auth/login",
+        401
+      ],
+      [
+        "POST",
+        "/api/v1/workspaces/1/papers/upload",
+        409
+      ]
+    ]
+  },
+  "network-isolation": {
+    "events": 9,
+    "errors": []
+  },
+  "network-panel": {
+    "events": 41,
+    "errors": [
+      [
+        "GET",
+        "/api/v1/papers/1/preview/1",
+        404
+      ],
+      [
+        "GET",
+        "/api/v1/papers/1/preview/1",
+        404
+      ],
+      [
+        "GET",
+        "/api/v1/papers/1/preview/2",
+        404
+      ],
+      [
+        "GET",
+        "/api/v1/papers/1/preview/2",
+        404
+      ]
+    ]
+  },
+  "network-persist": {
+    "events": 64,
+    "errors": [
+      [
+        "GET",
+        "/api/dashboard",
+        401
+      ],
+      [
+        "GET",
+        "/api/v1/auth/me",
+        401
+      ],
+      [
+        "GET",
+        "/api/v1/dashboard",
+        401
+      ],
+      [
+        "GET",
+        "/api/projects",
+        401
+      ],
+      [
+        "GET",
+        "/api/dashboard",
+        401
+      ],
+      [
+        "GET",
+        "/api/projects",
+        401
+      ]
+    ]
+  },
+  "network-ragAfter": {
+    "events": 115,
+    "errors": []
+  },
+  "network-ragBefore": {
+    "events": 126,
+    "errors": []
+  },
+  "network-research": {
+    "events": 56,
+    "errors": []
+  },
+  "network-last": {
+    "events": 50,
+    "errors": []
+  }
+}

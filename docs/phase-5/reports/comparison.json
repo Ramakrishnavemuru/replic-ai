@@ -1,0 +1,1243 @@
+{
+  "title": "Paper comparison",
+  "kind": "comparison",
+  "version": 1,
+  "workspace": "Reproduction tests",
+  "workspace_id": 1,
+  "key": "0acbc5f2-fd17-45f8-b7ee-f6bf16a6dbee",
+  "generated": "2026-12-21T11:30:53.685115+00:00",
+  "conclusion": "This is a saved comparison. Confirm source versions and comparable protocols before interpreting differences.",
+  "rows": [
+    [
+      "Reported",
+      "Synthetic Research Study / title",
+      "Synthetic Research Study"
+    ],
+    [
+      "Reported",
+      "Related study / title",
+      "Related study"
+    ],
+    [
+      "Reported",
+      "Synthetic Research Study / authors",
+      "Test Author"
+    ],
+    [
+      "Reported",
+      "Related study / authors",
+      "Test Author"
+    ],
+    [
+      "Reported",
+      "Synthetic Research Study / algorithm",
+      "=Example · Synthetic classifier"
+    ],
+    [
+      "Reported",
+      "Related study / algorithm",
+      "=Example"
+    ],
+    [
+      "Reported",
+      "Synthetic Research Study / dataset",
+      "Example Set"
+    ],
+    [
+      "Reported",
+      "Related study / dataset",
+      "Example Set"
+    ],
+    [
+      "Reported",
+      "Synthetic Research Study / batch_size",
+      "8"
+    ],
+    [
+      "Reported",
+      "Related study / batch_size",
+      "8"
+    ],
+    [
+      "Reported",
+      "Synthetic Research Study / random_seed",
+      "27"
+    ],
+    [
+      "Reported",
+      "Related study / random_seed",
+      "27"
+    ],
+    [
+      "Reported",
+      "Synthetic Research Study / metric",
+      "accuracy"
+    ],
+    [
+      "Reported",
+      "Related study / metric",
+      "accuracy"
+    ],
+    [
+      "Reported",
+      "Synthetic Research Study / measurement",
+      "94% accuracy"
+    ],
+    [
+      "Reported",
+      "Related study / measurement",
+      "87% accuracy"
+    ],
+    [
+      "Reported",
+      "Synthetic Research Study / limitation",
+      "Not reported"
+    ],
+    [
+      "Reported",
+      "Related study / limitation",
+      "Limitations Only one evaluation dataset was used"
+    ],
+    [
+      "Coverage",
+      "Absent across papers",
+      "year, objective, research problem, contribution, domain, architecture, model, baseline, methodology, feature extraction, preprocessing, feature selection, training, validation, task, dataset version, dataset source, samples, features, class distribution, split, augmentation, missing data, learning rate, epochs, optimizer, loss, hyperparameters, cross validation, framework, hardware, implementation, protocol, metric definition, statistics, result, dataset limitation, methodology limitation, computational constraint, evaluation weakness, generalizability, future work"
+    ],
+    [
+      "Compatibility",
+      "insufficient_experimental_information",
+      "Missing or ambiguous dataset_version · Missing or ambiguous split · Missing or ambiguous protocol · Missing or ambiguous metric_definition · Missing or ambiguous preprocessing · Missing or ambiguous task · Missing or ambiguous hyperparameters · Missing or ambiguous statistics · No unique algorithm for this measurement."
+    ],
+    [
+      "Potential conflict",
+      "insufficient_evidence_for_comparison",
+      "94% accuracy · 87% accuracy"
+    ],
+    [
+      "Citation",
+      "Synthetic Research Study · p. 1",
+      "Synthetic Research Study"
+    ],
+    [
+      "Citation",
+      "Synthetic Research Study · p. 1",
+      "2. Experimental Setup Dataset name: Example Set Random seed: 27 Batch size: 8"
+    ],
+    [
+      "Citation",
+      "Synthetic Research Study · p. 2",
+      "III. Results The synthetic classifier achieved 94% accuracy on Example Set. Table 1. Results"
+    ],
+    [
+      "Citation",
+      "Synthetic Research Study · p. 2",
+      "Table 1. Results Method = =Example | Accuracy = 94%"
+    ],
+    [
+      "Citation",
+      "Synthetic Research Study · p. 2",
+      "The synthetic classifier achieved 94% accuracy on Example Set."
+    ],
+    [
+      "Citation",
+      "Related study · p. 1",
+      "Related study"
+    ],
+    [
+      "Citation",
+      "Related study · p. 1",
+      "2. Experimental Setup Dataset name: Example Set Random seed: 27 Batch size: 8"
+    ],
+    [
+      "Citation",
+      "Related study · p. 1",
+      "Limitations Only one evaluation dataset was used."
+    ],
+    [
+      "Citation",
+      "Related study · p. 2",
+      "III. Results The synthetic classifier achieved 87% accuracy on Example Set. Table 1. Results"
+    ],
+    [
+      "Citation",
+      "Related study · p. 2",
+      "Table 1. Results Method = =Example | Accuracy = 87%"
+    ],
+    [
+      "Interpretation",
+      "Limits",
+      "This is a saved comparison. Confirm source versions and comparable protocols before interpreting differences."
+    ]
+  ],
+  "sources": [
+    {
+      "chunk_id": "9dc84556-e9b3-541a-a1a0-5db1e7d7c90d",
+      "paper_id": 1,
+      "paper_title": "Synthetic Research Study",
+      "page_number": 1,
+      "section": null,
+      "evidence_text": "Synthetic Research Study",
+      "content_type": "text",
+      "source_version": 1,
+      "source_element_ids": [
+        1
+      ]
+    },
+    {
+      "chunk_id": "9c828883-67f5-56b1-ae8f-f887e1440d28",
+      "paper_id": 1,
+      "paper_title": "Synthetic Research Study",
+      "page_number": 1,
+      "section": "Experimental Setup",
+      "evidence_text": "2. Experimental Setup Dataset name: Example Set Random seed: 27 Batch size: 8",
+      "content_type": "methodology",
+      "source_version": 1,
+      "source_element_ids": [
+        4
+      ]
+    },
+    {
+      "chunk_id": "83993603-6fe0-52a4-b288-3d88ac950776",
+      "paper_id": 1,
+      "paper_title": "Synthetic Research Study",
+      "page_number": 2,
+      "section": "Results",
+      "evidence_text": "III. Results The synthetic classifier achieved 94% accuracy on Example Set. Table 1. Results",
+      "content_type": "experimental_results",
+      "source_version": 1,
+      "source_element_ids": [
+        5,
+        6
+      ]
+    },
+    {
+      "chunk_id": "d9a1977f-f285-5493-b73a-1922dd6383e4",
+      "paper_id": 1,
+      "paper_title": "Synthetic Research Study",
+      "page_number": 2,
+      "section": "Table",
+      "evidence_text": "Table 1. Results Method = =Example | Accuracy = 94%",
+      "content_type": "table",
+      "source_version": 1,
+      "source_element_ids": [
+        1
+      ],
+      "columns": [
+        "Method",
+        "Accuracy"
+      ],
+      "row": [
+        "=Example",
+        "94%"
+      ],
+      "row_index": 0
+    },
+    {
+      "chunk_id": "6bde6803-576c-5d40-b1df-76131e627a2c",
+      "paper_id": 1,
+      "paper_title": "Synthetic Research Study",
+      "page_number": 2,
+      "section": "Results",
+      "evidence_text": "The synthetic classifier achieved 94% accuracy on Example Set.",
+      "content_type": "scientific_claim",
+      "source_version": 1,
+      "source_element_ids": [
+        "82633870-a5a7-40ae-90c0-aa27374842ff",
+        1
+      ],
+      "claim_id": "82633870-a5a7-40ae-90c0-aa27374842ff",
+      "review": "pending"
+    },
+    {
+      "chunk_id": "9c980624-2777-54fa-86dd-dc28b9161a91",
+      "paper_id": 2,
+      "paper_title": "Related study",
+      "page_number": 1,
+      "section": null,
+      "evidence_text": "Related study",
+      "content_type": "text",
+      "source_version": 1,
+      "source_element_ids": [
+        10
+      ]
+    },
+    {
+      "chunk_id": "fbb61bd0-dda3-5cb7-bfcf-4223643f10a5",
+      "paper_id": 2,
+      "paper_title": "Related study",
+      "page_number": 1,
+      "section": "Experimental Setup",
+      "evidence_text": "2. Experimental Setup Dataset name: Example Set Random seed: 27 Batch size: 8",
+      "content_type": "methodology",
+      "source_version": 1,
+      "source_element_ids": [
+        13
+      ]
+    },
+    {
+      "chunk_id": "995c90ba-2a75-5dd6-8a2b-554f1bc0e325",
+      "paper_id": 2,
+      "paper_title": "Related study",
+      "page_number": 1,
+      "section": "Limitations",
+      "evidence_text": "Limitations Only one evaluation dataset was used.",
+      "content_type": "research_limitation",
+      "source_version": 1,
+      "source_element_ids": [
+        14
+      ]
+    },
+    {
+      "chunk_id": "0e1361ca-fe33-5e8d-945f-6c541c1a48a1",
+      "paper_id": 2,
+      "paper_title": "Related study",
+      "page_number": 2,
+      "section": "Results",
+      "evidence_text": "III. Results The synthetic classifier achieved 87% accuracy on Example Set. Table 1. Results",
+      "content_type": "experimental_results",
+      "source_version": 1,
+      "source_element_ids": [
+        15,
+        16
+      ]
+    },
+    {
+      "chunk_id": "8be04944-db48-524e-9cc3-536cc344d005",
+      "paper_id": 2,
+      "paper_title": "Related study",
+      "page_number": 2,
+      "section": "Table",
+      "evidence_text": "Table 1. Results Method = =Example | Accuracy = 87%",
+      "content_type": "table",
+      "source_version": 1,
+      "source_element_ids": [
+        2
+      ],
+      "columns": [
+        "Method",
+        "Accuracy"
+      ],
+      "row": [
+        "=Example",
+        "87%"
+      ],
+      "row_index": 0
+    }
+  ],
+  "chart": [],
+  "record": {
+    "papers": [
+      {
+        "id": 1,
+        "title": "Synthetic Research Study",
+        "version": 1
+      },
+      {
+        "id": 2,
+        "title": "Related study",
+        "version": 1
+      }
+    ],
+    "matrix": [
+      {
+        "category": "general",
+        "field": "title",
+        "cells": [
+          [
+            {
+              "value": "Synthetic Research Study",
+              "chunk_id": "9dc84556-e9b3-541a-a1a0-5db1e7d7c90d",
+              "method": "literal"
+            }
+          ],
+          [
+            {
+              "value": "Related study",
+              "chunk_id": "9c980624-2777-54fa-86dd-dc28b9161a91",
+              "method": "literal"
+            }
+          ]
+        ],
+        "different": true
+      },
+      {
+        "category": "general",
+        "field": "year",
+        "cells": [
+          [],
+          []
+        ],
+        "different": false
+      },
+      {
+        "category": "general",
+        "field": "authors",
+        "cells": [
+          [
+            {
+              "value": "Test Author",
+              "chunk_id": null,
+              "method": "library metadata"
+            }
+          ],
+          [
+            {
+              "value": "Test Author",
+              "chunk_id": null,
+              "method": "library metadata"
+            }
+          ]
+        ],
+        "different": false
+      },
+      {
+        "category": "general",
+        "field": "objective",
+        "cells": [
+          [],
+          []
+        ],
+        "different": false
+      },
+      {
+        "category": "general",
+        "field": "research_problem",
+        "cells": [
+          [],
+          []
+        ],
+        "different": false
+      },
+      {
+        "category": "general",
+        "field": "contribution",
+        "cells": [
+          [],
+          []
+        ],
+        "different": false
+      },
+      {
+        "category": "general",
+        "field": "domain",
+        "cells": [
+          [],
+          []
+        ],
+        "different": false
+      },
+      {
+        "category": "methodology",
+        "field": "algorithm",
+        "cells": [
+          [
+            {
+              "value": "=Example",
+              "chunk_id": "d9a1977f-f285-5493-b73a-1922dd6383e4",
+              "method": "row"
+            },
+            {
+              "value": "Synthetic classifier",
+              "chunk_id": "6bde6803-576c-5d40-b1df-76131e627a2c",
+              "method": "claim"
+            }
+          ],
+          [
+            {
+              "value": "=Example",
+              "chunk_id": "8be04944-db48-524e-9cc3-536cc344d005",
+              "method": "row"
+            }
+          ]
+        ],
+        "different": true
+      },
+      {
+        "category": "methodology",
+        "field": "architecture",
+        "cells": [
+          [],
+          []
+        ],
+        "different": false
+      },
+      {
+        "category": "methodology",
+        "field": "model",
+        "cells": [
+          [],
+          []
+        ],
+        "different": false
+      },
+      {
+        "category": "methodology",
+        "field": "baseline",
+        "cells": [
+          [],
+          []
+        ],
+        "different": false
+      },
+      {
+        "category": "methodology",
+        "field": "methodology",
+        "cells": [
+          [],
+          []
+        ],
+        "different": false
+      },
+      {
+        "category": "methodology",
+        "field": "feature_extraction",
+        "cells": [
+          [],
+          []
+        ],
+        "different": false
+      },
+      {
+        "category": "methodology",
+        "field": "preprocessing",
+        "cells": [
+          [],
+          []
+        ],
+        "different": false
+      },
+      {
+        "category": "methodology",
+        "field": "feature_selection",
+        "cells": [
+          [],
+          []
+        ],
+        "different": false
+      },
+      {
+        "category": "methodology",
+        "field": "training",
+        "cells": [
+          [],
+          []
+        ],
+        "different": false
+      },
+      {
+        "category": "methodology",
+        "field": "validation",
+        "cells": [
+          [],
+          []
+        ],
+        "different": false
+      },
+      {
+        "category": "methodology",
+        "field": "task",
+        "cells": [
+          [],
+          []
+        ],
+        "different": false
+      },
+      {
+        "category": "datasets",
+        "field": "dataset",
+        "cells": [
+          [
+            {
+              "value": "Example Set",
+              "chunk_id": "9c828883-67f5-56b1-ae8f-f887e1440d28",
+              "method": "label"
+            }
+          ],
+          [
+            {
+              "value": "Example Set",
+              "chunk_id": "fbb61bd0-dda3-5cb7-bfcf-4223643f10a5",
+              "method": "label"
+            }
+          ]
+        ],
+        "different": false
+      },
+      {
+        "category": "datasets",
+        "field": "dataset_version",
+        "cells": [
+          [],
+          []
+        ],
+        "different": false
+      },
+      {
+        "category": "datasets",
+        "field": "dataset_source",
+        "cells": [
+          [],
+          []
+        ],
+        "different": false
+      },
+      {
+        "category": "datasets",
+        "field": "samples",
+        "cells": [
+          [],
+          []
+        ],
+        "different": false
+      },
+      {
+        "category": "datasets",
+        "field": "features",
+        "cells": [
+          [],
+          []
+        ],
+        "different": false
+      },
+      {
+        "category": "datasets",
+        "field": "class_distribution",
+        "cells": [
+          [],
+          []
+        ],
+        "different": false
+      },
+      {
+        "category": "datasets",
+        "field": "split",
+        "cells": [
+          [],
+          []
+        ],
+        "different": false
+      },
+      {
+        "category": "datasets",
+        "field": "augmentation",
+        "cells": [
+          [],
+          []
+        ],
+        "different": false
+      },
+      {
+        "category": "datasets",
+        "field": "missing_data",
+        "cells": [
+          [],
+          []
+        ],
+        "different": false
+      },
+      {
+        "category": "settings",
+        "field": "learning_rate",
+        "cells": [
+          [],
+          []
+        ],
+        "different": false
+      },
+      {
+        "category": "settings",
+        "field": "batch_size",
+        "cells": [
+          [
+            {
+              "value": "8",
+              "chunk_id": "9c828883-67f5-56b1-ae8f-f887e1440d28",
+              "method": "label"
+            }
+          ],
+          [
+            {
+              "value": "8",
+              "chunk_id": "fbb61bd0-dda3-5cb7-bfcf-4223643f10a5",
+              "method": "label"
+            }
+          ]
+        ],
+        "different": false
+      },
+      {
+        "category": "settings",
+        "field": "epochs",
+        "cells": [
+          [],
+          []
+        ],
+        "different": false
+      },
+      {
+        "category": "settings",
+        "field": "random_seed",
+        "cells": [
+          [
+            {
+              "value": "27",
+              "chunk_id": "9c828883-67f5-56b1-ae8f-f887e1440d28",
+              "method": "label"
+            }
+          ],
+          [
+            {
+              "value": "27",
+              "chunk_id": "fbb61bd0-dda3-5cb7-bfcf-4223643f10a5",
+              "method": "label"
+            }
+          ]
+        ],
+        "different": false
+      },
+      {
+        "category": "settings",
+        "field": "optimizer",
+        "cells": [
+          [],
+          []
+        ],
+        "different": false
+      },
+      {
+        "category": "settings",
+        "field": "loss",
+        "cells": [
+          [],
+          []
+        ],
+        "different": false
+      },
+      {
+        "category": "settings",
+        "field": "hyperparameters",
+        "cells": [
+          [],
+          []
+        ],
+        "different": false
+      },
+      {
+        "category": "settings",
+        "field": "cross_validation",
+        "cells": [
+          [],
+          []
+        ],
+        "different": false
+      },
+      {
+        "category": "settings",
+        "field": "framework",
+        "cells": [
+          [],
+          []
+        ],
+        "different": false
+      },
+      {
+        "category": "settings",
+        "field": "hardware",
+        "cells": [
+          [],
+          []
+        ],
+        "different": false
+      },
+      {
+        "category": "settings",
+        "field": "implementation",
+        "cells": [
+          [],
+          []
+        ],
+        "different": false
+      },
+      {
+        "category": "settings",
+        "field": "protocol",
+        "cells": [
+          [],
+          []
+        ],
+        "different": false
+      },
+      {
+        "category": "settings",
+        "field": "metric_definition",
+        "cells": [
+          [],
+          []
+        ],
+        "different": false
+      },
+      {
+        "category": "settings",
+        "field": "statistics",
+        "cells": [
+          [],
+          []
+        ],
+        "different": false
+      },
+      {
+        "category": "results",
+        "field": "metric",
+        "cells": [
+          [
+            {
+              "value": "accuracy",
+              "chunk_id": "83993603-6fe0-52a4-b288-3d88ac950776",
+              "method": "pattern"
+            }
+          ],
+          [
+            {
+              "value": "accuracy",
+              "chunk_id": "0e1361ca-fe33-5e8d-945f-6c541c1a48a1",
+              "method": "pattern"
+            }
+          ]
+        ],
+        "different": false
+      },
+      {
+        "category": "results",
+        "field": "measurement",
+        "cells": [
+          [
+            {
+              "value": "94% accuracy",
+              "chunk_id": "83993603-6fe0-52a4-b288-3d88ac950776",
+              "method": "pattern",
+              "metric": "accuracy",
+              "original": 94.0,
+              "unit": "%",
+              "normalized": 94.0,
+              "normalized_unit": "%"
+            }
+          ],
+          [
+            {
+              "value": "87% accuracy",
+              "chunk_id": "0e1361ca-fe33-5e8d-945f-6c541c1a48a1",
+              "method": "pattern",
+              "metric": "accuracy",
+              "original": 87.0,
+              "unit": "%",
+              "normalized": 87.0,
+              "normalized_unit": "%"
+            }
+          ]
+        ],
+        "different": true
+      },
+      {
+        "category": "results",
+        "field": "result",
+        "cells": [
+          [],
+          []
+        ],
+        "different": false
+      },
+      {
+        "category": "limitations",
+        "field": "limitation",
+        "cells": [
+          [],
+          [
+            {
+              "value": "Limitations Only one evaluation dataset was used",
+              "chunk_id": "995c90ba-2a75-5dd6-8a2b-554f1bc0e325",
+              "method": "pattern"
+            }
+          ]
+        ],
+        "different": true
+      },
+      {
+        "category": "limitations",
+        "field": "dataset_limitation",
+        "cells": [
+          [],
+          []
+        ],
+        "different": false
+      },
+      {
+        "category": "limitations",
+        "field": "methodology_limitation",
+        "cells": [
+          [],
+          []
+        ],
+        "different": false
+      },
+      {
+        "category": "limitations",
+        "field": "computational_constraint",
+        "cells": [
+          [],
+          []
+        ],
+        "different": false
+      },
+      {
+        "category": "limitations",
+        "field": "evaluation_weakness",
+        "cells": [
+          [],
+          []
+        ],
+        "different": false
+      },
+      {
+        "category": "limitations",
+        "field": "generalizability",
+        "cells": [
+          [],
+          []
+        ],
+        "different": false
+      },
+      {
+        "category": "limitations",
+        "field": "future_work",
+        "cells": [
+          [],
+          []
+        ],
+        "different": false
+      }
+    ],
+    "evidence": {
+      "9dc84556-e9b3-541a-a1a0-5db1e7d7c90d": {
+        "chunk_id": "9dc84556-e9b3-541a-a1a0-5db1e7d7c90d",
+        "paper_id": 1,
+        "paper_title": "Synthetic Research Study",
+        "page_number": 1,
+        "section": null,
+        "evidence_text": "Synthetic Research Study",
+        "content_type": "text",
+        "source_version": 1,
+        "source_element_ids": [
+          1
+        ]
+      },
+      "9c828883-67f5-56b1-ae8f-f887e1440d28": {
+        "chunk_id": "9c828883-67f5-56b1-ae8f-f887e1440d28",
+        "paper_id": 1,
+        "paper_title": "Synthetic Research Study",
+        "page_number": 1,
+        "section": "Experimental Setup",
+        "evidence_text": "2. Experimental Setup Dataset name: Example Set Random seed: 27 Batch size: 8",
+        "content_type": "methodology",
+        "source_version": 1,
+        "source_element_ids": [
+          4
+        ]
+      },
+      "83993603-6fe0-52a4-b288-3d88ac950776": {
+        "chunk_id": "83993603-6fe0-52a4-b288-3d88ac950776",
+        "paper_id": 1,
+        "paper_title": "Synthetic Research Study",
+        "page_number": 2,
+        "section": "Results",
+        "evidence_text": "III. Results The synthetic classifier achieved 94% accuracy on Example Set. Table 1. Results",
+        "content_type": "experimental_results",
+        "source_version": 1,
+        "source_element_ids": [
+          5,
+          6
+        ]
+      },
+      "d9a1977f-f285-5493-b73a-1922dd6383e4": {
+        "chunk_id": "d9a1977f-f285-5493-b73a-1922dd6383e4",
+        "paper_id": 1,
+        "paper_title": "Synthetic Research Study",
+        "page_number": 2,
+        "section": "Table",
+        "evidence_text": "Table 1. Results Method = =Example | Accuracy = 94%",
+        "content_type": "table",
+        "source_version": 1,
+        "source_element_ids": [
+          1
+        ],
+        "columns": [
+          "Method",
+          "Accuracy"
+        ],
+        "row": [
+          "=Example",
+          "94%"
+        ],
+        "row_index": 0
+      },
+      "6bde6803-576c-5d40-b1df-76131e627a2c": {
+        "chunk_id": "6bde6803-576c-5d40-b1df-76131e627a2c",
+        "paper_id": 1,
+        "paper_title": "Synthetic Research Study",
+        "page_number": 2,
+        "section": "Results",
+        "evidence_text": "The synthetic classifier achieved 94% accuracy on Example Set.",
+        "content_type": "scientific_claim",
+        "source_version": 1,
+        "source_element_ids": [
+          "82633870-a5a7-40ae-90c0-aa27374842ff",
+          1
+        ],
+        "claim_id": "82633870-a5a7-40ae-90c0-aa27374842ff",
+        "review": "pending"
+      },
+      "9c980624-2777-54fa-86dd-dc28b9161a91": {
+        "chunk_id": "9c980624-2777-54fa-86dd-dc28b9161a91",
+        "paper_id": 2,
+        "paper_title": "Related study",
+        "page_number": 1,
+        "section": null,
+        "evidence_text": "Related study",
+        "content_type": "text",
+        "source_version": 1,
+        "source_element_ids": [
+          10
+        ]
+      },
+      "fbb61bd0-dda3-5cb7-bfcf-4223643f10a5": {
+        "chunk_id": "fbb61bd0-dda3-5cb7-bfcf-4223643f10a5",
+        "paper_id": 2,
+        "paper_title": "Related study",
+        "page_number": 1,
+        "section": "Experimental Setup",
+        "evidence_text": "2. Experimental Setup Dataset name: Example Set Random seed: 27 Batch size: 8",
+        "content_type": "methodology",
+        "source_version": 1,
+        "source_element_ids": [
+          13
+        ]
+      },
+      "995c90ba-2a75-5dd6-8a2b-554f1bc0e325": {
+        "chunk_id": "995c90ba-2a75-5dd6-8a2b-554f1bc0e325",
+        "paper_id": 2,
+        "paper_title": "Related study",
+        "page_number": 1,
+        "section": "Limitations",
+        "evidence_text": "Limitations Only one evaluation dataset was used.",
+        "content_type": "research_limitation",
+        "source_version": 1,
+        "source_element_ids": [
+          14
+        ]
+      },
+      "0e1361ca-fe33-5e8d-945f-6c541c1a48a1": {
+        "chunk_id": "0e1361ca-fe33-5e8d-945f-6c541c1a48a1",
+        "paper_id": 2,
+        "paper_title": "Related study",
+        "page_number": 2,
+        "section": "Results",
+        "evidence_text": "III. Results The synthetic classifier achieved 87% accuracy on Example Set. Table 1. Results",
+        "content_type": "experimental_results",
+        "source_version": 1,
+        "source_element_ids": [
+          15,
+          16
+        ]
+      },
+      "8be04944-db48-524e-9cc3-536cc344d005": {
+        "chunk_id": "8be04944-db48-524e-9cc3-536cc344d005",
+        "paper_id": 2,
+        "paper_title": "Related study",
+        "page_number": 2,
+        "section": "Table",
+        "evidence_text": "Table 1. Results Method = =Example | Accuracy = 87%",
+        "content_type": "table",
+        "source_version": 1,
+        "source_element_ids": [
+          2
+        ],
+        "columns": [
+          "Method",
+          "Accuracy"
+        ],
+        "row": [
+          "=Example",
+          "87%"
+        ],
+        "row_index": 0
+      }
+    },
+    "assessments": [
+      {
+        "paper_ids": [
+          1,
+          2
+        ],
+        "measurements": [
+          {
+            "value": "94% accuracy",
+            "chunk_id": "83993603-6fe0-52a4-b288-3d88ac950776",
+            "method": "pattern",
+            "metric": "accuracy",
+            "original": 94.0,
+            "unit": "%",
+            "normalized": 94.0,
+            "normalized_unit": "%"
+          },
+          {
+            "value": "87% accuracy",
+            "chunk_id": "0e1361ca-fe33-5e8d-945f-6c541c1a48a1",
+            "method": "pattern",
+            "metric": "accuracy",
+            "original": 87.0,
+            "unit": "%",
+            "normalized": 87.0,
+            "normalized_unit": "%"
+          }
+        ],
+        "status": "insufficient_experimental_information",
+        "different": [],
+        "missing": [
+          "dataset_version",
+          "split",
+          "protocol",
+          "metric_definition",
+          "preprocessing",
+          "task",
+          "hyperparameters",
+          "statistics",
+          "unique algorithm identity"
+        ],
+        "reasons": [
+          "Missing or ambiguous dataset_version",
+          "Missing or ambiguous split",
+          "Missing or ambiguous protocol",
+          "Missing or ambiguous metric_definition",
+          "Missing or ambiguous preprocessing",
+          "Missing or ambiguous task",
+          "Missing or ambiguous hyperparameters",
+          "Missing or ambiguous statistics",
+          "No unique algorithm for this measurement."
+        ]
+      }
+    ],
+    "conflicts": [
+      {
+        "id": "5bdc0b95-bc82-4b4e-91a2-f881e01aae15",
+        "issue": "Reported measurements require reconciliation",
+        "claims": [
+          "94% accuracy",
+          "87% accuracy"
+        ],
+        "paper_ids": [
+          1,
+          2
+        ],
+        "settings": [
+          {
+            "dataset": [
+              "example set"
+            ],
+            "dataset_version": null,
+            "split": null,
+            "protocol": null,
+            "metric_definition": null,
+            "preprocessing": null,
+            "task": null,
+            "hyperparameters": null,
+            "statistics": null
+          },
+          {
+            "dataset": [
+              "example set"
+            ],
+            "dataset_version": null,
+            "split": null,
+            "protocol": null,
+            "metric_definition": null,
+            "preprocessing": null,
+            "task": null,
+            "hyperparameters": null,
+            "statistics": null
+          }
+        ],
+        "assessment": {
+          "status": "insufficient_experimental_information",
+          "different": [],
+          "missing": [
+            "dataset_version",
+            "split",
+            "protocol",
+            "metric_definition",
+            "preprocessing",
+            "task",
+            "hyperparameters",
+            "statistics",
+            "unique algorithm identity"
+          ],
+          "reasons": [
+            "Missing or ambiguous dataset_version",
+            "Missing or ambiguous split",
+            "Missing or ambiguous protocol",
+            "Missing or ambiguous metric_definition",
+            "Missing or ambiguous preprocessing",
+            "Missing or ambiguous task",
+            "Missing or ambiguous hyperparameters",
+            "Missing or ambiguous statistics",
+            "No unique algorithm for this measurement."
+          ]
+        },
+        "possible_explanations": [
+          "Missing or ambiguous dataset_version",
+          "Missing or ambiguous split",
+          "Missing or ambiguous protocol",
+          "Missing or ambiguous metric_definition",
+          "Missing or ambiguous preprocessing",
+          "Missing or ambiguous task",
+          "Missing or ambiguous hyperparameters",
+          "Missing or ambiguous statistics",
+          "No unique algorithm for this measurement.",
+          "Check sampling variation, rounding and implementation choices."
+        ],
+        "category": "insufficient_evidence_for_comparison",
+        "evidence_strength": null,
+        "supporting_evidence": [
+          {
+            "chunk_id": "83993603-6fe0-52a4-b288-3d88ac950776",
+            "paper_id": 1,
+            "paper_title": "Synthetic Research Study",
+            "page_number": 2,
+            "section": "Results",
+            "evidence_text": "III. Results The synthetic classifier achieved 94% accuracy on Example Set. Table 1. Results",
+            "content_type": "experimental_results",
+            "source_version": 1,
+            "source_element_ids": [
+              5,
+              6
+            ]
+          },
+          {
+            "chunk_id": "0e1361ca-fe33-5e8d-945f-6c541c1a48a1",
+            "paper_id": 2,
+            "paper_title": "Related study",
+            "page_number": 2,
+            "section": "Results",
+            "evidence_text": "III. Results The synthetic classifier achieved 87% accuracy on Example Set. Table 1. Results",
+            "content_type": "experimental_results",
+            "source_version": 1,
+            "source_element_ids": [
+              15,
+              16
+            ]
+          }
+        ],
+        "review_status": "pending",
+        "saved": false
+      }
+    ]
+  }
+}

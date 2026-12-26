@@ -1,0 +1,28 @@
+report,workspace,record,generated,version,section,item,value
+Paper analysis,Reproduction tests,1,2026-12-21T11:30:53.657715+00:00,1,Source,Title,Synthetic Research Study
+Paper analysis,Reproduction tests,1,2026-12-21T11:30:53.657715+00:00,1,Source,doi,Not reported
+Paper analysis,Reproduction tests,1,2026-12-21T11:30:53.657715+00:00,1,Source,abstract,Abstract This synthetic document tests paper extraction with controlled evidence.
+Paper analysis,Reproduction tests,1,2026-12-21T11:30:53.657715+00:00,1,Source,venue,Not reported
+Paper analysis,Reproduction tests,1,2026-12-21T11:30:53.657715+00:00,1,Source,year,Not reported
+Paper analysis,Reproduction tests,1,2026-12-21T11:30:53.657715+00:00,1,Extraction,summary,The fixture compares a synthetic classifier.
+Paper analysis,Reproduction tests,1,2026-12-21T11:30:53.657715+00:00,1,Reported,performance,The synthetic classifier achieved 94% accuracy on Example Set.
+Paper analysis,Reproduction tests,1,2026-12-21T11:30:53.657715+00:00,1,Review,pending,not_verified
+Paper analysis,Reproduction tests,1,2026-12-21T11:30:53.657715+00:00,1,Indexed passage,dataset · p. 1,Example Set
+Paper analysis,Reproduction tests,1,2026-12-21T11:30:53.657715+00:00,1,Indexed passage,random seed · p. 1,27
+Paper analysis,Reproduction tests,1,2026-12-21T11:30:53.657715+00:00,1,Indexed passage,batch size · p. 1,8
+Paper analysis,Reproduction tests,1,2026-12-21T11:30:53.657715+00:00,1,Indexed passage,metric · p. 2,accuracy
+Paper analysis,Reproduction tests,1,2026-12-21T11:30:53.657715+00:00,1,Indexed passage,measurement · p. 2,94% accuracy
+Paper analysis,Reproduction tests,1,2026-12-21T11:30:53.657715+00:00,1,Indexed passage,algorithm · p. 2,'=Example
+Paper analysis,Reproduction tests,1,2026-12-21T11:30:53.657715+00:00,1,Indexed passage,metric · p. 2,Accuracy
+Paper analysis,Reproduction tests,1,2026-12-21T11:30:53.657715+00:00,1,Indexed passage,measurement · p. 2,Accuracy = 94%
+Paper analysis,Reproduction tests,1,2026-12-21T11:30:53.657715+00:00,1,Indexed passage,algorithm · p. 2,Synthetic classifier
+Paper analysis,Reproduction tests,1,2026-12-21T11:30:53.657715+00:00,1,Coverage,objective,No separate extracted fact. Check the paper and claim evidence.
+Paper analysis,Reproduction tests,1,2026-12-21T11:30:53.657715+00:00,1,Coverage,methodology,No separate extracted fact. Check the paper and claim evidence.
+Paper analysis,Reproduction tests,1,2026-12-21T11:30:53.657715+00:00,1,Coverage,limitations,No separate extracted fact. Check the paper and claim evidence.
+Paper analysis,Reproduction tests,1,2026-12-21T11:30:53.657715+00:00,1,Citation,Source · p. 2,The synthetic classifier achieved 94% accuracy on Example Set.
+Paper analysis,Reproduction tests,1,2026-12-21T11:30:53.657715+00:00,1,Citation,Source · p. 2,The synthetic classifier achieved 94% accuracy on Example Set.
+Paper analysis,Reproduction tests,1,2026-12-21T11:30:53.657715+00:00,1,Citation,Source · p. 1,2. Experimental Setup Dataset name: Example Set Random seed: 27 Batch size: 8
+Paper analysis,Reproduction tests,1,2026-12-21T11:30:53.657715+00:00,1,Citation,Source · p. 2,III. Results The synthetic classifier achieved 94% accuracy on Example Set. Table 1. Results
+Paper analysis,Reproduction tests,1,2026-12-21T11:30:53.657715+00:00,1,Citation,Source · p. 2,Table 1. Results Method = =Example | Accuracy = 94%
+Paper analysis,Reproduction tests,1,2026-12-21T11:30:53.657715+00:00,1,Citation,Source · p. 2,The synthetic classifier achieved 94% accuracy on Example Set.
+Paper analysis,Reproduction tests,1,2026-12-21T11:30:53.657715+00:00,1,Interpretation,Limits,Extracted claims require source and methodological review.

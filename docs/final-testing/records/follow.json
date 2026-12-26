@@ -1,0 +1,68 @@
+{
+  "profile": {
+    "matches": true
+  },
+  "dashboard": {},
+  "comparison": {
+    "id": "fcc3ab97-9ae4-49fe-b604-0a8ac3dba27e",
+    "objectives": [
+      1,
+      1
+    ],
+    "conflicts": [
+      "methodological_difference",
+      "methodological_difference",
+      "methodological_difference",
+      "methodological_difference"
+    ]
+  },
+  "gaps": {
+    "total": 12,
+    "categories": [
+      "methodology",
+      "generalizability",
+      "evaluation",
+      "methodology",
+      "dataset",
+      "generalizability",
+      "generalizability",
+      "generalizability",
+      "generalizability",
+      "generalizability",
+      "generalizability",
+      "generalizability"
+    ]
+  },
+  "reader": "TimeoutError: locator.click: Timeout 9500ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: 'Inspector', exact: true }).first()\u001b[22m\n",
+  "version": "TimeoutError: locator.selectOption: Timeout 9500ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByLabel('Dataset', { exact: true })\u001b[22m\n",
+  "memory": {
+    "before": 21,
+    "after": 20,
+    "deleted": {
+      "deleted": true
+    },
+    "readAfter": 404
+  },
+  "reports": {
+    "title": "Verification Reports",
+    "overflow": 0,
+    "text": "ighted fold mean.\n\nNo causal attribution. Repeated runs on shared data are dependent. No population confidence interval is inferred.\n\nA dataset name alone does not establish identity. Missing evidence and unreviewed claims limit conclusions.\n\nInspect measured run\nReplicAI Lab\nEvidence before conclusions."
+  },
+  "hypotheses": {
+    "title": "Hypothesis Lab",
+    "overflow": 0,
+    "text": "ovelty claim. Silhouette values from different feature spaces cannot establish model superiority. Confirmatory testing requires new observations and a separately reviewed multi-arm design.\n\nunder review\naccepted for investigation\nrejected\nGenerate a new candidate\nReplicAI Lab\nEvidence before conclusions."
+  },
+  "studio": {
+    "title": "Experiment Studio",
+    "overflow": 0,
+    "text": "roval follow separately.\n\nExperiment name\nRequirements\nInitial algorithm\nPropose from evidence\nlogistic regression\ndecision tree\nrandom forest\nsvm\nknn\ngaussian nb\ngradient boosting\nAsk the configured model to suggest an algorithm from cited evidence\nGenerate plan\nReplicAI Lab\nEvidence before conclusions."
+  },
+  "history": {
+    "title": "Experiment History",
+    "overflow": 0,
+    "text": "· kmeans · seed 42\n\nsilhouette 0.57114\nCompleted\nInconclusive\nCompare\nA-Wine-2 · v1 · 12/22/2026, 2:46:34 PM\n\nK-Means Clustering on Raw Iris and Wine Features · Wine v1 · kmeans · seed 42\n\nsilhouette 0.65685\nCompleted\nInconclusive\nCompare\nPrevious\n1–12 of 14\nNext\nReplicAI Lab\nEvidence before conclusions."
+  },
+  "evaluation": "TimeoutError: locator.click: Timeout 9500ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: 'Academic Evaluation', exact: true }).first()\u001b[22m\n",
+  "phone_overflow": 0
+}

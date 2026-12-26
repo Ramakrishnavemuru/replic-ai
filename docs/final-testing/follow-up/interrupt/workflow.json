@@ -1,0 +1,123 @@
+{
+  "workspace_id": 1,
+  "owner_id": 1,
+  "request_key": "no-body-2026-interrupt",
+  "objective": "Control test of cancellation during an active Wine validation trial. No final evaluation.",
+  "kind": "optimization",
+  "inputs": {
+    "workspace_id": 1,
+    "objective": "Control test of cancellation during an active Wine validation trial. No final evaluation.",
+    "workflow_type": "optimization",
+    "paper_ids": [
+      1,
+      2
+    ],
+    "claim_id": "aab0a3da-b92b-447d-874a-b7b8bce1d320",
+    "dataset_version_id": "1c413fd4-01f9-4d06-9508-0bd0a451ae78",
+    "baseline_id": "4e0c5590-c4be-412e-9e6b-eb2c67d4d595",
+    "gap_id": null,
+    "settings": null,
+    "depth": 6,
+    "mode": "automatic",
+    "discovery_provider": null,
+    "use_ai": false,
+    "memory": true,
+    "reflection": true,
+    "budget": {
+      "tool_calls": 300,
+      "steps": 80,
+      "llm_calls": 3,
+      "tokens": 32000,
+      "external": 6,
+      "retrievals": 8,
+      "graph_depth": 1,
+      "repairs": 3,
+      "runs": 20,
+      "trials": 12,
+      "seconds": 2400,
+      "concurrent": 1,
+      "artifact_mb": 512
+    },
+    "search": {
+      "metric": "silhouette",
+      "sampler": "grid",
+      "seed": 42,
+      "trials": 1,
+      "seconds": 240,
+      "candidates": [
+        {
+          "hyperparameters": {
+            "n_clusters": 3,
+            "n_init": 10,
+            "init": "k-means++"
+          }
+        }
+      ]
+    },
+    "request_key": "no-body-2026-interrupt"
+  },
+  "status": "awaiting_approval",
+  "stage": "trials",
+  "state": {
+    "plan": [
+      "discovery",
+      "retrieval",
+      "comparison",
+      "optimization",
+      "trials",
+      "selection",
+      "submission",
+      "observation",
+      "report"
+    ],
+    "baseline_id": "4e0c5590-c4be-412e-9e6b-eb2c67d4d595",
+    "snapshot_id": null,
+    "gate_id": "fdf46339-47b6-437c-a8c1-561cc8982c87",
+    "job_ids": [
+      "d6b91c1c-85d8-47ba-b815-8271d1ef2622",
+      "511310c3-95a7-4649-8f4c-30a800b9b9e1"
+    ],
+    "active_id": null,
+    "results": [],
+    "study_id": "73d03cb3-e8fe-4502-b8f6-08bc4c7c6fb6",
+    "hypothesis_id": null,
+    "verification_id": null,
+    "evidence": [
+      "7dd91815-f787-5fa8-8dd8-78f103cce329",
+      "a497cdeb-7f10-54db-9557-4bd3a8aa322d",
+      "2a638d4c-67a2-5178-be0e-b0c2e1c7499b",
+      "d768fe22-d177-5d98-a61e-2a9261218ffe",
+      "c4c55224-00d3-589a-90c5-f7a53aed578d",
+      "cc34aec3-b86c-5c4c-a75a-5c2d329cda55"
+    ],
+    "retries": {},
+    "focus": "measurement",
+    "resume_status": null,
+    "reserved": {}
+  },
+  "limits": {
+    "tool_calls": 300,
+    "steps": 80,
+    "llm_calls": 3,
+    "tokens": 32000,
+    "external": 6,
+    "retrievals": 8,
+    "graph_depth": 1,
+    "repairs": 3,
+    "runs": 20,
+    "trials": 12,
+    "seconds": 2400,
+    "concurrent": 1,
+    "artifact_mb": 512
+  },
+  "used": {
+    "steps": 4,
+    "tool_calls": 9,
+    "retrievals": 1
+  },
+  "reason": "",
+  "updated_at": "2026-12-23T05:14:33.851274+00:00",
+  "revision": 16,
+  "id": "50e87014-2911-4511-928b-d2a2d2bb866c",
+  "created_at": "2026-12-23T05:14:33.192737+00:00"
+}

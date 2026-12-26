@@ -1,0 +1,66 @@
+{
+  "comparison.json": {
+    "status": 200,
+    "sha256": "c4e9086bbf6a121031e6507c9b28ad26aa470f666bacf8d461673d7fe91b894c"
+  },
+  "comparison.csv": {
+    "status": 200,
+    "sha256": "19abb6e27274cd3256a1c08682647451a58dc7d0b827551216946e21b15de50b"
+  },
+  "comparison.md": {
+    "status": 200,
+    "sha256": "6ed8f60c06731d49173364ea589dc02731562069bc6073ab08195a2a6daf22ac"
+  },
+  "comparison.pdf": {
+    "status": 200,
+    "sha256": "faa8c9450f95609b2c31b18e57aadcda9aa2a82087e5d7f9c816ed4123d15581"
+  },
+  "matrix.json": {
+    "status": 200,
+    "sha256": "e98040e11c28400a47b59badb203d2751e638acbbe053f839354a127e8974451"
+  },
+  "matrix.csv": {
+    "status": 200,
+    "sha256": "a1a6dbf6203173f8577c6c778f65d46edaafc1872187c8a56d0d2c0fa5c4942c"
+  },
+  "matrix.md": {
+    "status": 200,
+    "sha256": "89f28370ceedee189a491b7c6e61a0feae4cde527418ed3b6eeb162a19ce59af"
+  },
+  "matrix.pdf": {
+    "status": 200,
+    "sha256": "a990856be9a76eb8f95dc6c6d3d56d778d187c9ae912166d59c9e433194abbfb"
+  },
+  "gaps.json": {
+    "status": 200,
+    "sha256": "602adf0e3c2a615cfc88e5b3c47a524a078f13c0c245071868b5e00c94ea64da"
+  },
+  "gaps.csv": {
+    "status": 200,
+    "sha256": "f0ee221dcfe4abf1bea9dedadf1f8330cca94f89f3e385530645fc1ac513c88b"
+  },
+  "gaps.md": {
+    "status": 200,
+    "sha256": "6d953bc6f48e51d6e1af1ccf11eda5001f67ce9adebda0b756d7b4fafc0c94b0"
+  },
+  "gaps.pdf": {
+    "status": 200,
+    "sha256": "bdf77a0e6fcfa680a3e3b425c36f7526466577f0c42a566a73c22acde8f9742c"
+  },
+  "workflow.json": {
+    "status": 200,
+    "sha256": "66b22bbb3e35d75c94e59b18ebeab3a04d80caa3c30252c6c0711dfae719f2f4"
+  },
+  "workflow.csv": {
+    "status": 200,
+    "sha256": "8ae2f89407595f3ffba7947a78e0f730534d63373f33367d289cb87a83e30452"
+  },
+  "workflow.md": {
+    "status": 200,
+    "sha256": "d410a7b76096b9f92fe654bc1eb92e59d0c3f9514187c04252eda03f79d2fd3c"
+  },
+  "workflow.pdf": {
+    "status": 200,
+    "sha256": "76fd050b2b8a3ec92079953018f8879fc2b78166843c9d221c8244b2c9347f53"
+  }
+}

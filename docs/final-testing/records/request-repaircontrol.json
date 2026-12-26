@@ -1,0 +1,140 @@
+{
+  "workspace_id": 2,
+  "owner_id": 1,
+  "request_key": "821aba33-281a-4650-b91e-2b3185da684d",
+  "objective": "Controlled software test only. Exercise detection of excessive neighbors after undersampling and request renewed review.",
+  "kind": "reproduction",
+  "inputs": {
+    "workspace_id": 2,
+    "objective": "Controlled software test only. Exercise detection of excessive neighbors after undersampling and request renewed review.",
+    "workflow_type": "reproduction",
+    "paper_ids": [
+      3
+    ],
+    "claim_id": "8aad33fb-3b12-45cc-883c-dd81af202792",
+    "dataset_version_id": "adbf2d14-8c85-4313-ad21-28b2f7932be8",
+    "baseline_id": null,
+    "gap_id": null,
+    "settings": {
+      "features": [
+        "x",
+        "z"
+      ],
+      "split_configuration": {
+        "strategy": "stratified",
+        "test_size": 0.2,
+        "validation_size": 0.15,
+        "folds": 5,
+        "random_seed": 42,
+        "group_column": null,
+        "time_column": null
+      },
+      "algorithm": "knn",
+      "hyperparameters": {
+        "n_neighbors": 20
+      },
+      "preprocessing": {
+        "missing_values": "median",
+        "scaling": "standard",
+        "encoding": "one_hot",
+        "categorical": [],
+        "numeric": [],
+        "balance": "under",
+        "outliers": "none",
+        "remove_constants": false,
+        "pca": null
+      },
+      "evaluation_metrics": [
+        "accuracy",
+        "balanced_accuracy"
+      ],
+      "verification_tolerance": {
+        "accuracy": 0.02,
+        "balanced_accuracy": 0.02
+      },
+      "assumptions": [],
+      "methodology_deviations": [],
+      "positive_label": null
+    },
+    "depth": 6,
+    "mode": "automatic",
+    "discovery_provider": null,
+    "use_ai": false,
+    "memory": true,
+    "reflection": true,
+    "budget": {
+      "tool_calls": 300,
+      "steps": 80,
+      "llm_calls": 3,
+      "tokens": 32000,
+      "external": 6,
+      "retrievals": 8,
+      "graph_depth": 1,
+      "repairs": 1,
+      "runs": 2,
+      "trials": 12,
+      "seconds": 2400,
+      "concurrent": 1,
+      "artifact_mb": 512
+    },
+    "search": {
+      "metric": null,
+      "sampler": "tpe",
+      "seed": 42,
+      "trials": 10,
+      "seconds": 1200,
+      "candidates": []
+    },
+    "request_key": "821aba33-281a-4650-b91e-2b3185da684d"
+  },
+  "status": "draft",
+  "stage": "discovery",
+  "state": {
+    "plan": [
+      "discovery",
+      "retrieval",
+      "data",
+      "methodology",
+      "coding",
+      "submission",
+      "observation",
+      "verification",
+      "report"
+    ],
+    "baseline_id": null,
+    "snapshot_id": null,
+    "gate_id": null,
+    "job_ids": [],
+    "active_id": null,
+    "results": [],
+    "study_id": null,
+    "hypothesis_id": null,
+    "verification_id": null,
+    "evidence": [],
+    "retries": {},
+    "focus": "measurement",
+    "resume_status": null,
+    "reserved": {}
+  },
+  "limits": {
+    "tool_calls": 300,
+    "steps": 80,
+    "llm_calls": 3,
+    "tokens": 32000,
+    "external": 6,
+    "retrievals": 8,
+    "graph_depth": 1,
+    "repairs": 1,
+    "runs": 2,
+    "trials": 12,
+    "seconds": 2400,
+    "concurrent": 1,
+    "artifact_mb": 512
+  },
+  "used": {},
+  "reason": "",
+  "updated_at": "2026-12-22T09:19:18.051224+00:00",
+  "revision": 1,
+  "id": "10c9ad17-befd-4ea4-9071-a2e4834f4f30",
+  "created_at": "2026-12-22T09:19:18.051266+00:00"
+}

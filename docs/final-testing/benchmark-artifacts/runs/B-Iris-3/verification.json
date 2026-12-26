@@ -1,0 +1,1627 @@
+{
+  "id": "df5d5db7-8600-4f6b-b771-9322a4381c76",
+  "run_id": "3f6233fb-6daa-4e7a-bd3e-368d7bb7d3f7",
+  "claim_id": "b3c951ce-57e5-4475-9c95-e4b57b2a84e7",
+  "status": "inconclusive",
+  "created_at": "2026-12-22T09:17:00.821645+00:00",
+  "paper": "Feature Standardization and K-Means Clustering on Iris and Wine",
+  "claims": [
+    {
+      "id": "b3c951ce-57e5-4475-9c95-e4b57b2a84e7",
+      "version": 1,
+      "review": "pending",
+      "reported": {
+        "claim_text": "Iris\nat k=3 achieves silhouette 0.459948",
+        "claim_type": "performance",
+        "algorithm": "KMeans",
+        "dataset": "Iris",
+        "metric": "silhouette",
+        "reported_value": 0.459948,
+        "unit": null,
+        "experimental_settings": {
+          "init": "k-means++",
+          "n_init": "10",
+          "random_state": "42",
+          "max_iter": "300",
+          "tol": "0.0001",
+          "algorithm": "lloyd",
+          "scaling": "standard",
+          "metric": "euclidean",
+          "split": "full",
+          "n_clusters": "3"
+        },
+        "testable": true,
+        "missing_information": [],
+        "basis": "reported"
+      },
+      "evidence": [
+        {
+          "page_number": 2,
+          "section": "Results",
+          "evidence_text": "Iris\nat k=3 achieves silhouette 0.459948"
+        },
+        {
+          "page_number": 1,
+          "section": "Experimental Setup",
+          "evidence_text": "KMeans: init=k-means++, n_init=10, random_state=42, max_iter=300, tol=0.0001, algorithm=lloyd. Fit"
+        },
+        {
+          "page_number": 1,
+          "section": "Dataset Description",
+          "evidence_text": "Apply StandardScaler (with_mean=True, with_std=True) to the entire unlabeled feature matrix before clustering."
+        },
+        {
+          "page_number": 1,
+          "section": "Experimental Setup",
+          "evidence_text": "silhouette_score(X, predicted_labels, metric=euclidean)"
+        },
+        {
+          "page_number": 1,
+          "section": "Dataset Description",
+          "evidence_text": "Use all rows and all feature columns; do not shuffle, split, deduplicate, impute or remove\noutliers."
+        },
+        {
+          "page_number": 1,
+          "section": "Dataset Description",
+          "evidence_text": "Target labels are excluded\nfrom all computations."
+        },
+        {
+          "page_number": 1,
+          "section": "Experimental Setup",
+          "evidence_text": "Runtime: Python 3.12.16, scikit-learn 1.8.0, NumPy 2.3.5. One CPU thread requested."
+        }
+      ]
+    }
+  ],
+  "comparison": [
+    {
+      "claim_id": "b3c951ce-57e5-4475-9c95-e4b57b2a84e7",
+      "metric": "silhouette",
+      "original_value": 0.459948,
+      "original_unit": null,
+      "measured": 0.45994823920518646,
+      "difference": {
+        "published": 0.459948,
+        "observed": 0.45994823920518646,
+        "signed": 2.39205e-07,
+        "absolute": 2.39205e-07,
+        "relative": 5.200696600485272e-07,
+        "unit": "native",
+        "tolerance": 0.02,
+        "within": true,
+        "direction": "higher"
+      },
+      "aggregate": {
+        "n": 1,
+        "seeds": 1,
+        "mean": 0.45994823920518646,
+        "std": null,
+        "min": 0.45994823920518646,
+        "max": 0.45994823920518646,
+        "confidence_interval": null
+      },
+      "aggregate_difference": {
+        "published": 0.459948,
+        "observed": 0.45994823920518646,
+        "signed": 2.39205e-07,
+        "absolute": 2.39205e-07,
+        "relative": 5.200696600485272e-07,
+        "unit": "native",
+        "tolerance": 0.02,
+        "within": true,
+        "direction": "higher"
+      },
+      "status": "inconclusive",
+      "comparability": {
+        "grade": "incompatible_experimental_setup",
+        "missing": [
+          "dataset",
+          "dataset_version",
+          "features",
+          "hardware",
+          "hyperparameters",
+          "protocol",
+          "samples",
+          "statistics",
+          "target_column",
+          "task"
+        ],
+        "different": [
+          "metric_definition",
+          "preprocessing",
+          "software_dependencies",
+          "split"
+        ],
+        "reported": {
+          "dataset": [
+            "iris",
+            "wine"
+          ],
+          "dataset_version": [],
+          "samples": [],
+          "algorithm": [
+            "kmeans"
+          ],
+          "task": [],
+          "target_column": [],
+          "features": [],
+          "split": [
+            "useallrowsandallfeaturecolumns;donotshuffle,split,deduplicate,imputeorremoveoutliers"
+          ],
+          "protocol": [],
+          "random_seed": [
+            "42"
+          ],
+          "metric_definition": [
+            "silhouette_score_x_predicted_labels_metric_euclidean"
+          ],
+          "hyperparameters": [
+            "init=k-means++,n_init=10,random_state=42,max_iter=300,tol=0.0001,algorithm=lloyd.fit",
+            "k=2",
+            "k=3"
+          ],
+          "preprocessing": [
+            "applystandardscaler(with_mean=true,with_std=true)totheentireunlabeledfeaturematrixbeforeclustering"
+          ],
+          "hardware": [],
+          "software_dependencies": [
+            "runtime:python3.12.16,scikit-learn1.8.0,numpy2.3.5.onecputhreadrequested"
+          ],
+          "statistics": []
+        },
+        "executed": {
+          "dataset": "Iris",
+          "dataset_version": "scikit-learn 1.5.2",
+          "samples": 150,
+          "algorithm": "kmeans",
+          "task": "clustering",
+          "target_column": "none",
+          "features": "sepal length (cm), sepal width (cm), petal length (cm), petal width (cm)",
+          "split": "full",
+          "protocol": "full",
+          "random_seed": 42,
+          "metric_definition": "silhouette",
+          "hyperparameters": "algorithm=lloyd, init=k-means++, max_iter=300, n_clusters=3, n_init=10, tol=0.0001",
+          "preprocessing": "balance=none, categorical=[], encoding=one_hot, missing_values=median, numeric=['sepal length (cm)', 'sepal width (cm)', 'petal length (cm)', 'petal width (cm)'], outliers=none, pca=None, remove_constants=False, scaling=standard",
+          "hardware": "aarch64",
+          "software_dependencies": "numpy=2.2.6, pandas=2.3.3, scikit-learn=1.5.2, scipy=1.13.1",
+          "statistics": "single evaluation"
+        },
+        "phase_two": {
+          "status": "not_directly_comparable",
+          "different": [
+            "split",
+            "metric_definition",
+            "preprocessing"
+          ],
+          "missing": [
+            "dataset",
+            "dataset_version",
+            "protocol",
+            "task",
+            "hyperparameters",
+            "statistics"
+          ],
+          "reasons": [
+            "Silhouette depends on distances in the fitted feature space. Scores across preprocessing choices cannot establish model superiority.",
+            "Different split",
+            "Different metric_definition",
+            "Different preprocessing",
+            "Missing or ambiguous dataset",
+            "Missing or ambiguous dataset_version",
+            "Missing or ambiguous protocol",
+            "Missing or ambiguous task",
+            "Missing or ambiguous hyperparameters",
+            "Missing or ambiguous statistics"
+          ]
+        }
+      },
+      "explanation": [
+        "Different metric_definition",
+        "Different preprocessing",
+        "Different software_dependencies",
+        "Different split",
+        "Missing or ambiguous dataset",
+        "Missing or ambiguous dataset_version",
+        "Missing or ambiguous features",
+        "Missing or ambiguous hardware",
+        "Missing or ambiguous hyperparameters",
+        "Missing or ambiguous protocol",
+        "Missing or ambiguous samples",
+        "Missing or ambiguous statistics",
+        "Missing or ambiguous target_column",
+        "Missing or ambiguous task",
+        "Metric needs an accepted, literal source citation"
+      ]
+    }
+  ],
+  "discrepancies": [
+    {
+      "setting": "metric_definition",
+      "claim_id": "b3c951ce-57e5-4475-9c95-e4b57b2a84e7",
+      "observed_difference": {
+        "published": 0.459948,
+        "observed": 0.45994823920518646,
+        "signed": 2.39205e-07,
+        "absolute": 2.39205e-07,
+        "relative": 5.200696600485272e-07,
+        "unit": "native",
+        "tolerance": 0.02,
+        "within": true,
+        "direction": "higher"
+      },
+      "basis": "documented mismatch",
+      "evidence": {
+        "reported": [
+          "silhouette_score_x_predicted_labels_metric_euclidean"
+        ],
+        "actual": "silhouette"
+      },
+      "recommendation": "Review the cited methods and confirm metric definition. Its effect is hypothetical."
+    },
+    {
+      "setting": "preprocessing",
+      "claim_id": "b3c951ce-57e5-4475-9c95-e4b57b2a84e7",
+      "observed_difference": {
+        "published": 0.459948,
+        "observed": 0.45994823920518646,
+        "signed": 2.39205e-07,
+        "absolute": 2.39205e-07,
+        "relative": 5.200696600485272e-07,
+        "unit": "native",
+        "tolerance": 0.02,
+        "within": true,
+        "direction": "higher"
+      },
+      "basis": "documented mismatch",
+      "evidence": {
+        "reported": [
+          "applystandardscaler(with_mean=true,with_std=true)totheentireunlabeledfeaturematrixbeforeclustering"
+        ],
+        "actual": "balance=none, categorical=[], encoding=one_hot, missing_values=median, numeric=['sepal length (cm)', 'sepal width (cm)', 'petal length (cm)', 'petal width (cm)'], outliers=none, pca=None, remove_constants=False, scaling=standard"
+      },
+      "recommendation": "Review the cited methods and confirm preprocessing. Its effect is hypothetical."
+    },
+    {
+      "setting": "software_dependencies",
+      "claim_id": "b3c951ce-57e5-4475-9c95-e4b57b2a84e7",
+      "observed_difference": {
+        "published": 0.459948,
+        "observed": 0.45994823920518646,
+        "signed": 2.39205e-07,
+        "absolute": 2.39205e-07,
+        "relative": 5.200696600485272e-07,
+        "unit": "native",
+        "tolerance": 0.02,
+        "within": true,
+        "direction": "higher"
+      },
+      "basis": "documented mismatch",
+      "evidence": {
+        "reported": [
+          "runtime:python3.12.16,scikit-learn1.8.0,numpy2.3.5.onecputhreadrequested"
+        ],
+        "actual": "numpy=2.2.6, pandas=2.3.3, scikit-learn=1.5.2, scipy=1.13.1"
+      },
+      "recommendation": "Review the cited methods and confirm software dependencies. Its effect is hypothetical."
+    },
+    {
+      "setting": "split",
+      "claim_id": "b3c951ce-57e5-4475-9c95-e4b57b2a84e7",
+      "observed_difference": {
+        "published": 0.459948,
+        "observed": 0.45994823920518646,
+        "signed": 2.39205e-07,
+        "absolute": 2.39205e-07,
+        "relative": 5.200696600485272e-07,
+        "unit": "native",
+        "tolerance": 0.02,
+        "within": true,
+        "direction": "higher"
+      },
+      "basis": "documented mismatch",
+      "evidence": {
+        "reported": [
+          "useallrowsandallfeaturecolumns;donotshuffle,split,deduplicate,imputeorremoveoutliers"
+        ],
+        "actual": "full"
+      },
+      "recommendation": "Review the cited methods and confirm split. Its effect is hypothetical."
+    },
+    {
+      "setting": "dataset",
+      "claim_id": "b3c951ce-57e5-4475-9c95-e4b57b2a84e7",
+      "observed_difference": {
+        "published": 0.459948,
+        "observed": 0.45994823920518646,
+        "signed": 2.39205e-07,
+        "absolute": 2.39205e-07,
+        "relative": 5.200696600485272e-07,
+        "unit": "native",
+        "tolerance": 0.02,
+        "within": true,
+        "direction": "higher"
+      },
+      "basis": "missing evidence",
+      "evidence": {
+        "reported": [
+          "iris",
+          "wine"
+        ],
+        "actual": "Iris"
+      },
+      "recommendation": "Review the cited methods and confirm dataset. Its effect is hypothetical."
+    },
+    {
+      "setting": "dataset_version",
+      "claim_id": "b3c951ce-57e5-4475-9c95-e4b57b2a84e7",
+      "observed_difference": {
+        "published": 0.459948,
+        "observed": 0.45994823920518646,
+        "signed": 2.39205e-07,
+        "absolute": 2.39205e-07,
+        "relative": 5.200696600485272e-07,
+        "unit": "native",
+        "tolerance": 0.02,
+        "within": true,
+        "direction": "higher"
+      },
+      "basis": "missing evidence",
+      "evidence": {
+        "reported": [],
+        "actual": "scikit-learn 1.5.2"
+      },
+      "recommendation": "Review the cited methods and confirm dataset version. Its effect is hypothetical."
+    },
+    {
+      "setting": "features",
+      "claim_id": "b3c951ce-57e5-4475-9c95-e4b57b2a84e7",
+      "observed_difference": {
+        "published": 0.459948,
+        "observed": 0.45994823920518646,
+        "signed": 2.39205e-07,
+        "absolute": 2.39205e-07,
+        "relative": 5.200696600485272e-07,
+        "unit": "native",
+        "tolerance": 0.02,
+        "within": true,
+        "direction": "higher"
+      },
+      "basis": "missing evidence",
+      "evidence": {
+        "reported": [],
+        "actual": "sepal length (cm), sepal width (cm), petal length (cm), petal width (cm)"
+      },
+      "recommendation": "Review the cited methods and confirm features. Its effect is hypothetical."
+    },
+    {
+      "setting": "hardware",
+      "claim_id": "b3c951ce-57e5-4475-9c95-e4b57b2a84e7",
+      "observed_difference": {
+        "published": 0.459948,
+        "observed": 0.45994823920518646,
+        "signed": 2.39205e-07,
+        "absolute": 2.39205e-07,
+        "relative": 5.200696600485272e-07,
+        "unit": "native",
+        "tolerance": 0.02,
+        "within": true,
+        "direction": "higher"
+      },
+      "basis": "missing evidence",
+      "evidence": {
+        "reported": [],
+        "actual": "aarch64"
+      },
+      "recommendation": "Review the cited methods and confirm hardware. Its effect is hypothetical."
+    },
+    {
+      "setting": "hyperparameters",
+      "claim_id": "b3c951ce-57e5-4475-9c95-e4b57b2a84e7",
+      "observed_difference": {
+        "published": 0.459948,
+        "observed": 0.45994823920518646,
+        "signed": 2.39205e-07,
+        "absolute": 2.39205e-07,
+        "relative": 5.200696600485272e-07,
+        "unit": "native",
+        "tolerance": 0.02,
+        "within": true,
+        "direction": "higher"
+      },
+      "basis": "missing evidence",
+      "evidence": {
+        "reported": [
+          "init=k-means++,n_init=10,random_state=42,max_iter=300,tol=0.0001,algorithm=lloyd.fit",
+          "k=2",
+          "k=3"
+        ],
+        "actual": "algorithm=lloyd, init=k-means++, max_iter=300, n_clusters=3, n_init=10, tol=0.0001"
+      },
+      "recommendation": "Review the cited methods and confirm hyperparameters. Its effect is hypothetical."
+    },
+    {
+      "setting": "protocol",
+      "claim_id": "b3c951ce-57e5-4475-9c95-e4b57b2a84e7",
+      "observed_difference": {
+        "published": 0.459948,
+        "observed": 0.45994823920518646,
+        "signed": 2.39205e-07,
+        "absolute": 2.39205e-07,
+        "relative": 5.200696600485272e-07,
+        "unit": "native",
+        "tolerance": 0.02,
+        "within": true,
+        "direction": "higher"
+      },
+      "basis": "missing evidence",
+      "evidence": {
+        "reported": [],
+        "actual": "full"
+      },
+      "recommendation": "Review the cited methods and confirm protocol. Its effect is hypothetical."
+    },
+    {
+      "setting": "samples",
+      "claim_id": "b3c951ce-57e5-4475-9c95-e4b57b2a84e7",
+      "observed_difference": {
+        "published": 0.459948,
+        "observed": 0.45994823920518646,
+        "signed": 2.39205e-07,
+        "absolute": 2.39205e-07,
+        "relative": 5.200696600485272e-07,
+        "unit": "native",
+        "tolerance": 0.02,
+        "within": true,
+        "direction": "higher"
+      },
+      "basis": "missing evidence",
+      "evidence": {
+        "reported": [],
+        "actual": 150
+      },
+      "recommendation": "Review the cited methods and confirm samples. Its effect is hypothetical."
+    },
+    {
+      "setting": "statistics",
+      "claim_id": "b3c951ce-57e5-4475-9c95-e4b57b2a84e7",
+      "observed_difference": {
+        "published": 0.459948,
+        "observed": 0.45994823920518646,
+        "signed": 2.39205e-07,
+        "absolute": 2.39205e-07,
+        "relative": 5.200696600485272e-07,
+        "unit": "native",
+        "tolerance": 0.02,
+        "within": true,
+        "direction": "higher"
+      },
+      "basis": "missing evidence",
+      "evidence": {
+        "reported": [],
+        "actual": "single evaluation"
+      },
+      "recommendation": "Review the cited methods and confirm statistics. Its effect is hypothetical."
+    },
+    {
+      "setting": "target_column",
+      "claim_id": "b3c951ce-57e5-4475-9c95-e4b57b2a84e7",
+      "observed_difference": {
+        "published": 0.459948,
+        "observed": 0.45994823920518646,
+        "signed": 2.39205e-07,
+        "absolute": 2.39205e-07,
+        "relative": 5.200696600485272e-07,
+        "unit": "native",
+        "tolerance": 0.02,
+        "within": true,
+        "direction": "higher"
+      },
+      "basis": "missing evidence",
+      "evidence": {
+        "reported": [],
+        "actual": "none"
+      },
+      "recommendation": "Review the cited methods and confirm target column. Its effect is hypothetical."
+    },
+    {
+      "setting": "task",
+      "claim_id": "b3c951ce-57e5-4475-9c95-e4b57b2a84e7",
+      "observed_difference": {
+        "published": 0.459948,
+        "observed": 0.45994823920518646,
+        "signed": 2.39205e-07,
+        "absolute": 2.39205e-07,
+        "relative": 5.200696600485272e-07,
+        "unit": "native",
+        "tolerance": 0.02,
+        "within": true,
+        "direction": "higher"
+      },
+      "basis": "missing evidence",
+      "evidence": {
+        "reported": [],
+        "actual": "clustering"
+      },
+      "recommendation": "Review the cited methods and confirm task. Its effect is hypothetical."
+    },
+    {
+      "setting": "protocol review",
+      "basis": "documented deviation",
+      "evidence": "Software versions differ from fixture. The worker pins Python 3.11, NumPy 2.2.6 and scikit-learn 1.5.2.",
+      "recommendation": "Inspect the approved version and cited methods. The impact is unknown."
+    },
+    {
+      "setting": "Repeated features",
+      "basis": "hypothesis",
+      "evidence": "Multiple records have identical inputs",
+      "recommendation": "Check source independence before splitting"
+    }
+  ],
+  "configuration": {
+    "features": [
+      "sepal length (cm)",
+      "sepal width (cm)",
+      "petal length (cm)",
+      "petal width (cm)"
+    ],
+    "split_configuration": {
+      "strategy": "full",
+      "test_size": 0.2,
+      "validation_size": 0.15,
+      "folds": 5,
+      "random_seed": 42,
+      "group_column": null,
+      "time_column": null
+    },
+    "algorithm": "kmeans",
+    "hyperparameters": {
+      "n_clusters": 3,
+      "init": "k-means++",
+      "n_init": 10,
+      "max_iter": 300,
+      "tol": 0.0001,
+      "algorithm": "lloyd"
+    },
+    "preprocessing": {
+      "missing_values": "median",
+      "scaling": "standard",
+      "encoding": "one_hot",
+      "categorical": [],
+      "numeric": [
+        "sepal length (cm)",
+        "sepal width (cm)",
+        "petal length (cm)",
+        "petal width (cm)"
+      ],
+      "balance": "none",
+      "outliers": "none",
+      "remove_constants": false,
+      "pca": null
+    },
+    "evaluation_metrics": [
+      "silhouette"
+    ],
+    "verification_tolerance": {
+      "silhouette": 0.02
+    },
+    "assumptions": [
+      "Synthetic software fixture only. Retain all rows and all unlabeled numeric features. No missing cells to impute.",
+      "Confirm preprocessing against the cited methods."
+    ],
+    "methodology_deviations": [
+      "Software versions differ from fixture. The worker pins Python 3.11, NumPy 2.2.6 and scikit-learn 1.5.2."
+    ],
+    "positive_label": null,
+    "experiment_id": "7dd9a6b9-94a2-4d77-8a91-ea63c3571903",
+    "version": 1,
+    "workspace_id": 1,
+    "paper_id": 2,
+    "paper_title": "Feature Standardization and K-Means Clustering on Iris and Wine",
+    "paper_sha256": "ca194b55c113bde62235523c3c72e4f0a9865665f89e8139f773c992fdc5b539",
+    "claim_id": "b3c951ce-57e5-4475-9c95-e4b57b2a84e7",
+    "objective": "Iris\nat k=3 achieves silhouette 0.459948",
+    "dataset_id": "7a1bbae2-2085-48a3-8270-c09a28c70fde",
+    "dataset_version": 1,
+    "dataset": {
+      "id": "7a1bbae2-2085-48a3-8270-c09a28c70fde",
+      "workspace_id": 1,
+      "owner_id": 1,
+      "name": "Iris",
+      "description": "",
+      "archived": false,
+      "version": 1,
+      "version_id": "65de1234-7c92-4707-99ee-3b20cb4db65a",
+      "paper_id": null,
+      "claim_id": null,
+      "created_at": "2026-12-22T09:12:32.653221+00:00",
+      "status": "analyzed",
+      "sha256": "9e9a173037b493d682c174f608f9bbeb86787eb5484c3d917f50a0fefa2231f8",
+      "filename": "Iris.csv",
+      "format": "csv",
+      "bytes": 2470,
+      "table_hash": "39d616cb483f706f6bd3386f2dd6535f84c17cb16db0125b7a2aafce740ec280",
+      "source": {
+        "provider": "upload",
+        "version": "scikit-learn 1.5.2",
+        "license": ""
+      },
+      "task_type": "clustering",
+      "target_column": null,
+      "rows": 150,
+      "features": 4,
+      "warnings": 2
+    },
+    "task_type": "clustering",
+    "target_column": null,
+    "baseline": "kmeans",
+    "quality_hash": "a26faeba6b39bbf140adbe97108e5a18fc220d1cd4c318842006a272a81b1afc",
+    "split_id": "2a1b4b91-0a00-4016-9cf0-ddf333cdca94",
+    "split_hash": "c6ab2867a528766d1a64627261e932fb00b4a92943306950a25eca52b261787f",
+    "leakage": [
+      {
+        "title": "Repeated features",
+        "columns": [],
+        "records": 1,
+        "evidence": "Multiple records have identical inputs",
+        "recommendation": "Check source independence before splitting",
+        "basis": "potential",
+        "severity": "warning",
+        "review_status": "pending"
+      }
+    ],
+    "origins": {
+      "features": "user specified",
+      "split_configuration.strategy": "user specified",
+      "split_configuration.test_size": "proposed assumption",
+      "split_configuration.validation_size": "proposed assumption",
+      "split_configuration.folds": "proposed assumption",
+      "split_configuration.random_seed": "user specified",
+      "split_configuration.group_column": "proposed assumption",
+      "split_configuration.time_column": "proposed assumption",
+      "algorithm": "user specified",
+      "hyperparameters.n_clusters": "user specified",
+      "hyperparameters.init": "user specified",
+      "hyperparameters.n_init": "user specified",
+      "hyperparameters.max_iter": "user specified",
+      "hyperparameters.tol": "user specified",
+      "hyperparameters.algorithm": "user specified",
+      "preprocessing.missing_values": "proposed assumption",
+      "preprocessing.scaling": "user specified",
+      "preprocessing.encoding": "proposed assumption",
+      "preprocessing.categorical": "proposed assumption",
+      "preprocessing.numeric": "proposed assumption",
+      "preprocessing.balance": "proposed assumption",
+      "preprocessing.outliers": "proposed assumption",
+      "preprocessing.remove_constants": "proposed assumption",
+      "preprocessing.pca": "proposed assumption",
+      "evaluation_metrics": "user specified",
+      "verification_tolerance.silhouette": "user specified",
+      "assumptions": "user specified",
+      "methodology_deviations": "user specified",
+      "positive_label": "proposed assumption",
+      "task_type": "user specified",
+      "target_column": "user specified",
+      "dataset_id": "user specified",
+      "objective": "reported",
+      "published_results": "reported",
+      "dependencies": "proposed assumption",
+      "resources": "proposed assumption",
+      "baseline": "proposed assumption"
+    },
+    "published_results": [
+      {
+        "id": "b3c951ce-57e5-4475-9c95-e4b57b2a84e7",
+        "version": 1,
+        "review": "pending",
+        "reported": {
+          "claim_text": "Iris\nat k=3 achieves silhouette 0.459948",
+          "claim_type": "performance",
+          "algorithm": "KMeans",
+          "dataset": "Iris",
+          "metric": "silhouette",
+          "reported_value": 0.459948,
+          "unit": null,
+          "experimental_settings": {
+            "init": "k-means++",
+            "n_init": "10",
+            "random_state": "42",
+            "max_iter": "300",
+            "tol": "0.0001",
+            "algorithm": "lloyd",
+            "scaling": "standard",
+            "metric": "euclidean",
+            "split": "full",
+            "n_clusters": "3"
+          },
+          "testable": true,
+          "missing_information": [],
+          "basis": "reported"
+        },
+        "evidence": [
+          {
+            "page_number": 2,
+            "section": "Results",
+            "evidence_text": "Iris\nat k=3 achieves silhouette 0.459948"
+          },
+          {
+            "page_number": 1,
+            "section": "Experimental Setup",
+            "evidence_text": "KMeans: init=k-means++, n_init=10, random_state=42, max_iter=300, tol=0.0001, algorithm=lloyd. Fit"
+          },
+          {
+            "page_number": 1,
+            "section": "Dataset Description",
+            "evidence_text": "Apply StandardScaler (with_mean=True, with_std=True) to the entire unlabeled feature matrix before clustering."
+          },
+          {
+            "page_number": 1,
+            "section": "Experimental Setup",
+            "evidence_text": "silhouette_score(X, predicted_labels, metric=euclidean)"
+          },
+          {
+            "page_number": 1,
+            "section": "Dataset Description",
+            "evidence_text": "Use all rows and all feature columns; do not shuffle, split, deduplicate, impute or remove\noutliers."
+          },
+          {
+            "page_number": 1,
+            "section": "Dataset Description",
+            "evidence_text": "Target labels are excluded\nfrom all computations."
+          },
+          {
+            "page_number": 1,
+            "section": "Experimental Setup",
+            "evidence_text": "Runtime: Python 3.12.16, scikit-learn 1.8.0, NumPy 2.3.5. One CPU thread requested."
+          }
+        ]
+      }
+    ],
+    "sources": {
+      "retrieved": [
+        {
+          "chunk_id": "1e72d27a-b887-501d-8fc9-ffece0cb1501",
+          "paper_id": 2,
+          "paper_title": "Feature Standardization and K-Means Clustering on Iris and Wine",
+          "page_number": 2,
+          "section": "Results",
+          "evidence_text": "Iris at k=3 achieves silhouette 0.459948",
+          "content_type": "scientific_claim",
+          "source_version": 1,
+          "source_element_ids": [
+            "b3c951ce-57e5-4475-9c95-e4b57b2a84e7",
+            8
+          ],
+          "claim_id": "b3c951ce-57e5-4475-9c95-e4b57b2a84e7",
+          "review": "pending",
+          "relationships": []
+        },
+        {
+          "chunk_id": "cc34aec3-b86c-5c4c-a75a-5c2d329cda55",
+          "paper_id": 2,
+          "paper_title": "Feature Standardization and K-Means Clustering on Iris and Wine",
+          "page_number": 2,
+          "section": "Results",
+          "evidence_text": "Wine at k=3 achieves silhouette 0.284859",
+          "content_type": "scientific_claim",
+          "source_version": 1,
+          "source_element_ids": [
+            "f7f56d7b-4e1d-401e-9e99-34bf2a57f069",
+            22
+          ],
+          "claim_id": "f7f56d7b-4e1d-401e-9e99-34bf2a57f069",
+          "review": "pending",
+          "relationships": []
+        },
+        {
+          "chunk_id": "d768fe22-d177-5d98-a61e-2a9261218ffe",
+          "paper_id": 2,
+          "paper_title": "Feature Standardization and K-Means Clustering on Iris and Wine",
+          "page_number": 2,
+          "section": "Results",
+          "evidence_text": "Iris at k=2 achieves silhouette 0.581750",
+          "content_type": "scientific_claim",
+          "source_version": 1,
+          "source_element_ids": [
+            "826fe546-96ce-41aa-aee8-d4c05819d0dc",
+            1
+          ],
+          "claim_id": "826fe546-96ce-41aa-aee8-d4c05819d0dc",
+          "review": "pending",
+          "relationships": []
+        },
+        {
+          "chunk_id": "7dd91815-f787-5fa8-8dd8-78f103cce329",
+          "paper_id": 2,
+          "paper_title": "Feature Standardization and K-Means Clustering on Iris and Wine",
+          "page_number": 2,
+          "section": "Results",
+          "evidence_text": "Wine at k=2 achieves silhouette 0.259317",
+          "content_type": "scientific_claim",
+          "source_version": 1,
+          "source_element_ids": [
+            "aab0a3da-b92b-447d-874a-b7b8bce1d320",
+            15
+          ],
+          "claim_id": "aab0a3da-b92b-447d-874a-b7b8bce1d320",
+          "review": "pending",
+          "relationships": []
+        },
+        {
+          "chunk_id": "7b1d0055-4654-505b-926d-447c3d3dd88b",
+          "paper_id": 2,
+          "paper_title": "Feature Standardization and K-Means Clustering on Iris and Wine",
+          "page_number": 2,
+          "section": "Table",
+          "evidence_text": "Table 2 reports actual results obtained using the supplied protocol. Silhouette is unitless; higher values indicate\nbetter internal separation under the specified representation. Inertia is the within-cluster sum of squared\ndistances. Dataset = Iris | k = 3 | Silhouette = 0.459948 | Inertia = 139.8205 | Iterations = 4",
+          "content_type": "table",
+          "source_version": 1,
+          "source_element_ids": [
+            4
+          ],
+          "columns": [
+            "Dataset",
+            "k",
+            "Silhouette",
+            "Inertia",
+            "Iterations"
+          ],
+          "row": [
+            "Iris",
+            "3",
+            "0.459948",
+            "139.8205",
+            "4"
+          ],
+          "row_index": 1,
+          "relationships": []
+        }
+      ],
+      "facts": {
+        "preprocessing": [
+          {
+            "value": "Apply StandardScaler (with_mean=True, with_std=True) to the entire unlabeled feature matrix before clustering",
+            "page": 1,
+            "chunk_id": "a8a3f782-935c-531d-aa8b-a93b635479a7"
+          }
+        ],
+        "split": [
+          {
+            "value": "Use all rows and all feature columns; do not shuffle, split, deduplicate, impute or remove outliers",
+            "page": 1,
+            "chunk_id": "a8a3f782-935c-531d-aa8b-a93b635479a7"
+          }
+        ],
+        "training": [
+          {
+            "value": "Target labels are excluded from all computations",
+            "page": 1,
+            "chunk_id": "a8a3f782-935c-531d-aa8b-a93b635479a7"
+          }
+        ],
+        "proposed_algorithm": [
+          {
+            "value": "KMeans",
+            "page": 1,
+            "chunk_id": "59005fe9-2292-58c6-b1f1-4dd18a82cac4"
+          }
+        ],
+        "hyperparameters": [
+          {
+            "value": "init=k-means++, n_init=10, random_state=42, max_iter=300, tol=0.0001, algorithm=lloyd. Fit",
+            "page": 1,
+            "chunk_id": "59005fe9-2292-58c6-b1f1-4dd18a82cac4"
+          },
+          {
+            "value": "k=2",
+            "page": 2,
+            "chunk_id": "dac2ceae-169e-5ec5-8e76-161eb8eff7db"
+          },
+          {
+            "value": "k=3",
+            "page": 2,
+            "chunk_id": "dac2ceae-169e-5ec5-8e76-161eb8eff7db"
+          },
+          {
+            "value": "k=2",
+            "page": 2,
+            "chunk_id": "d768fe22-d177-5d98-a61e-2a9261218ffe"
+          },
+          {
+            "value": "k=3",
+            "page": 2,
+            "chunk_id": "1e72d27a-b887-501d-8fc9-ffece0cb1501"
+          },
+          {
+            "value": "k=2",
+            "page": 2,
+            "chunk_id": "7dd91815-f787-5fa8-8dd8-78f103cce329"
+          },
+          {
+            "value": "k=3",
+            "page": 2,
+            "chunk_id": "cc34aec3-b86c-5c4c-a75a-5c2d329cda55"
+          }
+        ],
+        "random_seed": [
+          {
+            "value": "42",
+            "page": 1,
+            "chunk_id": "59005fe9-2292-58c6-b1f1-4dd18a82cac4"
+          }
+        ],
+        "metric_definition": [
+          {
+            "value": "silhouette_score(X, predicted_labels, metric=euclidean)",
+            "page": 1,
+            "chunk_id": "59005fe9-2292-58c6-b1f1-4dd18a82cac4"
+          }
+        ],
+        "software_dependencies": [
+          {
+            "value": "Runtime: Python 3.12.16, scikit-learn 1.8.0, NumPy 2.3.5. One CPU thread requested",
+            "page": 1,
+            "chunk_id": "59005fe9-2292-58c6-b1f1-4dd18a82cac4"
+          }
+        ],
+        "dataset": [
+          {
+            "value": "Iris",
+            "page": 2,
+            "chunk_id": "dac2ceae-169e-5ec5-8e76-161eb8eff7db"
+          },
+          {
+            "value": "Wine",
+            "page": 2,
+            "chunk_id": "dac2ceae-169e-5ec5-8e76-161eb8eff7db"
+          },
+          {
+            "value": "Iris",
+            "page": 1,
+            "chunk_id": "f4ff7812-d2e9-5f94-bffb-e5b161aad131"
+          },
+          {
+            "value": "Wine",
+            "page": 1,
+            "chunk_id": "e53f5615-d290-5ebc-8507-95abaa641e7e"
+          },
+          {
+            "value": "Iris",
+            "page": 2,
+            "chunk_id": "8ddbe8e1-d6f4-5c29-ac16-01b158ca42ed"
+          },
+          {
+            "value": "Iris",
+            "page": 2,
+            "chunk_id": "7b1d0055-4654-505b-926d-447c3d3dd88b"
+          },
+          {
+            "value": "Wine",
+            "page": 2,
+            "chunk_id": "5f377ccd-2729-535b-bb8e-3c505137ea98"
+          },
+          {
+            "value": "Wine",
+            "page": 2,
+            "chunk_id": "dff312d6-a587-5aad-842d-0709cd9eb1a0"
+          }
+        ],
+        "metric": [
+          {
+            "value": "silhouette",
+            "page": 2,
+            "chunk_id": "dac2ceae-169e-5ec5-8e76-161eb8eff7db"
+          },
+          {
+            "value": "silhouette",
+            "page": 2,
+            "chunk_id": "d768fe22-d177-5d98-a61e-2a9261218ffe"
+          },
+          {
+            "value": "silhouette",
+            "page": 2,
+            "chunk_id": "1e72d27a-b887-501d-8fc9-ffece0cb1501"
+          },
+          {
+            "value": "silhouette",
+            "page": 2,
+            "chunk_id": "7dd91815-f787-5fa8-8dd8-78f103cce329"
+          },
+          {
+            "value": "silhouette",
+            "page": 2,
+            "chunk_id": "cc34aec3-b86c-5c4c-a75a-5c2d329cda55"
+          }
+        ],
+        "measurement": [
+          {
+            "value": "Iris at k=2 achieves silhouette 0.581750",
+            "page": 2,
+            "chunk_id": "dac2ceae-169e-5ec5-8e76-161eb8eff7db"
+          },
+          {
+            "value": "Iris at k=3 achieves silhouette 0.459948",
+            "page": 2,
+            "chunk_id": "dac2ceae-169e-5ec5-8e76-161eb8eff7db"
+          },
+          {
+            "value": "Wine at k=2 achieves silhouette 0.259317",
+            "page": 2,
+            "chunk_id": "dac2ceae-169e-5ec5-8e76-161eb8eff7db"
+          },
+          {
+            "value": "Wine at k=3 achieves silhouette 0.284859",
+            "page": 2,
+            "chunk_id": "dac2ceae-169e-5ec5-8e76-161eb8eff7db"
+          },
+          {
+            "value": "Iris at k=2 achieves silhouette 0.581750",
+            "page": 2,
+            "chunk_id": "d768fe22-d177-5d98-a61e-2a9261218ffe"
+          },
+          {
+            "value": "Iris at k=3 achieves silhouette 0.459948",
+            "page": 2,
+            "chunk_id": "1e72d27a-b887-501d-8fc9-ffece0cb1501"
+          },
+          {
+            "value": "Wine at k=2 achieves silhouette 0.259317",
+            "page": 2,
+            "chunk_id": "7dd91815-f787-5fa8-8dd8-78f103cce329"
+          },
+          {
+            "value": "Wine at k=3 achieves silhouette 0.284859",
+            "page": 2,
+            "chunk_id": "cc34aec3-b86c-5c4c-a75a-5c2d329cda55"
+          }
+        ],
+        "limitation": [
+          {
+            "value": "Limitations and research gap Standardization weights each feature by its observed variability",
+            "page": 2,
+            "chunk_id": "cbda1279-35d0-502e-b76d-aa15ef24be5c"
+          },
+          {
+            "value": "Its effect may differ across datasets, and standardized-space silhouettes are not directly interchangeable with raw-space silhouettes",
+            "page": 2,
+            "chunk_id": "cbda1279-35d0-502e-b76d-aa15ef24be5c"
+          },
+          {
+            "value": "The analysis uses only one random seed, two cluster counts, and internal scores on the fitting data",
+            "page": 2,
+            "chunk_id": "cbda1279-35d0-502e-b76d-aa15ef24be5c"
+          },
+          {
+            "value": "Repeated seeds, alternative clustering methods and external evaluation remain unexplored",
+            "page": 2,
+            "chunk_id": "cbda1279-35d0-502e-b76d-aa15ef24be5c"
+          },
+          {
+            "value": "Duplicate rows are retained and should be flagged by dataset profiling",
+            "page": 2,
+            "chunk_id": "cbda1279-35d0-502e-b76d-aa15ef24be5c"
+          }
+        ],
+        "algorithm": [
+          {
+            "value": "KMeans",
+            "page": 1,
+            "chunk_id": "1d835bcf-f59b-5c89-951d-5d23f41c1ef6"
+          },
+          {
+            "value": "KMeans",
+            "page": 1,
+            "chunk_id": "f8a1b30f-64a0-5580-b8a9-341704c5cf6f"
+          },
+          {
+            "value": "KMeans",
+            "page": 1,
+            "chunk_id": "2a25ce2e-0de1-5c7e-ab3a-68d3c66032ec"
+          },
+          {
+            "value": "KMeans",
+            "page": 1,
+            "chunk_id": "dcec7814-a007-5da7-bc38-d2aa50fa706b"
+          }
+        ]
+      },
+      "graph": [
+        {
+          "subject": "Feature Standardization and K-Means Clustering on Iris and Wine",
+          "relation": "USES_CONFIGURATION",
+          "object": "init=k-means++, n_init=10, random_state=42, max_iter=300, tol=0.0001, algorithm=lloyd. Fit",
+          "basis": "reported",
+          "chunk_id": "59005fe9-2292-58c6-b1f1-4dd18a82cac4"
+        },
+        {
+          "subject": "Feature Standardization and K-Means Clustering on Iris and Wine",
+          "relation": "USES_CONFIGURATION",
+          "object": "k=2",
+          "basis": "reported",
+          "chunk_id": "dac2ceae-169e-5ec5-8e76-161eb8eff7db"
+        },
+        {
+          "subject": "Feature Standardization and K-Means Clustering on Iris and Wine",
+          "relation": "USES_CONFIGURATION",
+          "object": "k=3",
+          "basis": "reported",
+          "chunk_id": "dac2ceae-169e-5ec5-8e76-161eb8eff7db"
+        },
+        {
+          "subject": "Feature Standardization and K-Means Clustering on Iris and Wine",
+          "relation": "USES_CONFIGURATION",
+          "object": "k=2",
+          "basis": "reported",
+          "chunk_id": "d768fe22-d177-5d98-a61e-2a9261218ffe"
+        },
+        {
+          "subject": "Runtime: Python 3.12.16, scikit-learn 1.8.0, NumPy 2.3.5. One CPU thread requested.",
+          "relation": "CONCERNS",
+          "object": "Iris",
+          "basis": "inferred",
+          "chunk_id": "d768fe22-d177-5d98-a61e-2a9261218ffe"
+        },
+        {
+          "subject": "Iris at k=2 achieves silhouette 0.581750",
+          "relation": "USES_CONFIGURATION",
+          "object": "k=2",
+          "basis": "inferred",
+          "chunk_id": "d768fe22-d177-5d98-a61e-2a9261218ffe"
+        },
+        {
+          "subject": "Feature Standardization and K-Means Clustering on Iris and Wine",
+          "relation": "USES_CONFIGURATION",
+          "object": "k=3",
+          "basis": "reported",
+          "chunk_id": "1e72d27a-b887-501d-8fc9-ffece0cb1501"
+        },
+        {
+          "subject": "Runtime: Python 3.12.16, scikit-learn 1.8.0, NumPy 2.3.5. One CPU thread requested.",
+          "relation": "CONCERNS",
+          "object": "Iris",
+          "basis": "inferred",
+          "chunk_id": "1e72d27a-b887-501d-8fc9-ffece0cb1501"
+        },
+        {
+          "subject": "Iris at k=3 achieves silhouette 0.459948",
+          "relation": "USES_CONFIGURATION",
+          "object": "k=3",
+          "basis": "inferred",
+          "chunk_id": "1e72d27a-b887-501d-8fc9-ffece0cb1501"
+        },
+        {
+          "subject": "Feature Standardization and K-Means Clustering on Iris and Wine",
+          "relation": "USES_CONFIGURATION",
+          "object": "k=2",
+          "basis": "reported",
+          "chunk_id": "7dd91815-f787-5fa8-8dd8-78f103cce329"
+        },
+        {
+          "subject": "Runtime: Python 3.12.16, scikit-learn 1.8.0, NumPy 2.3.5. One CPU thread requested.",
+          "relation": "CONCERNS",
+          "object": "Wine",
+          "basis": "inferred",
+          "chunk_id": "7dd91815-f787-5fa8-8dd8-78f103cce329"
+        },
+        {
+          "subject": "Wine at k=2 achieves silhouette 0.259317",
+          "relation": "USES_CONFIGURATION",
+          "object": "k=2",
+          "basis": "inferred",
+          "chunk_id": "7dd91815-f787-5fa8-8dd8-78f103cce329"
+        },
+        {
+          "subject": "Feature Standardization and K-Means Clustering on Iris and Wine",
+          "relation": "USES_CONFIGURATION",
+          "object": "k=3",
+          "basis": "reported",
+          "chunk_id": "cc34aec3-b86c-5c4c-a75a-5c2d329cda55"
+        },
+        {
+          "subject": "Runtime: Python 3.12.16, scikit-learn 1.8.0, NumPy 2.3.5. One CPU thread requested.",
+          "relation": "CONCERNS",
+          "object": "Wine",
+          "basis": "inferred",
+          "chunk_id": "cc34aec3-b86c-5c4c-a75a-5c2d329cda55"
+        },
+        {
+          "subject": "Wine at k=3 achieves silhouette 0.284859",
+          "relation": "USES_CONFIGURATION",
+          "object": "k=3",
+          "basis": "inferred",
+          "chunk_id": "cc34aec3-b86c-5c4c-a75a-5c2d329cda55"
+        }
+      ],
+      "requirements": "",
+      "ai": null
+    },
+    "resources": {
+      "image_id": "58664acb780406952b52c2dd9ad0ec4f72df7e35135dce0d99e16cd5ef8ad8c7",
+      "timeout": 90,
+      "memory_mb": 768,
+      "cpus": 1,
+      "pids": 64,
+      "output_bytes": 8388608,
+      "network": "none",
+      "uid": 65534,
+      "extended": false
+    },
+    "dependencies": {
+      "numpy": "2.2.6",
+      "scipy": "1.13.1",
+      "pandas": "2.3.3",
+      "scikit-learn": "1.5.2"
+    },
+    "limitations": [
+      "Floating point libraries, CPU and thread scheduling can affect repeatability.",
+      "Classification reports pool held-out predictions. Scalar metrics use the unweighted fold mean."
+    ]
+  },
+  "quality": {
+    "rows": 150,
+    "features": 4,
+    "memory_bytes": 4932,
+    "types": {
+      "numeric": 4
+    },
+    "columns": {
+      "sepal length (cm)": {
+        "type": "numeric",
+        "unique": 35,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "placeholders": {},
+        "min": 4.3,
+        "max": 7.9,
+        "mean": 5.843333333333334,
+        "median": 5.8,
+        "std": 0.828066127977863,
+        "variance": 0.6856935123042507,
+        "q1": 5.1,
+        "q3": 6.4,
+        "iqr": 1.3000000000000007,
+        "skewness": 0.3149109566369728,
+        "histogram": [
+          5,
+          11,
+          25,
+          11,
+          21,
+          16,
+          19,
+          14,
+          15,
+          6,
+          2,
+          5
+        ],
+        "edges": [
+          4.3,
+          4.6,
+          4.9,
+          5.2,
+          5.5,
+          5.8,
+          6.1,
+          6.4,
+          6.7,
+          7.0,
+          7.300000000000001,
+          7.6000000000000005,
+          7.9
+        ],
+        "iqr_outliers": 0,
+        "z_outliers": 0
+      },
+      "sepal width (cm)": {
+        "type": "numeric",
+        "unique": 23,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "placeholders": {},
+        "min": 2.0,
+        "max": 4.4,
+        "mean": 3.0573333333333337,
+        "median": 3.0,
+        "std": 0.4358662849366982,
+        "variance": 0.189979418344519,
+        "q1": 2.8,
+        "q3": 3.3,
+        "iqr": 0.5,
+        "skewness": 0.31896566471359966,
+        "histogram": [
+          1,
+          7,
+          11,
+          28,
+          10,
+          37,
+          31,
+          10,
+          9,
+          2,
+          3,
+          1
+        ],
+        "edges": [
+          2.0,
+          2.2,
+          2.4,
+          2.6,
+          2.8000000000000003,
+          3.0,
+          3.2,
+          3.4000000000000004,
+          3.6000000000000005,
+          3.8000000000000003,
+          4.0,
+          4.200000000000001,
+          4.4
+        ],
+        "iqr_outliers": 4,
+        "z_outliers": 1
+      },
+      "petal length (cm)": {
+        "type": "numeric",
+        "unique": 43,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "placeholders": {},
+        "min": 1.0,
+        "max": 6.9,
+        "mean": 3.7580000000000005,
+        "median": 4.35,
+        "std": 1.7652982332594662,
+        "variance": 3.116277852348993,
+        "q1": 1.6,
+        "q3": 5.1,
+        "iqr": 3.4999999999999996,
+        "skewness": -0.27488417975101276,
+        "histogram": [
+          24,
+          26,
+          0,
+          0,
+          3,
+          8,
+          18,
+          25,
+          18,
+          17,
+          7,
+          4
+        ],
+        "edges": [
+          1.0,
+          1.4916666666666667,
+          1.9833333333333334,
+          2.475,
+          2.966666666666667,
+          3.4583333333333335,
+          3.95,
+          4.441666666666666,
+          4.933333333333334,
+          5.425000000000001,
+          5.916666666666667,
+          6.408333333333333,
+          6.9
+        ],
+        "iqr_outliers": 0,
+        "z_outliers": 0
+      },
+      "petal width (cm)": {
+        "type": "numeric",
+        "unique": 22,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "placeholders": {},
+        "min": 0.1,
+        "max": 2.5,
+        "mean": 1.1993333333333336,
+        "median": 1.3,
+        "std": 0.7622376689603465,
+        "variance": 0.5810062639821029,
+        "q1": 0.3,
+        "q3": 1.8,
+        "iqr": 1.5,
+        "skewness": -0.10296674764898116,
+        "histogram": [
+          34,
+          14,
+          2,
+          0,
+          7,
+          8,
+          21,
+          16,
+          14,
+          11,
+          9,
+          14
+        ],
+        "edges": [
+          0.1,
+          0.3,
+          0.5,
+          0.7,
+          0.8999999999999999,
+          1.0999999999999999,
+          1.3,
+          1.5,
+          1.7,
+          1.9,
+          2.0999999999999996,
+          2.3,
+          2.5
+        ],
+        "iqr_outliers": 0,
+        "z_outliers": 0
+      }
+    },
+    "missing_rows": 0,
+    "patterns": [],
+    "duplicates": 1,
+    "repeated_features": 1,
+    "distribution": {},
+    "correlations": {
+      "sepal length (cm)": {
+        "sepal length (cm)": 1.0,
+        "sepal width (cm)": -0.11756978413300091,
+        "petal length (cm)": 0.8717537758865838,
+        "petal width (cm)": 0.8179411262715759
+      },
+      "sepal width (cm)": {
+        "sepal length (cm)": -0.11756978413300091,
+        "sepal width (cm)": 1.0,
+        "petal length (cm)": -0.4284401043305387,
+        "petal width (cm)": -0.36612593253643755
+      },
+      "petal length (cm)": {
+        "sepal length (cm)": 0.8717537758865838,
+        "sepal width (cm)": -0.4284401043305387,
+        "petal length (cm)": 1.0,
+        "petal width (cm)": 0.9628654314027961
+      },
+      "petal width (cm)": {
+        "sepal length (cm)": 0.8179411262715759,
+        "sepal width (cm)": -0.36612593253643755,
+        "petal length (cm)": 0.9628654314027961,
+        "petal width (cm)": 1.0
+      }
+    },
+    "quality": [
+      "Redundant features may include petal width (cm) and petal length (cm)"
+    ],
+    "leakage": [
+      {
+        "title": "Repeated features",
+        "columns": [],
+        "records": 1,
+        "evidence": "Multiple records have identical inputs",
+        "recommendation": "Check source independence before splitting",
+        "basis": "potential",
+        "severity": "warning",
+        "review_status": "pending"
+      }
+    ],
+    "recommendations": [
+      "Verify the unit of observation and any preprocessing done before upload.",
+      "Investigate duplicate records before removal.",
+      "Inspect outliers before choosing robust scaling or training-only clipping."
+    ],
+    "limitations": [
+      "Top 20 missing patterns and 100 classes shown. Blank and common placeholder tokens interpreted as missing.",
+      "Pearson and IQR diagnostics are exploratory. Independence and upstream fitting need review."
+    ]
+  },
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "checks": [
+      "Pydantic settings",
+      "split integrity",
+      "AST",
+      "imports",
+      "template",
+      "Ruff"
+    ],
+    "code_hash": "a88ef4ff5abcd89ed6620f1ed6076e068eb0da5ac2b862679a0bca6e95604ecc",
+    "template_version": 1
+  },
+  "completed_at": "2026-12-22T09:16:48.504811+00:00",
+  "metrics": {
+    "silhouette": {
+      "value": 0.45994823920518646,
+      "status": "measured",
+      "folds": [
+        0.45994823920518646
+      ],
+      "aggregation": "unweighted fold mean",
+      "split": "full",
+      "definition": "Euclidean, noise counts as a cluster"
+    }
+  },
+  "manifest": {
+    "image_id": "58664acb780406952b52c2dd9ad0ec4f72df7e35135dce0d99e16cd5ef8ad8c7",
+    "review": {
+      "decision": "approved",
+      "reviewed_by": 1,
+      "reviewed_at": "2026-12-22T09:16:34.863875+00:00",
+      "note": "Explicit human decision in session: I approve these eight frozen runs only. Batch SHA-256 5ae4f93639ff5fc7e1f9d2dc83f8d1c4e261bad89224d0a31aaef1bf765e0ed2. One execution only.",
+      "warning_review": "acknowledged",
+      "findings": [
+        {
+          "title": "Repeated features",
+          "columns": [],
+          "records": 1,
+          "evidence": "Multiple records have identical inputs",
+          "recommendation": "Check source independence before splitting",
+          "basis": "potential",
+          "severity": "warning",
+          "review_status": "pending"
+        }
+      ]
+    },
+    "limits": {
+      "image_id": "58664acb780406952b52c2dd9ad0ec4f72df7e35135dce0d99e16cd5ef8ad8c7",
+      "timeout": 90,
+      "memory_mb": 768,
+      "cpus": 1,
+      "pids": 64,
+      "output_bytes": 8388608,
+      "network": "none",
+      "uid": 65534,
+      "extended": false
+    },
+    "approval_id": "aae919b8-c00c-4b82-b8bb-af26b5a9f881",
+    "fingerprint": "433cab9acd87dde93264acfe07348cc7023f0663e1cf2da89d730b2736f6e5be",
+    "config_version": 1,
+    "code_hash": "a88ef4ff5abcd89ed6620f1ed6076e068eb0da5ac2b862679a0bca6e95604ecc",
+    "dataset_sha256": "9e9a173037b493d682c174f608f9bbeb86787eb5484c3d917f50a0fefa2231f8",
+    "mounted_table_sha256": "39d616cb483f706f6bd3386f2dd6535f84c17cb16db0125b7a2aafce740ec280",
+    "split_hash": "c6ab2867a528766d1a64627261e932fb00b4a92943306950a25eca52b261787f",
+    "preflight_attempts": 1,
+    "resources": {
+      "training_seconds": 0.009682311000005939,
+      "inference_seconds": 2.919999815276242e-07,
+      "seconds": 0.012099827000042751,
+      "cpu_seconds": 0.611745,
+      "peak_kib": 157564
+    },
+    "environment": {
+      "python": "3.11.18",
+      "machine": "aarch64",
+      "versions": {
+        "numpy": "2.2.6",
+        "pandas": "2.3.3",
+        "scikit-learn": "1.5.2",
+        "scipy": "1.13.1"
+      }
+    },
+    "classes": []
+  },
+  "runs": [
+    {
+      "id": "3f6233fb-6daa-4e7a-bd3e-368d7bb7d3f7",
+      "seed": 42,
+      "metrics": {
+        "silhouette": {
+          "value": 0.45994823920518646,
+          "status": "measured",
+          "folds": [
+            0.45994823920518646
+          ],
+          "aggregation": "unweighted fold mean",
+          "split": "full",
+          "definition": "Euclidean, noise counts as a cluster"
+        }
+      }
+    }
+  ],
+  "limitations": [
+    "Floating point libraries, CPU and thread scheduling can affect repeatability.",
+    "Classification reports pool held-out predictions. Scalar metrics use the unweighted fold mean.",
+    "No causal attribution. Repeated runs on shared data are dependent. No population confidence interval is inferred.",
+    "A dataset name alone does not establish identity. Missing evidence and unreviewed claims limit conclusions."
+  ]
+}

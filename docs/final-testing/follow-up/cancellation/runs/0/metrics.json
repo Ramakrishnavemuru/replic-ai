@@ -1,0 +1,1 @@
+{"silhouette":{"aggregation":"unweighted fold mean","definition":"Euclidean, noise counts as a cluster","folds":[0.24401634598915029],"split":"validation","status":"measured","value":0.24401634598915029}}

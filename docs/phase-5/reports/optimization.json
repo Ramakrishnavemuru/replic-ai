@@ -1,0 +1,617 @@
+{
+  "title": "Optimization study",
+  "kind": "optimization",
+  "version": 1,
+  "workspace": "Reproduction tests",
+  "workspace_id": 1,
+  "key": "a7990f82-92a0-4f53-b406-40b3232dab6e",
+  "generated": "2026-12-21T11:28:02.137685+00:00",
+  "conclusion": "Validation metric · accuracy. Reused test results are exploratory.",
+  "rows": [
+    [
+      "Workflow",
+      "completed",
+      "Compare Example Set accuracy and experimental methodology"
+    ],
+    [
+      "Protocol",
+      "Baseline run",
+      "ff76aa2e-c069-4bb4-b9b3-60af8d7a85e7"
+    ],
+    [
+      "Approved scope",
+      "metric",
+      "accuracy"
+    ],
+    [
+      "Approved scope",
+      "direction",
+      "maximize"
+    ],
+    [
+      "Approved scope",
+      "trials",
+      "3"
+    ],
+    [
+      "Approved scope",
+      "seconds",
+      "600"
+    ],
+    [
+      "Approved scope",
+      "sampler",
+      "grid"
+    ],
+    [
+      "Approved scope",
+      "protocol",
+      "One validation control plus sampled candidates. Inner 80/20 split on baseline training rows only. Preprocessing fit on inner training rows."
+    ],
+    [
+      "Approved scope",
+      "limitation",
+      "The original benchmark was already used. Final evaluation is exploratory and requires separate approval."
+    ],
+    [
+      "Approved scope",
+      "candidates",
+      "algorithm = knn  /  hyperparameters = n neighbors = 5  /  scaling = standard  /  balance = under  /  features = x · z · algorithm = knn  /  hyperparameters = n neighbors = 1  /  scaling = standard  /  balance = under  /  features = x · z · algorithm = knn  /  hyperparameters = n neighbors = 3  /  scaling = standard  /  balance = under  /  features = x · z · algorithm = knn  /  hyperparameters = n neighbors = 7  /  scaling = standard  /  balance = under  /  features = x · z"
+    ],
+    [
+      "Validation",
+      "Control",
+      "completed · algorithm = knn  /  hyperparameters = n neighbors = 5  /  scaling = standard  /  balance = under  /  features = x · z · 0.8571428571428571 · 53e176d1-3807-40f3-8987-7afbd014f627"
+    ],
+    [
+      "Validation",
+      "Trial 1",
+      "completed · algorithm = knn  /  hyperparameters = n neighbors = 1  /  scaling = standard  /  balance = under  /  features = x · z · 0.8571428571428571 · e518bb06-5692-4fa1-a9f5-d05a71944b00"
+    ],
+    [
+      "Validation",
+      "Trial 2",
+      "completed · algorithm = knn  /  hyperparameters = n neighbors = 3  /  scaling = standard  /  balance = under  /  features = x · z · 0.8571428571428571 · 95649192-a309-43ed-b319-d4c956129027"
+    ],
+    [
+      "Validation",
+      "Trial 3",
+      "completed · algorithm = knn  /  hyperparameters = n neighbors = 7  /  scaling = standard  /  balance = under  /  features = x · z · 0.8571428571428571 · b2fdd551-953c-4e72-8d4e-2c795c7b9b60"
+    ],
+    [
+      "Results",
+      "completed",
+      "3"
+    ],
+    [
+      "Results",
+      "successful",
+      "3"
+    ],
+    [
+      "Results",
+      "failed",
+      "0"
+    ],
+    [
+      "Results",
+      "pruned",
+      "0"
+    ],
+    [
+      "Results",
+      "baseline validation",
+      "0.8571428571428571"
+    ],
+    [
+      "Results",
+      "best validation",
+      "0.8571428571428571"
+    ],
+    [
+      "Results",
+      "difference",
+      "0.0"
+    ],
+    [
+      "Results",
+      "absolute difference",
+      "0.0"
+    ],
+    [
+      "Results",
+      "relative improvement",
+      "0.0"
+    ],
+    [
+      "Results",
+      "improved",
+      "False"
+    ],
+    [
+      "Results",
+      "best configuration",
+      "algorithm = knn  /  hyperparameters = n neighbors = 1  /  scaling = standard  /  balance = under  /  features = x · z"
+    ],
+    [
+      "Results",
+      "best trial id",
+      "0d2c01be-85d9-4034-841e-9a6124911f87"
+    ],
+    [
+      "Results",
+      "total cpu seconds",
+      "2.7286589999999995"
+    ],
+    [
+      "Results",
+      "peak kib",
+      "157632"
+    ],
+    [
+      "Results",
+      "total duration",
+      "5.889742"
+    ],
+    [
+      "Results",
+      "limitation",
+      "The original benchmark was already used. Final evaluation is exploratory and requires separate approval."
+    ],
+    [
+      "Results",
+      "final run",
+      "7b912991-b205-407a-b84e-0e069bce08c6"
+    ],
+    [
+      "Results",
+      "final metrics",
+      "accuracy = value = 1.0  /  status = measured  /  folds = 1.0  /  aggregation = unweighted fold mean  /  split = final (previous benchmark)  /  definition = accuracy  /  balanced accuracy = value = 1.0  /  status = measured  /  folds = 1.0  /  aggregation = unweighted fold mean  /  split = final (previous benchmark)  /  definition = balanced accuracy"
+    ],
+    [
+      "Interpretation",
+      "Limits",
+      "Validation metric · accuracy. Reused test results are exploratory."
+    ]
+  ],
+  "sources": [],
+  "chart": [
+    [
+      "Control",
+      0.8571428571428571
+    ],
+    [
+      "Trial 1",
+      0.8571428571428571
+    ],
+    [
+      "Trial 2",
+      0.8571428571428571
+    ],
+    [
+      "Trial 3",
+      0.8571428571428571
+    ]
+  ],
+  "record": {
+    "baseline_id": "ff76aa2e-c069-4bb4-b9b3-60af8d7a85e7",
+    "spec": {
+      "baseline_id": "ff76aa2e-c069-4bb4-b9b3-60af8d7a85e7",
+      "version_id": "202b3fad-f7e7-4a81-8443-eb686675bbde",
+      "metric": "accuracy",
+      "direction": "maximize",
+      "sampler": "grid",
+      "seed": 42,
+      "trials": 3,
+      "seconds": 600,
+      "maximum_worker_seconds": 360,
+      "tie_break": "Lowest measured CPU seconds among tied candidates",
+      "protocol": "One validation control plus sampled candidates. Inner 80/20 split on baseline training rows only. Preprocessing fit on inner training rows.",
+      "limitation": "The original benchmark was already used. Final evaluation is exploratory and requires separate approval.",
+      "development_sha256": "c3a709c8f4d48e895a7b0e2e9dbad263195dab675fbdbe94ba03c7d7b112a1ae",
+      "candidates": [
+        {
+          "algorithm": "knn",
+          "hyperparameters": {
+            "n_neighbors": 5
+          },
+          "scaling": "standard",
+          "balance": "under",
+          "features": [
+            "x",
+            "z"
+          ]
+        },
+        {
+          "algorithm": "knn",
+          "hyperparameters": {
+            "n_neighbors": 1
+          },
+          "scaling": "standard",
+          "balance": "under",
+          "features": [
+            "x",
+            "z"
+          ]
+        },
+        {
+          "algorithm": "knn",
+          "hyperparameters": {
+            "n_neighbors": 3
+          },
+          "scaling": "standard",
+          "balance": "under",
+          "features": [
+            "x",
+            "z"
+          ]
+        },
+        {
+          "algorithm": "knn",
+          "hyperparameters": {
+            "n_neighbors": 7
+          },
+          "scaling": "standard",
+          "balance": "under",
+          "features": [
+            "x",
+            "z"
+          ]
+        }
+      ],
+      "ids": [
+        "2c89a5f6-c5b1-40d5-9c3e-30863f730b84",
+        "f762a16f-b6d7-414c-a4b6-78458cc6d82d",
+        "7b7f105d-c2ae-4b49-aa0f-dbdfad523761",
+        "a924e907-2ede-4655-845e-1cdd9f27a303"
+      ]
+    },
+    "status": "completed",
+    "results": {
+      "completed": 3,
+      "successful": 3,
+      "failed": 0,
+      "pruned": 0,
+      "baseline_validation": 0.8571428571428571,
+      "best_validation": 0.8571428571428571,
+      "difference": 0.0,
+      "absolute_difference": 0.0,
+      "relative_improvement": 0.0,
+      "improved": false,
+      "best_configuration": {
+        "algorithm": "knn",
+        "hyperparameters": {
+          "n_neighbors": 1
+        },
+        "scaling": "standard",
+        "balance": "under",
+        "features": [
+          "x",
+          "z"
+        ]
+      },
+      "best_trial_id": "0d2c01be-85d9-4034-841e-9a6124911f87",
+      "total_cpu_seconds": 2.7286589999999995,
+      "peak_kib": 157632,
+      "total_duration": 5.889742,
+      "limitation": "The original benchmark was already used. Final evaluation is exploratory and requires separate approval.",
+      "final_run": "7b912991-b205-407a-b84e-0e069bce08c6",
+      "final_metrics": {
+        "accuracy": {
+          "value": 1.0,
+          "status": "measured",
+          "folds": [
+            1.0
+          ],
+          "aggregation": "unweighted fold mean",
+          "split": "final (previous benchmark)",
+          "definition": "accuracy"
+        },
+        "balanced_accuracy": {
+          "value": 1.0,
+          "status": "measured",
+          "folds": [
+            1.0
+          ],
+          "aggregation": "unweighted fold mean",
+          "split": "final (previous benchmark)",
+          "definition": "balanced accuracy"
+        }
+      }
+    },
+    "gate_id": "2fbcf875-40ac-4381-840f-796668d2bea9",
+    "flow_id": "8c6e0236-f74b-40ef-a74a-ae60f7b1472c",
+    "id": "a7990f82-92a0-4f53-b406-40b3232dab6e",
+    "created_at": "2026-12-21T11:27:46.966092+00:00",
+    "trials": [
+      {
+        "study_id": "a7990f82-92a0-4f53-b406-40b3232dab6e",
+        "number": -1,
+        "job_id": "3aa162b0-d82d-4955-a880-155b09104211",
+        "params": {
+          "candidate": 0,
+          "configuration": {
+            "algorithm": "knn",
+            "hyperparameters": {
+              "n_neighbors": 5
+            },
+            "scaling": "standard",
+            "balance": "under",
+            "features": [
+              "x",
+              "z"
+            ]
+          }
+        },
+        "status": "completed",
+        "value": 0.8571428571428571,
+        "cost": {
+          "artifact_mb": 1,
+          "seconds": 2,
+          "training_seconds": 0.00250785299999734,
+          "inference_seconds": 0.0013975110000501445,
+          "cpu_seconds": 0.6158929999999999,
+          "peak_kib": 157020,
+          "duration": 1.411824
+        },
+        "id": "b05ebbd9-0b21-458e-aded-bfec3761a51d",
+        "created_at": "2026-12-21T11:27:47.203534+00:00",
+        "run_id": "53e176d1-3807-40f3-8987-7afbd014f627"
+      },
+      {
+        "study_id": "a7990f82-92a0-4f53-b406-40b3232dab6e",
+        "number": 0,
+        "job_id": "8e7ce665-b823-499e-89e3-1c624f0008ba",
+        "params": {
+          "journal": [
+            {
+              "op_code": 0,
+              "worker_id": "152e4d2b-058d-4805-9960-a7e689aa3101-8443795904",
+              "study_name": "a7990f82-92a0-4f53-b406-40b3232dab6e",
+              "directions": [
+                2
+              ]
+            },
+            {
+              "op_code": 4,
+              "worker_id": "152e4d2b-058d-4805-9960-a7e689aa3101-8443795904",
+              "study_id": 0,
+              "datetime_start": "2026-12-21T16:57:48.718598"
+            },
+            {
+              "op_code": 9,
+              "worker_id": "152e4d2b-058d-4805-9960-a7e689aa3101-8443795904",
+              "trial_id": 0,
+              "system_attr": {
+                "search_space": {
+                  "candidate": [
+                    1,
+                    2,
+                    3
+                  ]
+                }
+              }
+            },
+            {
+              "op_code": 9,
+              "worker_id": "152e4d2b-058d-4805-9960-a7e689aa3101-8443795904",
+              "trial_id": 0,
+              "system_attr": {
+                "grid_id": 0
+              }
+            },
+            {
+              "op_code": 5,
+              "worker_id": "152e4d2b-058d-4805-9960-a7e689aa3101-8443795904",
+              "trial_id": 0,
+              "param_name": "candidate",
+              "param_value_internal": 0,
+              "distribution": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [1, 2, 3]}}"
+            },
+            {
+              "op_code": 6,
+              "worker_id": "a8871b36-42bc-434b-bc28-47528efc7772-8443795904",
+              "trial_id": 0,
+              "state": 1,
+              "values": [
+                0.8571428571428571
+              ],
+              "datetime_complete": "2026-12-21T16:57:50.208930"
+            }
+          ],
+          "candidate": 1,
+          "configuration": {
+            "algorithm": "knn",
+            "hyperparameters": {
+              "n_neighbors": 1
+            },
+            "scaling": "standard",
+            "balance": "under",
+            "features": [
+              "x",
+              "z"
+            ]
+          }
+        },
+        "status": "completed",
+        "value": 0.8571428571428571,
+        "cost": {
+          "artifact_mb": 1,
+          "seconds": 2,
+          "training_seconds": 0.002300601000001734,
+          "inference_seconds": 0.0013237599999911254,
+          "cpu_seconds": 0.601417,
+          "peak_kib": 157060,
+          "duration": 1.415262
+        },
+        "id": "0d2c01be-85d9-4034-841e-9a6124911f87",
+        "created_at": "2026-12-21T11:27:48.719138+00:00",
+        "run_id": "e518bb06-5692-4fa1-a9f5-d05a71944b00"
+      },
+      {
+        "study_id": "a7990f82-92a0-4f53-b406-40b3232dab6e",
+        "number": 1,
+        "job_id": "d8316729-939a-49ed-a34e-2f93b3475f51",
+        "params": {
+          "journal": [
+            {
+              "op_code": 4,
+              "worker_id": "186ca00f-aa70-4fa2-96d5-d63d48982ed8-8443795904",
+              "study_id": 0,
+              "datetime_start": "2026-12-21T16:57:50.223687"
+            },
+            {
+              "op_code": 9,
+              "worker_id": "186ca00f-aa70-4fa2-96d5-d63d48982ed8-8443795904",
+              "trial_id": 1,
+              "system_attr": {
+                "search_space": {
+                  "candidate": [
+                    1,
+                    2,
+                    3
+                  ]
+                }
+              }
+            },
+            {
+              "op_code": 9,
+              "worker_id": "186ca00f-aa70-4fa2-96d5-d63d48982ed8-8443795904",
+              "trial_id": 1,
+              "system_attr": {
+                "grid_id": 1
+              }
+            },
+            {
+              "op_code": 5,
+              "worker_id": "186ca00f-aa70-4fa2-96d5-d63d48982ed8-8443795904",
+              "trial_id": 1,
+              "param_name": "candidate",
+              "param_value_internal": 1,
+              "distribution": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [1, 2, 3]}}"
+            },
+            {
+              "op_code": 6,
+              "worker_id": "83eda8d4-b410-427e-866b-256f32c24c76-8443795904",
+              "trial_id": 1,
+              "state": 1,
+              "values": [
+                0.8571428571428571
+              ],
+              "datetime_complete": "2026-12-21T16:57:51.932880"
+            }
+          ],
+          "candidate": 2,
+          "configuration": {
+            "algorithm": "knn",
+            "hyperparameters": {
+              "n_neighbors": 3
+            },
+            "scaling": "standard",
+            "balance": "under",
+            "features": [
+              "x",
+              "z"
+            ]
+          }
+        },
+        "status": "completed",
+        "value": 0.8571428571428571,
+        "cost": {
+          "artifact_mb": 1,
+          "seconds": 2,
+          "training_seconds": 0.006667300999993131,
+          "inference_seconds": 0.002105265999944095,
+          "cpu_seconds": 0.88616,
+          "peak_kib": 157020,
+          "duration": 1.631084
+        },
+        "id": "111d9076-9867-4031-b7de-e0370aee5a93",
+        "created_at": "2026-12-21T11:27:50.224164+00:00",
+        "run_id": "95649192-a309-43ed-b319-d4c956129027"
+      },
+      {
+        "study_id": "a7990f82-92a0-4f53-b406-40b3232dab6e",
+        "number": 2,
+        "job_id": "96b67a8d-b733-412a-abe0-0b25d87bd0e1",
+        "params": {
+          "journal": [
+            {
+              "op_code": 4,
+              "worker_id": "6099a22f-b3e2-440f-afdf-02c3e1772e27-8443795904",
+              "study_id": 0,
+              "datetime_start": "2026-12-21T16:57:51.948987"
+            },
+            {
+              "op_code": 9,
+              "worker_id": "6099a22f-b3e2-440f-afdf-02c3e1772e27-8443795904",
+              "trial_id": 2,
+              "system_attr": {
+                "search_space": {
+                  "candidate": [
+                    1,
+                    2,
+                    3
+                  ]
+                }
+              }
+            },
+            {
+              "op_code": 9,
+              "worker_id": "6099a22f-b3e2-440f-afdf-02c3e1772e27-8443795904",
+              "trial_id": 2,
+              "system_attr": {
+                "grid_id": 2
+              }
+            },
+            {
+              "op_code": 5,
+              "worker_id": "6099a22f-b3e2-440f-afdf-02c3e1772e27-8443795904",
+              "trial_id": 2,
+              "param_name": "candidate",
+              "param_value_internal": 2,
+              "distribution": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [1, 2, 3]}}"
+            },
+            {
+              "op_code": 6,
+              "worker_id": "34cb7e51-580c-4e58-922c-a0391e3d8e49-8443795904",
+              "trial_id": 2,
+              "state": 1,
+              "values": [
+                0.8571428571428571
+              ],
+              "datetime_complete": "2026-12-21T16:57:53.465812"
+            }
+          ],
+          "candidate": 3,
+          "configuration": {
+            "algorithm": "knn",
+            "hyperparameters": {
+              "n_neighbors": 7
+            },
+            "scaling": "standard",
+            "balance": "under",
+            "features": [
+              "x",
+              "z"
+            ]
+          }
+        },
+        "status": "completed",
+        "value": 0.8571428571428571,
+        "cost": {
+          "artifact_mb": 1,
+          "seconds": 2,
+          "training_seconds": 0.002400309999984529,
+          "inference_seconds": 0.0070135130000608115,
+          "cpu_seconds": 0.625189,
+          "peak_kib": 157632,
+          "duration": 1.431572
+        },
+        "id": "4af20ebb-3a63-4f1e-8582-b12711546dda",
+        "created_at": "2026-12-21T11:27:51.949513+00:00",
+        "run_id": "b2fdd551-953c-4e72-8d4e-2c795c7b9b60"
+      }
+    ]
+  }
+}

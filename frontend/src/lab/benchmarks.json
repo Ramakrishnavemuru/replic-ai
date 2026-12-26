@@ -1,0 +1,197 @@
+{
+  "Agents & repair": [
+    {
+      "name": "single_service",
+      "n": 2,
+      "source": "phase-5/agents/single_service.json",
+      "config": "Two synthetic papers, one valid and one deliberately failing KNN workflow. Test reviewer fixtures.",
+      "values": {
+        "completion_rate": 0.5,
+        "execution_success_per_attempt": 0.5,
+        "repair_success_per_fault": 0,
+        "repair_attempts_per_fault": 0,
+        "tool_completion_rate": null,
+        "elapsed_seconds": 3.267312457996013
+      }
+    },
+    {
+      "name": "supervisor",
+      "n": 2,
+      "source": "phase-5/agents/supervisor.json",
+      "config": "Two synthetic papers, one valid and one deliberately failing KNN workflow. Test reviewer fixtures.",
+      "values": {
+        "completion_rate": 0.5,
+        "execution_success_per_attempt": 0.5,
+        "repair_success_per_fault": 0,
+        "repair_attempts_per_fault": 0,
+        "tool_completion_rate": 1.0,
+        "elapsed_seconds": 3.831645042002492
+      }
+    },
+    {
+      "name": "with_memory",
+      "n": 2,
+      "source": "phase-5/agents/with_memory.json",
+      "config": "Two synthetic papers, one valid and one deliberately failing KNN workflow. Test reviewer fixtures.",
+      "values": {
+        "completion_rate": 0.5,
+        "execution_success_per_attempt": 0.5,
+        "repair_success_per_fault": 0,
+        "repair_attempts_per_fault": 0,
+        "tool_completion_rate": 1.0,
+        "elapsed_seconds": 3.882210750001832
+      }
+    },
+    {
+      "name": "with_reflection",
+      "n": 2,
+      "source": "phase-5/agents/with_reflection.json",
+      "config": "Two synthetic papers, one valid and one deliberately failing KNN workflow. Test reviewer fixtures.",
+      "values": {
+        "completion_rate": 1.0,
+        "execution_success_per_attempt": 0.6666666666666666,
+        "repair_success_per_fault": 1,
+        "repair_attempts_per_fault": 1,
+        "tool_completion_rate": 1.0,
+        "elapsed_seconds": 5.924955957998463
+      }
+    }
+  ],
+  "Reproduction": [
+    {
+      "name": "iris · k = 3",
+      "n": 1,
+      "source": "phase-3/results.json",
+      "config": "inconclusive · kmeans · scaling none · seed 42 · tolerance 0.02. External table reference only. No k search. Original seed and exact software not established.",
+      "values": {
+        "observed_silhouette": 0.5511916046195922,
+        "reported_silhouette": 0.55,
+        "absolute_difference": 0.00119160462,
+        "seconds": 1.899326
+      }
+    },
+    {
+      "name": "wine · k = 3",
+      "n": 1,
+      "source": "phase-3/results.json",
+      "config": "inconclusive · kmeans · scaling none · seed 42 · tolerance 0.02. External table reference only. No k search. Original seed and exact software not established.",
+      "values": {
+        "observed_silhouette": 0.5595823478987212,
+        "reported_silhouette": 0.57,
+        "absolute_difference": 0.010417652101,
+        "seconds": 2.096802
+      }
+    },
+    {
+      "name": "iris · k = 2",
+      "n": 1,
+      "source": "phase-3/results.json",
+      "config": "inconclusive · kmeans · scaling none · seed 42 · tolerance 0.02. External table reference only. No k search. Original seed and exact software not established.",
+      "values": {
+        "observed_silhouette": 0.6810461692117462,
+        "reported_silhouette": 0.68,
+        "absolute_difference": 0.001046169212,
+        "seconds": 1.416536
+      }
+    },
+    {
+      "name": "wine · k = 2",
+      "n": 1,
+      "source": "phase-3/results.json",
+      "config": "inconclusive · kmeans · scaling none · seed 42 · tolerance 0.02. External table reference only. No k search. Original seed and exact software not established.",
+      "values": {
+        "observed_silhouette": 0.6568536504294316,
+        "reported_silhouette": 0.66,
+        "absolute_difference": 0.003146349571,
+        "seconds": 1.407173
+      }
+    }
+  ],
+  "Optimization": [
+    {
+      "name": "grid",
+      "n": 3,
+      "source": "phase-5/grid/cycle.json",
+      "config": "maximize accuracy · seed 42 · 600 s budget. The original benchmark was already used. Final evaluation is exploratory and requires separate approval.",
+      "values": {
+        "control_validation": 0.8571428571428571,
+        "best_validation": 0.8571428571428571,
+        "final_benchmark": 0.875,
+        "cpu_seconds": 3.5035659999999993
+      }
+    },
+    {
+      "name": "random",
+      "n": 3,
+      "source": "phase-5/random/cycle.json",
+      "config": "maximize accuracy · seed 42 · 600 s budget. The original benchmark was already used. Final evaluation is exploratory and requires separate approval.",
+      "values": {
+        "control_validation": 0.8571428571428571,
+        "best_validation": 0.8571428571428571,
+        "final_benchmark": 0.875,
+        "cpu_seconds": 2.726395
+      }
+    },
+    {
+      "name": "tpe",
+      "n": 3,
+      "source": "phase-5/tpe/cycle.json",
+      "config": "maximize accuracy · seed 42 · 600 s budget. The original benchmark was already used. Final evaluation is exploratory and requires separate approval.",
+      "values": {
+        "control_validation": 0.8571428571428571,
+        "best_validation": 0.8571428571428571,
+        "final_benchmark": 0.875,
+        "cpu_seconds": 2.382848
+      }
+    }
+  ],
+  "Hypotheses": [
+    {
+      "name": "grid",
+      "n": 2,
+      "source": "phase-5/grid/cycle.json",
+      "config": "Does changing scaling from standard to none improve accuracy for knn on Example Set? · not_supported_by_available_evidence",
+      "values": {
+        "mean_paired_gain": 0.0
+      }
+    },
+    {
+      "name": "random",
+      "n": 2,
+      "source": "phase-5/random/cycle.json",
+      "config": "Does changing scaling from standard to none improve accuracy for knn on Example Set? · not_supported_by_available_evidence",
+      "values": {
+        "mean_paired_gain": 0.0
+      }
+    },
+    {
+      "name": "tpe",
+      "n": 2,
+      "source": "phase-5/tpe/cycle.json",
+      "config": "Does changing scaling from standard to none improve accuracy for knn on Example Set? · not_supported_by_available_evidence",
+      "values": {
+        "mean_paired_gain": 0.0
+      }
+    }
+  ],
+  "Policy tests": [
+    {
+      "name": "comparability enabled",
+      "n": 13,
+      "source": "phase-5/policy.json",
+      "config": "Unreviewed policy cases only",
+      "values": {
+        "matching_labels": 13
+      }
+    },
+    {
+      "name": "without comparability",
+      "n": 13,
+      "source": "phase-5/policy.json",
+      "config": "Unreviewed policy cases only",
+      "values": {
+        "matching_labels": 9
+      }
+    }
+  ]
+}

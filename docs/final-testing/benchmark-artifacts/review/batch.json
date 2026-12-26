@@ -1,0 +1,410 @@
+[
+  {
+    "key": "A-Iris-3",
+    "id": "329a0a8d-0ef5-4128-ac2c-3d4241f7c4fb",
+    "fingerprint": "acaef910c3e2f15266cd7b553979a6fb10910a93fe5061ab2de34a2d129e0f39",
+    "code_sha256": "0949689035701a4e247bffbd6b1b1ad6cdcf7424caf715c9726ffaaec2ad45df",
+    "dataset_id": "7a1bbae2-2085-48a3-8270-c09a28c70fde",
+    "version": 1,
+    "version_id": "65de1234-7c92-4707-99ee-3b20cb4db65a",
+    "sha256": "9e9a173037b493d682c174f608f9bbeb86787eb5484c3d917f50a0fefa2231f8",
+    "table_hash": "39d616cb483f706f6bd3386f2dd6535f84c17cb16db0125b7a2aafce740ec280",
+    "split_hash": "c6ab2867a528766d1a64627261e932fb00b4a92943306950a25eca52b261787f",
+    "source_paper_sha256": "9780fe42d18ef4815667ab23d4f5a790a5a7e8a2ff74dfaca708536368041d29",
+    "claim_id": "607501ed-9d9c-41a1-8e0e-9e8983ed1a31",
+    "reference": 0.552819,
+    "tolerance": 0.02,
+    "scaling": "none",
+    "hyperparameters": {
+      "n_clusters": 3,
+      "init": "k-means++",
+      "n_init": 10,
+      "max_iter": 300,
+      "tol": 0.0001,
+      "algorithm": "lloyd"
+    },
+    "seed": 42,
+    "validation": {
+      "valid": true,
+      "errors": [],
+      "checks": [
+        "Pydantic settings",
+        "split integrity",
+        "AST",
+        "imports",
+        "template",
+        "Ruff"
+      ],
+      "code_hash": "0949689035701a4e247bffbd6b1b1ad6cdcf7424caf715c9726ffaaec2ad45df",
+      "template_version": 1
+    },
+    "resources": {
+      "image_id": "58664acb780406952b52c2dd9ad0ec4f72df7e35135dce0d99e16cd5ef8ad8c7",
+      "timeout": 90,
+      "memory_mb": 768,
+      "cpus": 1,
+      "pids": 64,
+      "output_bytes": 8388608,
+      "network": "none",
+      "uid": 65534,
+      "extended": false
+    }
+  },
+  {
+    "key": "A-Iris-2",
+    "id": "1e693752-d09d-4d87-9a2a-33e949087b47",
+    "fingerprint": "1b9290aa5be22d99ca3e9743aa80932f6aefce609f04a9d722c8dd4884794e51",
+    "code_sha256": "3509911c1aab7335aed12c09072872293137e21114fd2f997f27f37124a52326",
+    "dataset_id": "7a1bbae2-2085-48a3-8270-c09a28c70fde",
+    "version": 1,
+    "version_id": "65de1234-7c92-4707-99ee-3b20cb4db65a",
+    "sha256": "9e9a173037b493d682c174f608f9bbeb86787eb5484c3d917f50a0fefa2231f8",
+    "table_hash": "39d616cb483f706f6bd3386f2dd6535f84c17cb16db0125b7a2aafce740ec280",
+    "split_hash": "c6ab2867a528766d1a64627261e932fb00b4a92943306950a25eca52b261787f",
+    "source_paper_sha256": "9780fe42d18ef4815667ab23d4f5a790a5a7e8a2ff74dfaca708536368041d29",
+    "claim_id": "97640f29-8679-45da-a4df-ab92fa1a4b86",
+    "reference": 0.681046,
+    "tolerance": 0.02,
+    "scaling": "none",
+    "hyperparameters": {
+      "n_clusters": 2,
+      "init": "k-means++",
+      "n_init": 10,
+      "max_iter": 300,
+      "tol": 0.0001,
+      "algorithm": "lloyd"
+    },
+    "seed": 42,
+    "validation": {
+      "valid": true,
+      "errors": [],
+      "checks": [
+        "Pydantic settings",
+        "split integrity",
+        "AST",
+        "imports",
+        "template",
+        "Ruff"
+      ],
+      "code_hash": "3509911c1aab7335aed12c09072872293137e21114fd2f997f27f37124a52326",
+      "template_version": 1
+    },
+    "resources": {
+      "image_id": "58664acb780406952b52c2dd9ad0ec4f72df7e35135dce0d99e16cd5ef8ad8c7",
+      "timeout": 90,
+      "memory_mb": 768,
+      "cpus": 1,
+      "pids": 64,
+      "output_bytes": 8388608,
+      "network": "none",
+      "uid": 65534,
+      "extended": false
+    }
+  },
+  {
+    "key": "A-Wine-2",
+    "id": "eff93fdd-906f-42ba-a126-540d850cf9f5",
+    "fingerprint": "bf2e58a02bbc6e12fc9b48f68b6f7e330f6320f39be229110bfc8a141af74958",
+    "code_sha256": "cc8caa60055d26809582323d4583f559150a6a3ccf3df8c2afb5f25786ef732c",
+    "dataset_id": "08dab779-28ec-4a24-9eb9-c345cb132e2a",
+    "version": 1,
+    "version_id": "1c413fd4-01f9-4d06-9508-0bd0a451ae78",
+    "sha256": "380c9275f43fdaeada5c66ef9c7a6e70bb36b6516570c81622e4ab99546366af",
+    "table_hash": "69a4028f7f7ac97997dede9bc4c472ae2fd6106f95e0da608b43acfcfc21ba62",
+    "split_hash": "7ca14016ba517077ca68deabdb26a64c12c8362811c9ca268d607957bb13b058",
+    "source_paper_sha256": "9780fe42d18ef4815667ab23d4f5a790a5a7e8a2ff74dfaca708536368041d29",
+    "claim_id": "c00117fa-d349-4b83-bb92-9c330ce4bbb6",
+    "reference": 0.656854,
+    "tolerance": 0.02,
+    "scaling": "none",
+    "hyperparameters": {
+      "n_clusters": 2,
+      "init": "k-means++",
+      "n_init": 10,
+      "max_iter": 300,
+      "tol": 0.0001,
+      "algorithm": "lloyd"
+    },
+    "seed": 42,
+    "validation": {
+      "valid": true,
+      "errors": [],
+      "checks": [
+        "Pydantic settings",
+        "split integrity",
+        "AST",
+        "imports",
+        "template",
+        "Ruff"
+      ],
+      "code_hash": "cc8caa60055d26809582323d4583f559150a6a3ccf3df8c2afb5f25786ef732c",
+      "template_version": 1
+    },
+    "resources": {
+      "image_id": "58664acb780406952b52c2dd9ad0ec4f72df7e35135dce0d99e16cd5ef8ad8c7",
+      "timeout": 90,
+      "memory_mb": 768,
+      "cpus": 1,
+      "pids": 64,
+      "output_bytes": 8388608,
+      "network": "none",
+      "uid": 65534,
+      "extended": false
+    }
+  },
+  {
+    "key": "A-Wine-3",
+    "id": "7b991f4c-c796-466d-aec0-69035af0c466",
+    "fingerprint": "cb3a13b10b9c3d9a058b4c205ae2ddbdc2b406fa76286c7086bceba3d6d4703e",
+    "code_sha256": "152edfdbd206dc87f57d619a3e5982c6300d066eefa8773ad7150f76c3f64be6",
+    "dataset_id": "08dab779-28ec-4a24-9eb9-c345cb132e2a",
+    "version": 1,
+    "version_id": "1c413fd4-01f9-4d06-9508-0bd0a451ae78",
+    "sha256": "380c9275f43fdaeada5c66ef9c7a6e70bb36b6516570c81622e4ab99546366af",
+    "table_hash": "69a4028f7f7ac97997dede9bc4c472ae2fd6106f95e0da608b43acfcfc21ba62",
+    "split_hash": "7ca14016ba517077ca68deabdb26a64c12c8362811c9ca268d607957bb13b058",
+    "source_paper_sha256": "9780fe42d18ef4815667ab23d4f5a790a5a7e8a2ff74dfaca708536368041d29",
+    "claim_id": "94c7508a-0dbc-4ec8-bb4d-9a75ca38c034",
+    "reference": 0.571138,
+    "tolerance": 0.02,
+    "scaling": "none",
+    "hyperparameters": {
+      "n_clusters": 3,
+      "init": "k-means++",
+      "n_init": 10,
+      "max_iter": 300,
+      "tol": 0.0001,
+      "algorithm": "lloyd"
+    },
+    "seed": 42,
+    "validation": {
+      "valid": true,
+      "errors": [],
+      "checks": [
+        "Pydantic settings",
+        "split integrity",
+        "AST",
+        "imports",
+        "template",
+        "Ruff"
+      ],
+      "code_hash": "152edfdbd206dc87f57d619a3e5982c6300d066eefa8773ad7150f76c3f64be6",
+      "template_version": 1
+    },
+    "resources": {
+      "image_id": "58664acb780406952b52c2dd9ad0ec4f72df7e35135dce0d99e16cd5ef8ad8c7",
+      "timeout": 90,
+      "memory_mb": 768,
+      "cpus": 1,
+      "pids": 64,
+      "output_bytes": 8388608,
+      "network": "none",
+      "uid": 65534,
+      "extended": false
+    }
+  },
+  {
+    "key": "B-Iris-3",
+    "id": "7dd9a6b9-94a2-4d77-8a91-ea63c3571903",
+    "fingerprint": "433cab9acd87dde93264acfe07348cc7023f0663e1cf2da89d730b2736f6e5be",
+    "code_sha256": "a88ef4ff5abcd89ed6620f1ed6076e068eb0da5ac2b862679a0bca6e95604ecc",
+    "dataset_id": "7a1bbae2-2085-48a3-8270-c09a28c70fde",
+    "version": 1,
+    "version_id": "65de1234-7c92-4707-99ee-3b20cb4db65a",
+    "sha256": "9e9a173037b493d682c174f608f9bbeb86787eb5484c3d917f50a0fefa2231f8",
+    "table_hash": "39d616cb483f706f6bd3386f2dd6535f84c17cb16db0125b7a2aafce740ec280",
+    "split_hash": "c6ab2867a528766d1a64627261e932fb00b4a92943306950a25eca52b261787f",
+    "source_paper_sha256": "ca194b55c113bde62235523c3c72e4f0a9865665f89e8139f773c992fdc5b539",
+    "claim_id": "b3c951ce-57e5-4475-9c95-e4b57b2a84e7",
+    "reference": 0.459948,
+    "tolerance": 0.02,
+    "scaling": "standard",
+    "hyperparameters": {
+      "n_clusters": 3,
+      "init": "k-means++",
+      "n_init": 10,
+      "max_iter": 300,
+      "tol": 0.0001,
+      "algorithm": "lloyd"
+    },
+    "seed": 42,
+    "validation": {
+      "valid": true,
+      "errors": [],
+      "checks": [
+        "Pydantic settings",
+        "split integrity",
+        "AST",
+        "imports",
+        "template",
+        "Ruff"
+      ],
+      "code_hash": "a88ef4ff5abcd89ed6620f1ed6076e068eb0da5ac2b862679a0bca6e95604ecc",
+      "template_version": 1
+    },
+    "resources": {
+      "image_id": "58664acb780406952b52c2dd9ad0ec4f72df7e35135dce0d99e16cd5ef8ad8c7",
+      "timeout": 90,
+      "memory_mb": 768,
+      "cpus": 1,
+      "pids": 64,
+      "output_bytes": 8388608,
+      "network": "none",
+      "uid": 65534,
+      "extended": false
+    }
+  },
+  {
+    "key": "B-Iris-2",
+    "id": "a7813cb0-20b0-43b1-8bbf-694e680dc01a",
+    "fingerprint": "f047fe4a4b266ee8e468c92e9b91df5712a0ae64eb1128826c4773c1b07f0b0c",
+    "code_sha256": "a3ef46e830a344b4f5d784128145f16e6c0230d0e466144dbfa17ee067cac174",
+    "dataset_id": "7a1bbae2-2085-48a3-8270-c09a28c70fde",
+    "version": 1,
+    "version_id": "65de1234-7c92-4707-99ee-3b20cb4db65a",
+    "sha256": "9e9a173037b493d682c174f608f9bbeb86787eb5484c3d917f50a0fefa2231f8",
+    "table_hash": "39d616cb483f706f6bd3386f2dd6535f84c17cb16db0125b7a2aafce740ec280",
+    "split_hash": "c6ab2867a528766d1a64627261e932fb00b4a92943306950a25eca52b261787f",
+    "source_paper_sha256": "ca194b55c113bde62235523c3c72e4f0a9865665f89e8139f773c992fdc5b539",
+    "claim_id": "826fe546-96ce-41aa-aee8-d4c05819d0dc",
+    "reference": 0.58175,
+    "tolerance": 0.02,
+    "scaling": "standard",
+    "hyperparameters": {
+      "n_clusters": 2,
+      "init": "k-means++",
+      "n_init": 10,
+      "max_iter": 300,
+      "tol": 0.0001,
+      "algorithm": "lloyd"
+    },
+    "seed": 42,
+    "validation": {
+      "valid": true,
+      "errors": [],
+      "checks": [
+        "Pydantic settings",
+        "split integrity",
+        "AST",
+        "imports",
+        "template",
+        "Ruff"
+      ],
+      "code_hash": "a3ef46e830a344b4f5d784128145f16e6c0230d0e466144dbfa17ee067cac174",
+      "template_version": 1
+    },
+    "resources": {
+      "image_id": "58664acb780406952b52c2dd9ad0ec4f72df7e35135dce0d99e16cd5ef8ad8c7",
+      "timeout": 90,
+      "memory_mb": 768,
+      "cpus": 1,
+      "pids": 64,
+      "output_bytes": 8388608,
+      "network": "none",
+      "uid": 65534,
+      "extended": false
+    }
+  },
+  {
+    "key": "B-Wine-2",
+    "id": "2fa4d47e-1e84-4e22-8dd9-79149cec3fb2",
+    "fingerprint": "cb3e113fb0d6f566564ac4493d9e3a9f852c8de3d20fb10ba7ca87d53c8e6e84",
+    "code_sha256": "f90c7345336bb237d2e0a2643d9d8e48e818de51ef40fddc067f475891bccb2c",
+    "dataset_id": "08dab779-28ec-4a24-9eb9-c345cb132e2a",
+    "version": 1,
+    "version_id": "1c413fd4-01f9-4d06-9508-0bd0a451ae78",
+    "sha256": "380c9275f43fdaeada5c66ef9c7a6e70bb36b6516570c81622e4ab99546366af",
+    "table_hash": "69a4028f7f7ac97997dede9bc4c472ae2fd6106f95e0da608b43acfcfc21ba62",
+    "split_hash": "7ca14016ba517077ca68deabdb26a64c12c8362811c9ca268d607957bb13b058",
+    "source_paper_sha256": "ca194b55c113bde62235523c3c72e4f0a9865665f89e8139f773c992fdc5b539",
+    "claim_id": "aab0a3da-b92b-447d-874a-b7b8bce1d320",
+    "reference": 0.259317,
+    "tolerance": 0.02,
+    "scaling": "standard",
+    "hyperparameters": {
+      "n_clusters": 2,
+      "init": "k-means++",
+      "n_init": 10,
+      "max_iter": 300,
+      "tol": 0.0001,
+      "algorithm": "lloyd"
+    },
+    "seed": 42,
+    "validation": {
+      "valid": true,
+      "errors": [],
+      "checks": [
+        "Pydantic settings",
+        "split integrity",
+        "AST",
+        "imports",
+        "template",
+        "Ruff"
+      ],
+      "code_hash": "f90c7345336bb237d2e0a2643d9d8e48e818de51ef40fddc067f475891bccb2c",
+      "template_version": 1
+    },
+    "resources": {
+      "image_id": "58664acb780406952b52c2dd9ad0ec4f72df7e35135dce0d99e16cd5ef8ad8c7",
+      "timeout": 90,
+      "memory_mb": 768,
+      "cpus": 1,
+      "pids": 64,
+      "output_bytes": 8388608,
+      "network": "none",
+      "uid": 65534,
+      "extended": false
+    }
+  },
+  {
+    "key": "B-Wine-3",
+    "id": "fd9276c2-bf83-4f75-bd01-fb7a97080a0d",
+    "fingerprint": "d453e87646a1666b082eab71b9606bb4bd1a53e921900d7bd16c88226a0309a2",
+    "code_sha256": "16ec5a3dffeba49a616bb56a057ee588dc9c5f722525370abcc2ea2531381c17",
+    "dataset_id": "08dab779-28ec-4a24-9eb9-c345cb132e2a",
+    "version": 1,
+    "version_id": "1c413fd4-01f9-4d06-9508-0bd0a451ae78",
+    "sha256": "380c9275f43fdaeada5c66ef9c7a6e70bb36b6516570c81622e4ab99546366af",
+    "table_hash": "69a4028f7f7ac97997dede9bc4c472ae2fd6106f95e0da608b43acfcfc21ba62",
+    "split_hash": "7ca14016ba517077ca68deabdb26a64c12c8362811c9ca268d607957bb13b058",
+    "source_paper_sha256": "ca194b55c113bde62235523c3c72e4f0a9865665f89e8139f773c992fdc5b539",
+    "claim_id": "f7f56d7b-4e1d-401e-9e99-34bf2a57f069",
+    "reference": 0.284859,
+    "tolerance": 0.02,
+    "scaling": "standard",
+    "hyperparameters": {
+      "n_clusters": 3,
+      "init": "k-means++",
+      "n_init": 10,
+      "max_iter": 300,
+      "tol": 0.0001,
+      "algorithm": "lloyd"
+    },
+    "seed": 42,
+    "validation": {
+      "valid": true,
+      "errors": [],
+      "checks": [
+        "Pydantic settings",
+        "split integrity",
+        "AST",
+        "imports",
+        "template",
+        "Ruff"
+      ],
+      "code_hash": "16ec5a3dffeba49a616bb56a057ee588dc9c5f722525370abcc2ea2531381c17",
+      "template_version": 1
+    },
+    "resources": {
+      "image_id": "58664acb780406952b52c2dd9ad0ec4f72df7e35135dce0d99e16cd5ef8ad8c7",
+      "timeout": 90,
+      "memory_mb": 768,
+      "cpus": 1,
+      "pids": 64,
+      "output_bytes": 8388608,
+      "network": "none",
+      "uid": 65534,
+      "extended": false
+    }
+  }
+]

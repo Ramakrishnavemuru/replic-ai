@@ -1,0 +1,546 @@
+[
+  {
+    "claim_text": "Iris at k=2 achieves silhouette 0.581750",
+    "claim_type": "performance",
+    "algorithm": "KMeans",
+    "dataset": "Iris",
+    "metric": "silhouette",
+    "reported_value": 0.58175,
+    "unit": null,
+    "experimental_settings": {
+      "init": "k-means++",
+      "n_init": "10",
+      "random_state": "42",
+      "max_iter": "300",
+      "tol": "0.0001",
+      "algorithm": "lloyd",
+      "scaling": "standard",
+      "metric": "euclidean",
+      "split": "full",
+      "n_clusters": "2"
+    },
+    "testable": true,
+    "missing_information": [],
+    "basis": "reported",
+    "claim_id": "826fe546-96ce-41aa-aee8-d4c05819d0dc",
+    "paper_id": 2,
+    "source_references": [
+      {
+        "page_number": 2,
+        "section": "Results",
+        "evidence_text": "Iris at k=2 achieves silhouette 0.581750"
+      },
+      {
+        "page_number": 1,
+        "section": "Experimental Setup",
+        "evidence_text": "KMeans: init=k-means++, n_init=10, random_state=42, max_iter=300, tol=0.0001, algorithm=lloyd. Fit"
+      },
+      {
+        "page_number": 1,
+        "section": "Dataset Description",
+        "evidence_text": "Apply StandardScaler (with_mean=True, with_std=True) to the entire unlabeled feature matrix before clustering."
+      },
+      {
+        "page_number": 1,
+        "section": "Experimental Setup",
+        "evidence_text": "silhouette_score(X, predicted_labels, metric=euclidean)"
+      },
+      {
+        "page_number": 1,
+        "section": "Dataset Description",
+        "evidence_text": "Use all rows and all feature columns; do not shuffle, split, deduplicate, impute or remove\noutliers."
+      },
+      {
+        "page_number": 1,
+        "section": "Dataset Description",
+        "evidence_text": "Target labels are excluded\nfrom all computations."
+      },
+      {
+        "page_number": 1,
+        "section": "Experimental Setup",
+        "evidence_text": "Runtime: Python 3.12.16, scikit-learn 1.8.0, NumPy 2.3.5. One CPU thread requested."
+      }
+    ],
+    "extraction_status": "extracted",
+    "review_status": "pending",
+    "verification_status": "not_verified",
+    "version": 1,
+    "edited": false
+  },
+  {
+    "claim_text": "Wine at k=2 achieves silhouette\n0.259317",
+    "claim_type": "performance",
+    "algorithm": "KMeans",
+    "dataset": "Wine",
+    "metric": "silhouette",
+    "reported_value": 0.259317,
+    "unit": null,
+    "experimental_settings": {
+      "init": "k-means++",
+      "n_init": "10",
+      "random_state": "42",
+      "max_iter": "300",
+      "tol": "0.0001",
+      "algorithm": "lloyd",
+      "scaling": "standard",
+      "metric": "euclidean",
+      "split": "full",
+      "n_clusters": "2"
+    },
+    "testable": true,
+    "missing_information": [],
+    "basis": "reported",
+    "claim_id": "aab0a3da-b92b-447d-874a-b7b8bce1d320",
+    "paper_id": 2,
+    "source_references": [
+      {
+        "page_number": 2,
+        "section": "Results",
+        "evidence_text": "Wine at k=2 achieves silhouette\n0.259317"
+      },
+      {
+        "page_number": 1,
+        "section": "Experimental Setup",
+        "evidence_text": "KMeans: init=k-means++, n_init=10, random_state=42, max_iter=300, tol=0.0001, algorithm=lloyd. Fit"
+      },
+      {
+        "page_number": 1,
+        "section": "Dataset Description",
+        "evidence_text": "Apply StandardScaler (with_mean=True, with_std=True) to the entire unlabeled feature matrix before clustering."
+      },
+      {
+        "page_number": 1,
+        "section": "Experimental Setup",
+        "evidence_text": "silhouette_score(X, predicted_labels, metric=euclidean)"
+      },
+      {
+        "page_number": 1,
+        "section": "Dataset Description",
+        "evidence_text": "Use all rows and all feature columns; do not shuffle, split, deduplicate, impute or remove\noutliers."
+      },
+      {
+        "page_number": 1,
+        "section": "Dataset Description",
+        "evidence_text": "Target labels are excluded\nfrom all computations."
+      },
+      {
+        "page_number": 1,
+        "section": "Experimental Setup",
+        "evidence_text": "Runtime: Python 3.12.16, scikit-learn 1.8.0, NumPy 2.3.5. One CPU thread requested."
+      }
+    ],
+    "extraction_status": "extracted",
+    "review_status": "pending",
+    "verification_status": "not_verified",
+    "version": 1,
+    "edited": false
+  },
+  {
+    "claim_text": "Iris\nat k=3 achieves silhouette 0.459948",
+    "claim_type": "performance",
+    "algorithm": "KMeans",
+    "dataset": "Iris",
+    "metric": "silhouette",
+    "reported_value": 0.459948,
+    "unit": null,
+    "experimental_settings": {
+      "init": "k-means++",
+      "n_init": "10",
+      "random_state": "42",
+      "max_iter": "300",
+      "tol": "0.0001",
+      "algorithm": "lloyd",
+      "scaling": "standard",
+      "metric": "euclidean",
+      "split": "full",
+      "n_clusters": "3"
+    },
+    "testable": true,
+    "missing_information": [],
+    "basis": "reported",
+    "claim_id": "b3c951ce-57e5-4475-9c95-e4b57b2a84e7",
+    "paper_id": 2,
+    "source_references": [
+      {
+        "page_number": 2,
+        "section": "Results",
+        "evidence_text": "Iris\nat k=3 achieves silhouette 0.459948"
+      },
+      {
+        "page_number": 1,
+        "section": "Experimental Setup",
+        "evidence_text": "KMeans: init=k-means++, n_init=10, random_state=42, max_iter=300, tol=0.0001, algorithm=lloyd. Fit"
+      },
+      {
+        "page_number": 1,
+        "section": "Dataset Description",
+        "evidence_text": "Apply StandardScaler (with_mean=True, with_std=True) to the entire unlabeled feature matrix before clustering."
+      },
+      {
+        "page_number": 1,
+        "section": "Experimental Setup",
+        "evidence_text": "silhouette_score(X, predicted_labels, metric=euclidean)"
+      },
+      {
+        "page_number": 1,
+        "section": "Dataset Description",
+        "evidence_text": "Use all rows and all feature columns; do not shuffle, split, deduplicate, impute or remove\noutliers."
+      },
+      {
+        "page_number": 1,
+        "section": "Dataset Description",
+        "evidence_text": "Target labels are excluded\nfrom all computations."
+      },
+      {
+        "page_number": 1,
+        "section": "Experimental Setup",
+        "evidence_text": "Runtime: Python 3.12.16, scikit-learn 1.8.0, NumPy 2.3.5. One CPU thread requested."
+      }
+    ],
+    "extraction_status": "extracted",
+    "review_status": "pending",
+    "verification_status": "not_verified",
+    "version": 1,
+    "edited": false
+  },
+  {
+    "claim_text": "Wine at k=3 achieves silhouette 0.284859",
+    "claim_type": "performance",
+    "algorithm": "KMeans",
+    "dataset": "Wine",
+    "metric": "silhouette",
+    "reported_value": 0.284859,
+    "unit": null,
+    "experimental_settings": {
+      "init": "k-means++",
+      "n_init": "10",
+      "random_state": "42",
+      "max_iter": "300",
+      "tol": "0.0001",
+      "algorithm": "lloyd",
+      "scaling": "standard",
+      "metric": "euclidean",
+      "split": "full",
+      "n_clusters": "3"
+    },
+    "testable": true,
+    "missing_information": [],
+    "basis": "reported",
+    "claim_id": "f7f56d7b-4e1d-401e-9e99-34bf2a57f069",
+    "paper_id": 2,
+    "source_references": [
+      {
+        "page_number": 2,
+        "section": "Results",
+        "evidence_text": "Wine at k=3 achieves silhouette 0.284859"
+      },
+      {
+        "page_number": 1,
+        "section": "Experimental Setup",
+        "evidence_text": "KMeans: init=k-means++, n_init=10, random_state=42, max_iter=300, tol=0.0001, algorithm=lloyd. Fit"
+      },
+      {
+        "page_number": 1,
+        "section": "Dataset Description",
+        "evidence_text": "Apply StandardScaler (with_mean=True, with_std=True) to the entire unlabeled feature matrix before clustering."
+      },
+      {
+        "page_number": 1,
+        "section": "Experimental Setup",
+        "evidence_text": "silhouette_score(X, predicted_labels, metric=euclidean)"
+      },
+      {
+        "page_number": 1,
+        "section": "Dataset Description",
+        "evidence_text": "Use all rows and all feature columns; do not shuffle, split, deduplicate, impute or remove\noutliers."
+      },
+      {
+        "page_number": 1,
+        "section": "Dataset Description",
+        "evidence_text": "Target labels are excluded\nfrom all computations."
+      },
+      {
+        "page_number": 1,
+        "section": "Experimental Setup",
+        "evidence_text": "Runtime: Python 3.12.16, scikit-learn 1.8.0, NumPy 2.3.5. One CPU thread requested."
+      }
+    ],
+    "extraction_status": "extracted",
+    "review_status": "pending",
+    "verification_status": "not_verified",
+    "version": 1,
+    "edited": false
+  },
+  {
+    "claim_text": "Iris\nat k=3 achieves silhouette 0.552819",
+    "claim_type": "performance",
+    "algorithm": "KMeans",
+    "dataset": "Iris",
+    "metric": "silhouette",
+    "reported_value": 0.552819,
+    "unit": null,
+    "experimental_settings": {
+      "init": "k-means++",
+      "n_init": "10",
+      "random_state": "42",
+      "max_iter": "300",
+      "tol": "0.0001",
+      "algorithm": "lloyd",
+      "scaling": "none",
+      "metric": "euclidean",
+      "split": "full",
+      "n_clusters": "3"
+    },
+    "testable": true,
+    "missing_information": [],
+    "basis": "reported",
+    "claim_id": "607501ed-9d9c-41a1-8e0e-9e8983ed1a31",
+    "paper_id": 1,
+    "source_references": [
+      {
+        "page_number": 2,
+        "section": "Results",
+        "evidence_text": "Iris\nat k=3 achieves silhouette 0.552819"
+      },
+      {
+        "page_number": 1,
+        "section": "Experimental Setup",
+        "evidence_text": "KMeans: init=k-means++, n_init=10, random_state=42, max_iter=300, tol=0.0001, algorithm=lloyd. Fit"
+      },
+      {
+        "page_number": 1,
+        "section": "Dataset Description",
+        "evidence_text": "Do not apply scaling, normalization or any other transformation."
+      },
+      {
+        "page_number": 1,
+        "section": "Experimental Setup",
+        "evidence_text": "silhouette_score(X, predicted_labels, metric=euclidean)"
+      },
+      {
+        "page_number": 1,
+        "section": "Dataset Description",
+        "evidence_text": "Use all rows and all feature columns; do not shuffle, split, deduplicate, impute or remove\noutliers."
+      },
+      {
+        "page_number": 1,
+        "section": "Dataset Description",
+        "evidence_text": "Target labels are excluded\nfrom all computations."
+      },
+      {
+        "page_number": 1,
+        "section": "Experimental Setup",
+        "evidence_text": "Runtime: Python 3.12.16, scikit-learn 1.8.0, NumPy 2.3.5. One CPU thread requested."
+      }
+    ],
+    "extraction_status": "extracted",
+    "review_status": "pending",
+    "verification_status": "not_verified",
+    "version": 1,
+    "edited": false
+  },
+  {
+    "claim_text": "Wine at k=3 achieves silhouette 0.571138",
+    "claim_type": "performance",
+    "algorithm": "KMeans",
+    "dataset": "Wine",
+    "metric": "silhouette",
+    "reported_value": 0.571138,
+    "unit": null,
+    "experimental_settings": {
+      "init": "k-means++",
+      "n_init": "10",
+      "random_state": "42",
+      "max_iter": "300",
+      "tol": "0.0001",
+      "algorithm": "lloyd",
+      "scaling": "none",
+      "metric": "euclidean",
+      "split": "full",
+      "n_clusters": "3"
+    },
+    "testable": true,
+    "missing_information": [],
+    "basis": "reported",
+    "claim_id": "94c7508a-0dbc-4ec8-bb4d-9a75ca38c034",
+    "paper_id": 1,
+    "source_references": [
+      {
+        "page_number": 2,
+        "section": "Results",
+        "evidence_text": "Wine at k=3 achieves silhouette 0.571138"
+      },
+      {
+        "page_number": 1,
+        "section": "Experimental Setup",
+        "evidence_text": "KMeans: init=k-means++, n_init=10, random_state=42, max_iter=300, tol=0.0001, algorithm=lloyd. Fit"
+      },
+      {
+        "page_number": 1,
+        "section": "Dataset Description",
+        "evidence_text": "Do not apply scaling, normalization or any other transformation."
+      },
+      {
+        "page_number": 1,
+        "section": "Experimental Setup",
+        "evidence_text": "silhouette_score(X, predicted_labels, metric=euclidean)"
+      },
+      {
+        "page_number": 1,
+        "section": "Dataset Description",
+        "evidence_text": "Use all rows and all feature columns; do not shuffle, split, deduplicate, impute or remove\noutliers."
+      },
+      {
+        "page_number": 1,
+        "section": "Dataset Description",
+        "evidence_text": "Target labels are excluded\nfrom all computations."
+      },
+      {
+        "page_number": 1,
+        "section": "Experimental Setup",
+        "evidence_text": "Runtime: Python 3.12.16, scikit-learn 1.8.0, NumPy 2.3.5. One CPU thread requested."
+      }
+    ],
+    "extraction_status": "extracted",
+    "review_status": "pending",
+    "verification_status": "not_verified",
+    "version": 1,
+    "edited": false
+  },
+  {
+    "claim_text": "Iris at k=2 achieves silhouette 0.681046",
+    "claim_type": "performance",
+    "algorithm": "KMeans",
+    "dataset": "Iris",
+    "metric": "silhouette",
+    "reported_value": 0.681046,
+    "unit": null,
+    "experimental_settings": {
+      "init": "k-means++",
+      "n_init": "10",
+      "random_state": "42",
+      "max_iter": "300",
+      "tol": "0.0001",
+      "algorithm": "lloyd",
+      "scaling": "none",
+      "metric": "euclidean",
+      "split": "full",
+      "n_clusters": "2"
+    },
+    "testable": true,
+    "missing_information": [],
+    "basis": "reported",
+    "claim_id": "97640f29-8679-45da-a4df-ab92fa1a4b86",
+    "paper_id": 1,
+    "source_references": [
+      {
+        "page_number": 2,
+        "section": "Results",
+        "evidence_text": "Iris at k=2 achieves silhouette 0.681046"
+      },
+      {
+        "page_number": 1,
+        "section": "Experimental Setup",
+        "evidence_text": "KMeans: init=k-means++, n_init=10, random_state=42, max_iter=300, tol=0.0001, algorithm=lloyd. Fit"
+      },
+      {
+        "page_number": 1,
+        "section": "Dataset Description",
+        "evidence_text": "Do not apply scaling, normalization or any other transformation."
+      },
+      {
+        "page_number": 1,
+        "section": "Experimental Setup",
+        "evidence_text": "silhouette_score(X, predicted_labels, metric=euclidean)"
+      },
+      {
+        "page_number": 1,
+        "section": "Dataset Description",
+        "evidence_text": "Use all rows and all feature columns; do not shuffle, split, deduplicate, impute or remove\noutliers."
+      },
+      {
+        "page_number": 1,
+        "section": "Dataset Description",
+        "evidence_text": "Target labels are excluded\nfrom all computations."
+      },
+      {
+        "page_number": 1,
+        "section": "Experimental Setup",
+        "evidence_text": "Runtime: Python 3.12.16, scikit-learn 1.8.0, NumPy 2.3.5. One CPU thread requested."
+      }
+    ],
+    "extraction_status": "extracted",
+    "review_status": "pending",
+    "verification_status": "not_verified",
+    "version": 1,
+    "edited": false
+  },
+  {
+    "claim_text": "Wine at k=2 achieves silhouette\n0.656854",
+    "claim_type": "performance",
+    "algorithm": "KMeans",
+    "dataset": "Wine",
+    "metric": "silhouette",
+    "reported_value": 0.656854,
+    "unit": null,
+    "experimental_settings": {
+      "init": "k-means++",
+      "n_init": "10",
+      "random_state": "42",
+      "max_iter": "300",
+      "tol": "0.0001",
+      "algorithm": "lloyd",
+      "scaling": "none",
+      "metric": "euclidean",
+      "split": "full",
+      "n_clusters": "2"
+    },
+    "testable": true,
+    "missing_information": [],
+    "basis": "reported",
+    "claim_id": "c00117fa-d349-4b83-bb92-9c330ce4bbb6",
+    "paper_id": 1,
+    "source_references": [
+      {
+        "page_number": 2,
+        "section": "Results",
+        "evidence_text": "Wine at k=2 achieves silhouette\n0.656854"
+      },
+      {
+        "page_number": 1,
+        "section": "Experimental Setup",
+        "evidence_text": "KMeans: init=k-means++, n_init=10, random_state=42, max_iter=300, tol=0.0001, algorithm=lloyd. Fit"
+      },
+      {
+        "page_number": 1,
+        "section": "Dataset Description",
+        "evidence_text": "Do not apply scaling, normalization or any other transformation."
+      },
+      {
+        "page_number": 1,
+        "section": "Experimental Setup",
+        "evidence_text": "silhouette_score(X, predicted_labels, metric=euclidean)"
+      },
+      {
+        "page_number": 1,
+        "section": "Dataset Description",
+        "evidence_text": "Use all rows and all feature columns; do not shuffle, split, deduplicate, impute or remove\noutliers."
+      },
+      {
+        "page_number": 1,
+        "section": "Dataset Description",
+        "evidence_text": "Target labels are excluded\nfrom all computations."
+      },
+      {
+        "page_number": 1,
+        "section": "Experimental Setup",
+        "evidence_text": "Runtime: Python 3.12.16, scikit-learn 1.8.0, NumPy 2.3.5. One CPU thread requested."
+      }
+    ],
+    "extraction_status": "extracted",
+    "review_status": "pending",
+    "verification_status": "not_verified",
+    "version": 1,
+    "edited": false
+  }
+]

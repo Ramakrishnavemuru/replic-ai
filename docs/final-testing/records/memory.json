@@ -1,0 +1,317 @@
+{
+  "total": 8,
+  "items": [
+    {
+      "workspace_id": 1,
+      "category": "episodic",
+      "content": {
+        "outcome": "completed",
+        "kind": "hypothesis",
+        "stage": "report"
+      },
+      "provenance": {
+        "paper_ids": [
+          1,
+          2
+        ],
+        "artifacts": [
+          "cd59e30e-d9ea-4282-8857-ff9c8a4abc4d"
+        ],
+        "stage": "report",
+        "origin": "workflow observation",
+        "validity": "Recheck current evidence and approvals on each use"
+      },
+      "review_status": "pending",
+      "updated_at": "2026-12-22T09:15:28.355115+00:00",
+      "expires_at": "2027-06-20T09:15:28.354131+00:00",
+      "flow_id": "cd59e30e-d9ea-4282-8857-ff9c8a4abc4d",
+      "id": "02f6603b-b027-4616-85e1-c654e2f15d72",
+      "created_at": "2026-12-22T09:15:28.355146+00:00"
+    },
+    {
+      "workspace_id": 1,
+      "category": "semantic",
+      "content": {
+        "versions": {
+          "7201400b-3f43-5d68-821d-3e2ae52c7e6d": 1,
+          "292d0b6e-6333-5e9e-baf5-7bd9d77f93b8": 1,
+          "17f96bd3-9f1c-50cb-a20c-b2734c5dec19": 1,
+          "dad65f56-6b3e-5afd-ba20-8b929f5aca17": 1,
+          "dac2ceae-169e-5ec5-8e76-161eb8eff7db": 1,
+          "382842c6-4cc7-55c2-8893-701131ef00b5": 1
+        },
+        "source_types": [
+          "abstract",
+          "experimental_results",
+          "text"
+        ],
+        "focus": "measurement",
+        "claims": [
+          "97640f29-8679-45da-a4df-ab92fa1a4b86",
+          "607501ed-9d9c-41a1-8e0e-9e8983ed1a31",
+          "c00117fa-d349-4b83-bb92-9c330ce4bbb6",
+          "94c7508a-0dbc-4ec8-bb4d-9a75ca38c034",
+          "826fe546-96ce-41aa-aee8-d4c05819d0dc",
+          "b3c951ce-57e5-4475-9c95-e4b57b2a84e7",
+          "aab0a3da-b92b-447d-874a-b7b8bce1d320",
+          "f7f56d7b-4e1d-401e-9e99-34bf2a57f069"
+        ]
+      },
+      "provenance": {
+        "paper_ids": [
+          1,
+          2
+        ],
+        "artifacts": [
+          "7201400b-3f43-5d68-821d-3e2ae52c7e6d",
+          "292d0b6e-6333-5e9e-baf5-7bd9d77f93b8",
+          "17f96bd3-9f1c-50cb-a20c-b2734c5dec19",
+          "dad65f56-6b3e-5afd-ba20-8b929f5aca17",
+          "dac2ceae-169e-5ec5-8e76-161eb8eff7db",
+          "382842c6-4cc7-55c2-8893-701131ef00b5"
+        ],
+        "stage": "retrieval",
+        "origin": "workflow observation",
+        "validity": "Recheck current evidence and approvals on each use"
+      },
+      "review_status": "pending",
+      "updated_at": "2026-12-22T09:15:27.476801+00:00",
+      "expires_at": "2027-06-20T09:15:27.472463+00:00",
+      "flow_id": "cd59e30e-d9ea-4282-8857-ff9c8a4abc4d",
+      "id": "2e6519f1-4623-4927-8af0-5f3d94165992",
+      "created_at": "2026-12-22T09:15:27.476821+00:00"
+    },
+    {
+      "workspace_id": 1,
+      "category": "working",
+      "content": {
+        "plan": [
+          "discovery",
+          "retrieval",
+          "comparison",
+          "hypothesis",
+          "report"
+        ],
+        "kind": "hypothesis"
+      },
+      "provenance": {
+        "paper_ids": [
+          1,
+          2
+        ],
+        "artifacts": [
+          "cd59e30e-d9ea-4282-8857-ff9c8a4abc4d"
+        ],
+        "stage": "retrieval",
+        "origin": "workflow observation",
+        "validity": "Recheck current evidence and approvals on each use"
+      },
+      "review_status": "pending",
+      "updated_at": "2026-12-22T09:15:26.213088+00:00",
+      "expires_at": "2027-01-21T09:15:26.212714+00:00",
+      "flow_id": "cd59e30e-d9ea-4282-8857-ff9c8a4abc4d",
+      "id": "044e054f-f303-4591-b4e3-1f32d883e083",
+      "created_at": "2026-12-22T09:15:26.213102+00:00"
+    },
+    {
+      "workspace_id": 1,
+      "category": "semantic",
+      "content": {
+        "versions": {
+          "292d0b6e-6333-5e9e-baf5-7bd9d77f93b8": 1,
+          "7201400b-3f43-5d68-821d-3e2ae52c7e6d": 1,
+          "dad65f56-6b3e-5afd-ba20-8b929f5aca17": 1,
+          "dac2ceae-169e-5ec5-8e76-161eb8eff7db": 1,
+          "ef0bf070-e96f-5b3c-8c3a-1b0a7f9632b6": 1,
+          "382842c6-4cc7-55c2-8893-701131ef00b5": 1
+        },
+        "source_types": [
+          "abstract",
+          "experimental_results",
+          "text"
+        ],
+        "focus": "limitations",
+        "claims": [
+          "97640f29-8679-45da-a4df-ab92fa1a4b86"
+        ]
+      },
+      "provenance": {
+        "paper_ids": [
+          1,
+          2
+        ],
+        "artifacts": [
+          "292d0b6e-6333-5e9e-baf5-7bd9d77f93b8",
+          "7201400b-3f43-5d68-821d-3e2ae52c7e6d",
+          "dad65f56-6b3e-5afd-ba20-8b929f5aca17",
+          "dac2ceae-169e-5ec5-8e76-161eb8eff7db",
+          "ef0bf070-e96f-5b3c-8c3a-1b0a7f9632b6",
+          "382842c6-4cc7-55c2-8893-701131ef00b5"
+        ],
+        "stage": "retrieval",
+        "origin": "workflow observation",
+        "validity": "Recheck current evidence and approvals on each use"
+      },
+      "review_status": "pending",
+      "updated_at": "2026-12-22T09:15:24.242870+00:00",
+      "expires_at": "2027-06-20T09:15:24.235895+00:00",
+      "flow_id": "8223b4e8-1d0f-4a30-a478-db2174c961d9",
+      "id": "eb591a50-2a9c-40a4-8f4e-2af6689ee47f",
+      "created_at": "2026-12-22T09:15:24.242921+00:00"
+    },
+    {
+      "workspace_id": 1,
+      "category": "working",
+      "content": {
+        "plan": [
+          "discovery",
+          "retrieval",
+          "comparison",
+          "data",
+          "methodology",
+          "coding",
+          "submission",
+          "observation",
+          "verification",
+          "optimization",
+          "trials",
+          "selection",
+          "submission",
+          "observation",
+          "hypothesis",
+          "report"
+        ],
+        "kind": "complete"
+      },
+      "provenance": {
+        "paper_ids": [
+          1,
+          2
+        ],
+        "artifacts": [
+          "8223b4e8-1d0f-4a30-a478-db2174c961d9"
+        ],
+        "stage": "retrieval",
+        "origin": "workflow observation",
+        "validity": "Recheck current evidence and approvals on each use"
+      },
+      "review_status": "pending",
+      "updated_at": "2026-12-22T09:15:22.678673+00:00",
+      "expires_at": "2027-01-21T09:15:22.678230+00:00",
+      "flow_id": "8223b4e8-1d0f-4a30-a478-db2174c961d9",
+      "id": "414b2b50-36bb-4396-b701-3dce2939178c",
+      "created_at": "2026-12-22T09:15:22.678689+00:00"
+    },
+    {
+      "workspace_id": 1,
+      "category": "episodic",
+      "content": {
+        "outcome": "completed",
+        "kind": "investigation",
+        "stage": "report"
+      },
+      "provenance": {
+        "paper_ids": [
+          1,
+          2
+        ],
+        "artifacts": [
+          "70b01358-17fd-42b7-a188-1671e7d03eba"
+        ],
+        "stage": "report",
+        "origin": "workflow observation",
+        "validity": "Recheck current evidence and approvals on each use"
+      },
+      "review_status": "pending",
+      "updated_at": "2026-12-22T09:15:22.389906+00:00",
+      "expires_at": "2027-06-20T09:15:22.388599+00:00",
+      "flow_id": "70b01358-17fd-42b7-a188-1671e7d03eba",
+      "id": "872be9cd-16f2-46e5-9976-2d063fc3110b",
+      "created_at": "2026-12-22T09:15:22.389950+00:00"
+    },
+    {
+      "workspace_id": 1,
+      "category": "semantic",
+      "content": {
+        "versions": {
+          "7201400b-3f43-5d68-821d-3e2ae52c7e6d": 1,
+          "292d0b6e-6333-5e9e-baf5-7bd9d77f93b8": 1,
+          "dad65f56-6b3e-5afd-ba20-8b929f5aca17": 1,
+          "dac2ceae-169e-5ec5-8e76-161eb8eff7db": 1,
+          "382842c6-4cc7-55c2-8893-701131ef00b5": 1,
+          "17f96bd3-9f1c-50cb-a20c-b2734c5dec19": 1
+        },
+        "source_types": [
+          "abstract",
+          "experimental_results",
+          "text"
+        ],
+        "focus": "limitations",
+        "claims": [
+          "97640f29-8679-45da-a4df-ab92fa1a4b86",
+          "607501ed-9d9c-41a1-8e0e-9e8983ed1a31",
+          "c00117fa-d349-4b83-bb92-9c330ce4bbb6",
+          "94c7508a-0dbc-4ec8-bb4d-9a75ca38c034",
+          "826fe546-96ce-41aa-aee8-d4c05819d0dc",
+          "b3c951ce-57e5-4475-9c95-e4b57b2a84e7",
+          "aab0a3da-b92b-447d-874a-b7b8bce1d320",
+          "f7f56d7b-4e1d-401e-9e99-34bf2a57f069"
+        ]
+      },
+      "provenance": {
+        "paper_ids": [
+          1,
+          2
+        ],
+        "artifacts": [
+          "7201400b-3f43-5d68-821d-3e2ae52c7e6d",
+          "292d0b6e-6333-5e9e-baf5-7bd9d77f93b8",
+          "dad65f56-6b3e-5afd-ba20-8b929f5aca17",
+          "dac2ceae-169e-5ec5-8e76-161eb8eff7db",
+          "382842c6-4cc7-55c2-8893-701131ef00b5",
+          "17f96bd3-9f1c-50cb-a20c-b2734c5dec19"
+        ],
+        "stage": "retrieval",
+        "origin": "workflow observation",
+        "validity": "Recheck current evidence and approvals on each use"
+      },
+      "review_status": "pending",
+      "updated_at": "2026-12-22T09:15:21.776067+00:00",
+      "expires_at": "2027-06-20T09:15:21.770558+00:00",
+      "flow_id": "70b01358-17fd-42b7-a188-1671e7d03eba",
+      "id": "fa5711fc-2cd5-4b8b-a998-98bd36e29ca1",
+      "created_at": "2026-12-22T09:15:21.776084+00:00"
+    },
+    {
+      "workspace_id": 1,
+      "category": "working",
+      "content": {
+        "plan": [
+          "discovery",
+          "retrieval",
+          "comparison",
+          "report"
+        ],
+        "kind": "investigation"
+      },
+      "provenance": {
+        "paper_ids": [
+          1,
+          2
+        ],
+        "artifacts": [
+          "70b01358-17fd-42b7-a188-1671e7d03eba"
+        ],
+        "stage": "retrieval",
+        "origin": "workflow observation",
+        "validity": "Recheck current evidence and approvals on each use"
+      },
+      "review_status": "pending",
+      "updated_at": "2026-12-22T09:15:19.661101+00:00",
+      "expires_at": "2027-01-21T09:15:19.660101+00:00",
+      "flow_id": "70b01358-17fd-42b7-a188-1671e7d03eba",
+      "id": "2c5d42ff-1560-43d9-9af7-60cce0e071e0",
+      "created_at": "2026-12-22T09:15:19.661120+00:00"
+    }
+  ]
+}

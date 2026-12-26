@@ -1,0 +1,276 @@
+[
+  {
+    "plan_id": "a2153b27-af55-4dd2-9199-fe872344744b",
+    "fingerprint": "50d269d7c9bc978535ff53a993563353b5050497242162cabd069f8e207fad01",
+    "dataset": "iris",
+    "sha256": "8c8648b4a0fadce47192e769b137296142d02babe772f204e1dfbe4e336bb663",
+    "k": 3,
+    "reported_silhouette": 0.55,
+    "source": "https://aircconline.com/ijci/V5N2/5216ijci06.pdf#page=8",
+    "table": "Table 2",
+    "settings": {
+      "algorithm": "kmeans",
+      "features": [
+        "petal length (cm)",
+        "petal width (cm)",
+        "sepal length (cm)",
+        "sepal width (cm)"
+      ],
+      "hyperparameters": {
+        "n_clusters": 3
+      },
+      "preprocessing": {
+        "scaling": "none"
+      },
+      "split_configuration": {
+        "strategy": "full",
+        "random_seed": 42
+      },
+      "evaluation_metrics": [
+        "silhouette"
+      ],
+      "verification_tolerance": {
+        "silhouette": 0.02
+      },
+      "methodology_deviations": [
+        "External table reference only. No k search. Original seed and exact software not established."
+      ]
+    },
+    "resources": {
+      "image_id": "ad0365a53947bd289b10b412a4a8f4f3710aa1d5d82bfd1aa155412929f89526",
+      "timeout": 90,
+      "memory_mb": 768,
+      "cpus": 1,
+      "pids": 64,
+      "output_bytes": 8388608,
+      "network": "none",
+      "uid": 65534,
+      "extended": true
+    },
+    "validation": {
+      "valid": true,
+      "errors": [],
+      "checks": [
+        "Pydantic settings",
+        "split integrity",
+        "AST",
+        "imports",
+        "template",
+        "Ruff"
+      ],
+      "code_hash": "013619269b45f70cef0843cc969ae245df73e6c0ced765bfe47fea0c6be56b7e",
+      "template_version": 1
+    },
+    "warnings": 3
+  },
+  {
+    "plan_id": "7e75b543-e4c2-46c7-95a1-2bb2aa4f0124",
+    "fingerprint": "827a21a4a4a9eee0616b9d2feab8df24d56326b2adef340585eb0f22c2668300",
+    "dataset": "wine",
+    "sha256": "c5022890e4a8f69dd188701ff4c2c714c52b955b67cd72b58e14e2bf933de3ab",
+    "k": 3,
+    "reported_silhouette": 0.57,
+    "source": "https://aircconline.com/ijci/V5N2/5216ijci06.pdf#page=8",
+    "table": "Table 2",
+    "settings": {
+      "algorithm": "kmeans",
+      "features": [
+        "alcalinity_of_ash",
+        "alcohol",
+        "ash",
+        "color_intensity",
+        "flavanoids",
+        "hue",
+        "magnesium",
+        "malic_acid",
+        "nonflavanoid_phenols",
+        "od280/od315_of_diluted_wines",
+        "proanthocyanins",
+        "proline",
+        "total_phenols"
+      ],
+      "hyperparameters": {
+        "n_clusters": 3
+      },
+      "preprocessing": {
+        "scaling": "none"
+      },
+      "split_configuration": {
+        "strategy": "full",
+        "random_seed": 42
+      },
+      "evaluation_metrics": [
+        "silhouette"
+      ],
+      "verification_tolerance": {
+        "silhouette": 0.02
+      },
+      "methodology_deviations": [
+        "External table reference only. No k search. Original seed and exact software not established."
+      ]
+    },
+    "resources": {
+      "image_id": "ad0365a53947bd289b10b412a4a8f4f3710aa1d5d82bfd1aa155412929f89526",
+      "timeout": 90,
+      "memory_mb": 768,
+      "cpus": 1,
+      "pids": 64,
+      "output_bytes": 8388608,
+      "network": "none",
+      "uid": 65534,
+      "extended": true
+    },
+    "validation": {
+      "valid": true,
+      "errors": [],
+      "checks": [
+        "Pydantic settings",
+        "split integrity",
+        "AST",
+        "imports",
+        "template",
+        "Ruff"
+      ],
+      "code_hash": "ded342a982caaca043ecf66a96d226c00944fa407c13b34e97198d38a36db986",
+      "template_version": 1
+    },
+    "warnings": 0
+  },
+  {
+    "plan_id": "95351f3d-7fce-45cc-a03f-6115edd144d6",
+    "fingerprint": "680dd66894875302d213e04faf1a407bccb60d743aed6074ac7f6f2b36425e4d",
+    "dataset": "iris",
+    "sha256": "8c8648b4a0fadce47192e769b137296142d02babe772f204e1dfbe4e336bb663",
+    "k": 2,
+    "reported_silhouette": 0.68,
+    "source": "https://cgi.csc.liv.ac.uk/~frans/PostScriptFiles/adma2010chaimontree.pdf#page=10",
+    "table": "Table 5",
+    "settings": {
+      "algorithm": "kmeans",
+      "features": [
+        "petal length (cm)",
+        "petal width (cm)",
+        "sepal length (cm)",
+        "sepal width (cm)"
+      ],
+      "hyperparameters": {
+        "n_clusters": 2
+      },
+      "preprocessing": {
+        "scaling": "none"
+      },
+      "split_configuration": {
+        "strategy": "full",
+        "random_seed": 42
+      },
+      "evaluation_metrics": [
+        "silhouette"
+      ],
+      "verification_tolerance": {
+        "silhouette": 0.02
+      },
+      "methodology_deviations": [
+        "External table reference only. No k search. Original seed and exact software not established."
+      ]
+    },
+    "resources": {
+      "image_id": "ad0365a53947bd289b10b412a4a8f4f3710aa1d5d82bfd1aa155412929f89526",
+      "timeout": 90,
+      "memory_mb": 768,
+      "cpus": 1,
+      "pids": 64,
+      "output_bytes": 8388608,
+      "network": "none",
+      "uid": 65534,
+      "extended": true
+    },
+    "validation": {
+      "valid": true,
+      "errors": [],
+      "checks": [
+        "Pydantic settings",
+        "split integrity",
+        "AST",
+        "imports",
+        "template",
+        "Ruff"
+      ],
+      "code_hash": "7183a78c2b4125db570bc903c4b7ab4b390798803aa25258bf917c0ea2001798",
+      "template_version": 1
+    },
+    "warnings": 3
+  },
+  {
+    "plan_id": "a5e4f96b-e5cc-4971-a284-01c6b722a137",
+    "fingerprint": "548ec75bd180f6d82fd95a2b010f9940e623c75ac641ab7735cc9bc1321194ba",
+    "dataset": "wine",
+    "sha256": "c5022890e4a8f69dd188701ff4c2c714c52b955b67cd72b58e14e2bf933de3ab",
+    "k": 2,
+    "reported_silhouette": 0.66,
+    "source": "https://cgi.csc.liv.ac.uk/~frans/PostScriptFiles/adma2010chaimontree.pdf#page=10",
+    "table": "Table 5",
+    "settings": {
+      "algorithm": "kmeans",
+      "features": [
+        "alcalinity_of_ash",
+        "alcohol",
+        "ash",
+        "color_intensity",
+        "flavanoids",
+        "hue",
+        "magnesium",
+        "malic_acid",
+        "nonflavanoid_phenols",
+        "od280/od315_of_diluted_wines",
+        "proanthocyanins",
+        "proline",
+        "total_phenols"
+      ],
+      "hyperparameters": {
+        "n_clusters": 2
+      },
+      "preprocessing": {
+        "scaling": "none"
+      },
+      "split_configuration": {
+        "strategy": "full",
+        "random_seed": 42
+      },
+      "evaluation_metrics": [
+        "silhouette"
+      ],
+      "verification_tolerance": {
+        "silhouette": 0.02
+      },
+      "methodology_deviations": [
+        "External table reference only. No k search. Original seed and exact software not established."
+      ]
+    },
+    "resources": {
+      "image_id": "ad0365a53947bd289b10b412a4a8f4f3710aa1d5d82bfd1aa155412929f89526",
+      "timeout": 90,
+      "memory_mb": 768,
+      "cpus": 1,
+      "pids": 64,
+      "output_bytes": 8388608,
+      "network": "none",
+      "uid": 65534,
+      "extended": true
+    },
+    "validation": {
+      "valid": true,
+      "errors": [],
+      "checks": [
+        "Pydantic settings",
+        "split integrity",
+        "AST",
+        "imports",
+        "template",
+        "Ruff"
+      ],
+      "code_hash": "7315c03dbfc647bb8e6797f925c8a11b8ebaa495efb2413c731e57f3749e6f3e",
+      "template_version": 1
+    },
+    "warnings": 0
+  }
+]

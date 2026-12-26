@@ -1,0 +1,37 @@
+{
+  "files": {
+    "backend/tests/test_laboratory.py": "f7f4415ac21e355a236cea58c85d4b13602a2b58fc2a369888100e27f05ed0d4",
+    "backend/tests/test_agents.py": "f95e2345cd61e54dd1c732e5c6c9d7bbc5e915d336d8b1415e9caffeb226b678",
+    "backend/tests/test_podman.py": "ed219778cd220cc4460dfa02263df3c78f3b2b778c649886d830aa3ed3381fd9",
+    "frontend/acceptance/cycle.spec.ts": "ad51cfbf94ae254547bce297e9249c8d5858370f6847dde4082495a2b0e02032",
+    "backend/tests/test_portfolio.py": "2a9aaf819203f9976370618de52cf1e16138b13e2ab167884c2ada1383f1c929",
+    "backend/tests/phase_fixture.py": "45c9c8e0996fd870bd0ba101ff0ab687421bd093bdbaeb131e03af5dec56317a",
+    "backend/app/intelligence/experiment.py.txt": "97ebdfbb9cb9de6d83e04f4120dae24eb6431365d6ea3b2c8f8ff1bc3d0e6fd5",
+    "backend/app/science.py": "b05b453c87e64e15a231f887e7912ec9b926ad11ff34a34259902c791827754c",
+    "experiment-runner/Containerfile": "2653561be8fc2d472bcf93c22eb47882837ac2ce0b7ad6cf0660ad732b774a82",
+    "experiment-runner/Dockerfile": "fae02b9931512d8d139198b8cb1e2ca1e07fedaaaa03a6f9838d65758e44a922"
+  },
+  "limits": {
+    "network": "none",
+    "parallel": 1,
+    "cpus": 1,
+    "memory_MiB": 768,
+    "wall_s": 90,
+    "pids": 64,
+    "legacy_memory_MiB": 512,
+    "legacy_wall_s": 70
+  },
+  "groups": {
+    "matrix": {
+      "test_live": 20,
+      "test_fold_isolation": 1,
+      "test_live_podman_pipeline": 1,
+      "test_runtime_boundaries": "inspection and two sleep probes, no fit"
+    },
+    "flows": {
+      "test_full_cycle": 11,
+      "test_standalone_kmeans_and_discrepancy": 4,
+      "cycle.spec.ts": 7
+    }
+  }
+}

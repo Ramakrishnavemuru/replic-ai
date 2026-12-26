@@ -1,0 +1,26 @@
+# Functional safeguards and review limits
+
+The run used disposable local users, synthetic documents, temporary databases, the repository's regression suites and explicitly authorized isolated jobs. This is a record of observed application behavior. It is not a penetration test or an independent security clearance. There is no confirmed vulnerability finding from these checks. The remaining coverage prevents a general conclusion about security.
+
+| Control | Evidence and scope |
+| --- | --- |
+| Sessions | Anonymous access returned 401. Invalid credentials and duplicate registration produced visible messages. Sign-out and protected views were checked. The browser session-loss case removed session state. The existing server test covers rotation and expiry. [Account observations](records/accounts.json) |
+| Workspace boundaries | The second user saw no project data. Requests for another owner's workspace, PDFs, preview, claim evidence, dataset and download, valid plan, run, artifact, verification, report, workflow, approval and memory returned 404. The plan check used the valid plan ID after one initial lookup used a snapshot ID. [Isolation responses](records/isolation.json) |
+| Upload and artifacts | Empty or unsuitable browser selections, invalid PDF signature and repeated checksum produced expected rejections. Package contents were checked for a dataset payload. The failed job retained its own safe log and manifest. [Upload feedback](records/invalid.json) · [Archive list](records/package.json) |
+| Human decisions | One approved batch of eight, one approved set of five validation jobs, one planned failure, one revised retry and one exploratory evaluation. 16 distinct approval IDs matched 16 runs. The original pending workflow was preserved. New human decisions covered the [65 additional jobs](follow-up/execution-ledger.json) including separate fixture scopes. The [new objective](follow-up/objective/outcome.json) stopped for critical split leakage. [Operation ledger](records/run-audit.json) |
+| Private orchestration | Stage-specific tool discovery and observed calls were recorded. The standard tests for scope, malformed requests, grant changes, review closure, pending evidence and budget limits passed. No model or document made an execution decision. [MCP counts](records/mcp-summary.json) |
+| Runtime | Eight live inspections recorded network mode none, UID/GID 65534, a read-only root, dropped capabilities, no-new-privileges, CPU quota equal to one period, 805,306,368 bytes memory and swap ceiling and 64 processes. [Runtime observations](records/runtime.json) |
+| Worker ceilings | The 16 saved manifests carry one CPU, 768 MiB, a 90-second timeout, 64 processes, 8 MiB output, network none and the pinned image. The follow-up added 64 laboratory manifests, a legacy job and three non-training checks including timeout and cancellation of fixed sleepers. No forced resource exhaustion or network connection attempt was induced. [Environment and limits](follow-up/environment.json) · [Results](follow-up/RESULTS.md). [Example manifest](benchmark-artifacts/runs/A-Iris-2/execution_manifest.json) |
+| Memory and secrets | Pending entries remained advisory. The copied workspace authorized removal of one test memory, then returned 404. Browser storage states, credentials, database files, API keys and the VM were excluded from the evidence directory. Known temporary password, auth and graph credential values were checked for accidental inclusion. [Deletion record](records/follow-memory.json) |
+
+The first Wine cancellation client sent an empty object and received 422. Both jobs completed. A fresh decision authorized the [second pair](follow-up/interrupt/decision.json). The [authenticated cancellation request](follow-up/interrupt/cancel-response.json) sent no body and interrupted a running trial. The application kept its control, log and terminal state. Approval logic and isolation limits were unchanged.
+
+## Coverage that remains open
+
+Active testing for SQL injection, XSS, SSRF, path traversal, document prompt attacks, exploitability of file or artifact processing, authorization bypass, agent budget bypass and sandbox escape was outside the functional checks performed. No penetration-testing or attack simulation results are claimed. Standard application tests and benign denial cases cannot rule out those risks. No unrelated site, external scholarly provider or production account was targeted.
+
+The simulated missing session generated expected 401s. A copied storage root caused 404 responses for the preview because the stored file references were absolute. The check was repeated against the matching isolated root without changing the storage confinement logic. [Corrected preview](records/preview-check.json) · [Request summary](records/network-summary.json).
+
+## Release decision
+
+Keep deployment private pending the existing dependency review, independent security evaluation, verification on the intended private infrastructure and explicit owner approval. The QA run did not supply a fresh dependency audit or deployment attestation. No gate was disabled. The temporary QA VM was removed after all artifacts had been checked. [Project release checklist](../RELEASE_CHECKLIST.md).

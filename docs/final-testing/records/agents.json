@@ -1,0 +1,152 @@
+{
+  "items": [
+    {
+      "id": "coding",
+      "stages": [
+        "coding",
+        "repair"
+      ],
+      "tools": [
+        "generate_experiment_code",
+        "validate_experiment_code",
+        "request_experiment_approval",
+        "analyze_failure"
+      ]
+    },
+    {
+      "id": "comparison",
+      "stages": [
+        "comparison"
+      ],
+      "tools": [
+        "compare_research_papers",
+        "identify_research_gaps"
+      ]
+    },
+    {
+      "id": "critic",
+      "stages": [
+        "verification",
+        "evaluation"
+      ],
+      "tools": [
+        "compare_published_and_observed_metrics",
+        "verify_scientific_claim",
+        "generate_discrepancy_report",
+        "evaluate_registered_hypothesis"
+      ]
+    },
+    {
+      "id": "data",
+      "stages": [
+        "data"
+      ],
+      "tools": [
+        "search_datasets",
+        "get_dataset_metadata",
+        "analyze_dataset_quality",
+        "detect_data_leakage",
+        "recommend_preprocessing",
+        "validate_dataset_compatibility"
+      ]
+    },
+    {
+      "id": "execution",
+      "stages": [
+        "submission",
+        "observation",
+        "cancellation"
+      ],
+      "tools": [
+        "submit_approved_experiment",
+        "get_experiment_status",
+        "get_execution_logs",
+        "get_experiment_results",
+        "cancel_authorized_experiment"
+      ]
+    },
+    {
+      "id": "hypothesis",
+      "stages": [
+        "hypothesis"
+      ],
+      "tools": [
+        "retrieve_hypothesis_evidence",
+        "generate_hypothesis_candidates",
+        "design_hypothesis_experiment"
+      ]
+    },
+    {
+      "id": "methodology",
+      "stages": [
+        "methodology"
+      ],
+      "tools": [
+        "generate_experiment_plan",
+        "validate_experiment_plan"
+      ]
+    },
+    {
+      "id": "optimization",
+      "stages": [
+        "optimization",
+        "trials",
+        "selection"
+      ],
+      "tools": [
+        "create_optimization_plan",
+        "validate_search_space",
+        "request_optimization_approval",
+        "run_approved_optimization_study",
+        "get_optimization_results"
+      ]
+    },
+    {
+      "id": "research",
+      "stages": [
+        "discovery",
+        "retrieval"
+      ],
+      "tools": [
+        "search_research_papers",
+        "get_paper_claims",
+        "retrieve_research_evidence",
+        "search_knowledge_graph"
+      ]
+    },
+    {
+      "id": "supervisor",
+      "stages": [
+        "report"
+      ],
+      "tools": []
+    }
+  ],
+  "budget": {
+    "tool_calls": 300,
+    "steps": 80,
+    "llm_calls": 3,
+    "tokens": 32000,
+    "external": 6,
+    "retrievals": 8,
+    "graph_depth": 1,
+    "repairs": 3,
+    "runs": 20,
+    "trials": 12,
+    "seconds": 2400,
+    "concurrent": 1,
+    "artifact_mb": 512
+  },
+  "resources": {
+    "image_id": "58664acb780406952b52c2dd9ad0ec4f72df7e35135dce0d99e16cd5ef8ad8c7",
+    "timeout": 90,
+    "memory_mb": 768,
+    "cpus": 1,
+    "pids": 64,
+    "output_bytes": 8388608,
+    "network": "none",
+    "uid": 65534,
+    "extended": false
+  },
+  "enabled": true
+}

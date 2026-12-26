@@ -1,0 +1,251 @@
+{
+  "elapsed_s": 0.017626624990953133,
+  "workflow": {
+    "workspace_id": 1,
+    "owner_id": 1,
+    "request_key": "ede1de12-dae4-4b15-8525-e7d5781e1d20",
+    "objective": "Review Iris clustering results for cancellation checks",
+    "kind": "investigation",
+    "inputs": {
+      "workspace_id": 1,
+      "objective": "Review Iris clustering results for cancellation checks",
+      "workflow_type": "investigation",
+      "paper_ids": [
+        1,
+        2
+      ],
+      "claim_id": null,
+      "dataset_version_id": null,
+      "baseline_id": null,
+      "gap_id": null,
+      "settings": null,
+      "depth": 6,
+      "mode": "automatic",
+      "discovery_provider": null,
+      "use_ai": false,
+      "memory": true,
+      "reflection": true,
+      "budget": {
+        "tool_calls": 300,
+        "steps": 80,
+        "llm_calls": 3,
+        "tokens": 32000,
+        "external": 6,
+        "retrievals": 8,
+        "graph_depth": 1,
+        "repairs": 3,
+        "runs": 20,
+        "trials": 12,
+        "seconds": 2400,
+        "concurrent": 1,
+        "artifact_mb": 512
+      },
+      "search": {
+        "metric": null,
+        "sampler": "tpe",
+        "seed": 42,
+        "trials": 10,
+        "seconds": 1200,
+        "candidates": []
+      },
+      "request_key": "ede1de12-dae4-4b15-8525-e7d5781e1d20"
+    },
+    "status": "cancelled",
+    "stage": "discovery",
+    "state": {
+      "plan": [
+        "discovery",
+        "retrieval",
+        "comparison",
+        "report"
+      ],
+      "baseline_id": null,
+      "snapshot_id": null,
+      "gate_id": null,
+      "job_ids": [],
+      "active_id": null,
+      "results": [],
+      "study_id": null,
+      "hypothesis_id": null,
+      "verification_id": null,
+      "evidence": [],
+      "retries": {},
+      "focus": "measurement",
+      "resume_status": null,
+      "reserved": {}
+    },
+    "limits": {
+      "tool_calls": 300,
+      "steps": 80,
+      "llm_calls": 3,
+      "tokens": 32000,
+      "external": 6,
+      "retrievals": 8,
+      "graph_depth": 1,
+      "repairs": 3,
+      "runs": 20,
+      "trials": 12,
+      "seconds": 2400,
+      "concurrent": 1,
+      "artifact_mb": 512
+    },
+    "used": {},
+    "reason": "",
+    "updated_at": "2026-12-22T09:15:26.147659+00:00",
+    "revision": 5,
+    "id": "07ebf569-27c8-424e-b659-e9be0c4d3e09",
+    "created_at": "2026-12-22T09:15:26.128814+00:00"
+  },
+  "events": {
+    "total": 6,
+    "items": [
+      {
+        "id": 85,
+        "flow_id": "07ebf569-27c8-424e-b659-e9be0c4d3e09",
+        "created_at": "2026-12-22T09:15:26.129410+00:00",
+        "agent": "supervisor",
+        "kind": "workflow_created",
+        "summary": "Research plan ready for review",
+        "status": "draft",
+        "tool": null,
+        "duration_ms": 0,
+        "artifacts": [],
+        "error": null,
+        "operation_key": null
+      },
+      {
+        "id": 86,
+        "flow_id": "07ebf569-27c8-424e-b659-e9be0c4d3e09",
+        "created_at": "2026-12-22T09:15:26.134100+00:00",
+        "agent": "supervisor",
+        "kind": "workflow_start",
+        "summary": "start",
+        "status": "running",
+        "tool": null,
+        "duration_ms": 0,
+        "artifacts": [],
+        "error": null,
+        "operation_key": null
+      },
+      {
+        "id": 87,
+        "flow_id": "07ebf569-27c8-424e-b659-e9be0c4d3e09",
+        "created_at": "2026-12-22T09:15:26.138447+00:00",
+        "agent": "supervisor",
+        "kind": "workflow_pause",
+        "summary": "pause",
+        "status": "paused",
+        "tool": null,
+        "duration_ms": 0,
+        "artifacts": [],
+        "error": null,
+        "operation_key": null
+      },
+      {
+        "id": 88,
+        "flow_id": "07ebf569-27c8-424e-b659-e9be0c4d3e09",
+        "created_at": "2026-12-22T09:15:26.143225+00:00",
+        "agent": "supervisor",
+        "kind": "workflow_resume",
+        "summary": "resume",
+        "status": "running",
+        "tool": null,
+        "duration_ms": 0,
+        "artifacts": [],
+        "error": null,
+        "operation_key": null
+      },
+      {
+        "id": 89,
+        "flow_id": "07ebf569-27c8-424e-b659-e9be0c4d3e09",
+        "created_at": "2026-12-22T09:15:26.147342+00:00",
+        "agent": "supervisor",
+        "kind": "workflow_cancelled",
+        "summary": "Stopped by owner",
+        "status": "cancelled",
+        "tool": null,
+        "duration_ms": 0,
+        "artifacts": [],
+        "error": null,
+        "operation_key": null
+      },
+      {
+        "id": 90,
+        "flow_id": "07ebf569-27c8-424e-b659-e9be0c4d3e09",
+        "created_at": "2026-12-22T09:15:26.147344+00:00",
+        "agent": "supervisor",
+        "kind": "workflow_cancel",
+        "summary": "cancel",
+        "status": "cancelled",
+        "tool": null,
+        "duration_ms": 0,
+        "artifacts": [],
+        "error": null,
+        "operation_key": null
+      }
+    ]
+  },
+  "tasks": {
+    "total": 0,
+    "items": []
+  },
+  "tool-calls": {
+    "total": 0,
+    "items": []
+  },
+  "report": {
+    "workflow_id": "07ebf569-27c8-424e-b659-e9be0c4d3e09",
+    "status": "cancelled",
+    "objective": "Review Iris clustering results for cancellation checks",
+    "plan": [
+      "discovery",
+      "retrieval",
+      "comparison",
+      "report"
+    ],
+    "reason": "",
+    "agents": [],
+    "published_findings": {},
+    "evidence": {},
+    "paper_comparison": {},
+    "dataset": {},
+    "methodology": {},
+    "code_review": {},
+    "reproduction": [],
+    "verification": {},
+    "failures": [],
+    "repairs": [],
+    "optimization": [],
+    "hypotheses": [],
+    "execution_ledger": [],
+    "approvals": [],
+    "usage": {},
+    "budget": {
+      "tool_calls": 300,
+      "steps": 80,
+      "llm_calls": 3,
+      "tokens": 32000,
+      "external": 6,
+      "retrievals": 8,
+      "graph_depth": 1,
+      "repairs": 3,
+      "runs": 20,
+      "trials": 12,
+      "seconds": 2400,
+      "concurrent": 1,
+      "artifact_mb": 512
+    },
+    "limitations": [
+      "Generated hypotheses require independent testing. Validation selection is exploratory."
+    ],
+    "next_investigations": [],
+    "summary": {
+      "evidence_status": null,
+      "source_count": 0,
+      "conflicts": 0,
+      "gap_titles": [],
+      "verification": "not_verified",
+      "unresolved": []
+    }
+  }
+}

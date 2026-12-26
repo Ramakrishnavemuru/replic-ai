@@ -1,0 +1,100 @@
+{
+  "id": "d567451f-db68-451d-90b2-edcde3902bdb",
+  "plan_id": "6dff4b7d-1cc9-4923-8ed5-dd73951c3897",
+  "name": "Research \u00b7 reproduction",
+  "version": 1,
+  "automation": {
+    "workflow_id": "10c9ad17-befd-4ea4-9071-a2e4834f4f30",
+    "operation": "reproduction",
+    "role": "baseline"
+  },
+  "algorithm": "knn",
+  "paper": "Synthetic classification QA",
+  "dataset": "QA imbalanced",
+  "dataset_version": 1,
+  "seed": 42,
+  "status": "failed",
+  "error": "Sandbox execution failed. Inspect exit code and safe logs.",
+  "exit_code": 1,
+  "created_at": "2026-12-22T09:20:24.866698+00:00",
+  "started_at": "2026-12-22T09:20:28.358922+00:00",
+  "duration": 1.427774,
+  "metrics": {},
+  "verification_status": "not_verified",
+  "verification_id": null,
+  "manifest": {
+    "image_id": "58664acb780406952b52c2dd9ad0ec4f72df7e35135dce0d99e16cd5ef8ad8c7",
+    "review": {
+      "decision": "approved",
+      "reviewed_by": 1,
+      "reviewed_at": "2026-12-22T09:20:24.699707+00:00",
+      "note": "Approved operation 9f9f5d99-3e0d-4050-83fc-f2b0af552b63",
+      "warning_review": "acknowledged",
+      "findings": []
+    },
+    "limits": {
+      "image_id": "58664acb780406952b52c2dd9ad0ec4f72df7e35135dce0d99e16cd5ef8ad8c7",
+      "timeout": 90,
+      "memory_mb": 768,
+      "cpus": 1,
+      "pids": 64,
+      "output_bytes": 8388608,
+      "network": "none",
+      "uid": 65534,
+      "extended": false
+    },
+    "approval_id": "0fddd789-b712-4c78-ab20-59b47dfab580",
+    "fingerprint": "7d86d53b68a5d2f9f0e324df2a2881d7073a8f8d0ea75b5cfc4ed0df3d23a362",
+    "config_version": 1,
+    "code_hash": "4b73d605904561d4e8d882429504ed3f9838e745fd44c7b7dc8e5c77c8d7eb00",
+    "dataset_sha256": "725452978d71a4c6a88c4b1f90747b9bf60e3e1682f1897b84d61ab3b00b4788",
+    "mounted_table_sha256": "55d01af6ee5b6fef236271be3f54df882411343931dd4c90377cd87dfe1e11bd",
+    "split_hash": "67ef72c8b04fc46f794392b490bf1870cb94f30ed242fe810110c6e40db2e17a",
+    "preflight_attempts": 1
+  },
+  "logs": "Fitting training partition 1\nValueError\nneighbors_exceed_training",
+  "events": [
+    {
+      "status": "queued",
+      "message": "Approved workflow operation",
+      "at": "2026-12-22T09:20:24.930762+00:00"
+    },
+    {
+      "status": "preparing_sandbox",
+      "message": "Checking approval and input hashes",
+      "at": "2026-12-22T09:20:28.359418+00:00"
+    },
+    {
+      "status": "running",
+      "message": "Submitted to isolated Podman runtime",
+      "at": "2026-12-22T09:20:28.654108+00:00"
+    },
+    {
+      "status": "failed",
+      "message": "Sandbox execution failed. Inspect exit code and safe logs.",
+      "at": "2026-12-22T09:20:29.787520+00:00"
+    }
+  ],
+  "artifacts": [
+    {
+      "name": "experiment_config.json",
+      "size": 8476,
+      "sha256": "7116485d24be68a6d08e260bfdb4c4b2273bbb2e1ee33f56859092a0ee218733"
+    },
+    {
+      "name": "experiment.py",
+      "size": 13197,
+      "sha256": "4b73d605904561d4e8d882429504ed3f9838e745fd44c7b7dc8e5c77c8d7eb00"
+    },
+    {
+      "name": "execution.log",
+      "size": 124,
+      "sha256": "881b3e7032218851be69dfaec35a86eb841ee2cb9d524675699e9913ad76dc49"
+    },
+    {
+      "name": "execution_manifest.json",
+      "size": 1055,
+      "sha256": "e11ae5216e608524c2416f23266646ffcc200c3530047437eb7b626460e04fb9"
+    }
+  ]
+}

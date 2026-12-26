@@ -1,0 +1,148 @@
+[
+  {
+    "name": "chromadb",
+    "version": "1.5.0",
+    "advisories": [
+      "PYSEC-2026-311",
+      "PYSEC-2026-311",
+      "PYSEC-2026-3814",
+      "PYSEC-2026-3815",
+      "PYSEC-2026-3813"
+    ]
+  },
+  {
+    "name": "orjson",
+    "version": "3.13.0",
+    "advisories": [
+      "PYSEC-2026-4404",
+      "PYSEC-2026-4405",
+      "PYSEC-2026-4403",
+      "PYSEC-2026-4406"
+    ]
+  },
+  {
+    "name": "pillow",
+    "version": "12.3.0",
+    "advisories": [
+      "PYSEC-2026-4327",
+      "PYSEC-2026-4328",
+      "PYSEC-2026-4326",
+      "PYSEC-2026-4339",
+      "PYSEC-2026-4340",
+      "PYSEC-2026-4343",
+      "PYSEC-2026-4334",
+      "PYSEC-2026-4337",
+      "PYSEC-2026-4341",
+      "PYSEC-2026-4330",
+      "PYSEC-2026-4338",
+      "PYSEC-2026-4335",
+      "PYSEC-2026-4336",
+      "PYSEC-2026-4331",
+      "PYSEC-2026-4332",
+      "PYSEC-2026-4329",
+      "PYSEC-2026-4333",
+      "PYSEC-2026-4342",
+      "PYSEC-2026-4363",
+      "CVE-2026-112895",
+      "CVE-2026-112400",
+      "CVE-2026-112897",
+      "CVE-2026-112395",
+      "CVE-2026-112404",
+      "CVE-2026-112899",
+      "CVE-2026-112900",
+      "CVE-2026-112893",
+      "CVE-2026-112891",
+      "CVE-2026-112390",
+      "CVE-2026-112401",
+      "CVE-2026-112391",
+      "CVE-2026-112894",
+      "CVE-2026-112406",
+      "CVE-2026-112399",
+      "CVE-2026-112892",
+      "CVE-2026-112393",
+      "CVE-2026-96638",
+      "CVE-2026-96640",
+      "CVE-2026-96778",
+      "GHSA-78g4-xqwv-q3g8",
+      "CVE-2026-128067",
+      "CVE-2026-128066"
+    ]
+  },
+  {
+    "name": "pypdf",
+    "version": "6.21.3",
+    "advisories": [
+      "CVE-2026-119203",
+      "CVE-2026-119205",
+      "CVE-2026-119204"
+    ]
+  },
+  {
+    "name": "python-dotenv",
+    "version": "1.0.0",
+    "advisories": [
+      "PYSEC-2026-2270",
+      "PYSEC-2026-2270"
+    ]
+  },
+  {
+    "name": "python-multipart",
+    "version": "0.0.20",
+    "advisories": [
+      "PYSEC-2026-1852",
+      "PYSEC-2026-3038",
+      "PYSEC-2026-3039",
+      "PYSEC-2026-3040",
+      "PYSEC-2026-3036",
+      "PYSEC-2026-3037",
+      "PYSEC-2026-1852",
+      "PYSEC-2026-3038",
+      "PYSEC-2026-3037",
+      "PYSEC-2026-3036",
+      "PYSEC-2026-3040",
+      "PYSEC-2026-3039"
+    ]
+  },
+  {
+    "name": "sentence-transformers",
+    "version": "5.1.1",
+    "advisories": [
+      "PYSEC-2026-4164"
+    ]
+  },
+  {
+    "name": "starlette",
+    "version": "0.46.2",
+    "advisories": [
+      "PYSEC-2026-1941",
+      "PYSEC-2026-1942",
+      "PYSEC-2026-161",
+      "PYSEC-2026-161",
+      "PYSEC-2026-2281",
+      "PYSEC-2026-2280",
+      "PYSEC-2026-249",
+      "PYSEC-2026-248",
+      "PYSEC-2026-249",
+      "PYSEC-2026-248",
+      "PYSEC-2026-1942",
+      "PYSEC-2026-1941",
+      "PYSEC-2026-2281",
+      "PYSEC-2026-2280"
+    ]
+  },
+  {
+    "name": "transformers",
+    "version": "4.57.6",
+    "advisories": [
+      "PYSEC-2025-217",
+      "PYSEC-2026-2288",
+      "PYSEC-2026-2289",
+      "PYSEC-2026-2290",
+      "PYSEC-2026-2288",
+      "PYSEC-2026-2289",
+      "PYSEC-2026-2290",
+      "PYSEC-2026-3929",
+      "PYSEC-2026-4174"
+    ]
+  }
+]

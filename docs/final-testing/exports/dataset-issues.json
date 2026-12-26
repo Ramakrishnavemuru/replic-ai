@@ -1,0 +1,325 @@
+{
+  "title": "Dataset intelligence",
+  "kind": "dataset",
+  "version": 1,
+  "workspace": "K-Means Scientific Reproduction Test Laboratory",
+  "workspace_id": 1,
+  "key": "25c14bbf-5a3c-414b-af44-0a7b0e7072d0",
+  "generated": "2026-12-22T09:24:57.850676+00:00",
+  "conclusion": "Missing values by feature are percentages. Check leakage and sampling before fitting.",
+  "rows": [
+    [
+      "Dataset",
+      "issues",
+      "Version 1"
+    ],
+    [
+      "Source",
+      "SHA-256",
+      "8e63ac839707f772b146999dc909f46f70a473d1c8596ac2e3e7803022ea634c"
+    ],
+    [
+      "Profile",
+      "rows",
+      "50"
+    ],
+    [
+      "Profile",
+      "features",
+      "2"
+    ],
+    [
+      "Profile",
+      "missing rows",
+      "1"
+    ],
+    [
+      "Profile",
+      "duplicates",
+      "42"
+    ],
+    [
+      "Profile",
+      "distribution",
+      "counts = label = 0  /  count = 48  /  percent = 96.0 · label = 1  /  count = 2  /  percent = 4.0  /  majority = 0  /  minority = 1  /  imbalance ratio = 24.0  /  classes = 2"
+    ],
+    [
+      "Profile",
+      "quality",
+      "None recorded"
+    ],
+    [
+      "Profile",
+      "leakage",
+      "title = Identical to target  /  columns = copy  /  records = 50  /  evidence = Every value matches the target  /  recommendation = Exclude before modeling  /  basis = confirmed  /  severity = critical  /  review status = pending · title = Strong target association  /  columns = label · copy  /  records = 50  /  evidence = Pearson r = 1.0000  /  recommendation = Check for proxies. Correlation alone does not prove leakage  /  basis = potential  /  severity = warning  /  review status = pending · title = Repeated features  /  columns = None recorded  /  records = 42  /  evidence = Multiple records have identical inputs  /  recommendation = Check source independence before splitting  /  basis = potential  /  severity = warning  /  review status = pending"
+    ],
+    [
+      "Profile",
+      "recommendations",
+      "Verify the unit of observation and any preprocessing done before upload. · Fit imputation on training rows only. Resolve missing labels before splitting. · Investigate duplicate records before removal. · Consider balanced accuracy, macro F1 and stratified splitting. · Inspect outliers before choosing robust scaling or training-only clipping."
+    ],
+    [
+      "Feature",
+      "value",
+      "type = numeric  /  unique = 5  /  missing = 1  /  mean = 1.8979591836734695  /  std = 1.432435250997168  /  min = 0.0  /  max = 4.0  /  iqr outliers = 0"
+    ],
+    [
+      "Feature",
+      "copy",
+      "type = numeric  /  unique = 2  /  missing = 0  /  mean = 0.04  /  std = 0.1979486637221574  /  min = 0.0  /  max = 1.0  /  iqr outliers = 2"
+    ],
+    [
+      "Feature",
+      "label",
+      "type = numeric  /  unique = 2  /  missing = 0  /  mean = 0.04  /  std = 0.1979486637221574  /  min = 0.0  /  max = 1.0  /  iqr outliers = 2"
+    ],
+    [
+      "Interpretation",
+      "Limits",
+      "Missing values by feature are percentages. Check leakage and sampling before fitting."
+    ]
+  ],
+  "sources": [],
+  "chart": [
+    [
+      "value",
+      2.0
+    ],
+    [
+      "copy",
+      0.0
+    ],
+    [
+      "label",
+      0.0
+    ]
+  ],
+  "record": {
+    "dataset": {
+      "id": "d943ca46-8681-4c06-a6a3-fbb700be7214",
+      "workspace_id": 1,
+      "owner_id": 1,
+      "name": "issues",
+      "description": "",
+      "archived": false,
+      "version": 1,
+      "version_id": "25c14bbf-5a3c-414b-af44-0a7b0e7072d0",
+      "paper_id": null,
+      "claim_id": null,
+      "created_at": "2026-12-22T09:12:35.529433+00:00",
+      "status": "analyzed",
+      "sha256": "8e63ac839707f772b146999dc909f46f70a473d1c8596ac2e3e7803022ea634c",
+      "filename": "issues.csv",
+      "format": "csv",
+      "bytes": 414,
+      "table_hash": "0c46e889239f5413400d36526b2c9b79de21516790574b236f691540989d0b16",
+      "source": {
+        "provider": "upload",
+        "version": "Controlled QA",
+        "license": ""
+      },
+      "task_type": "classification",
+      "target_column": "label",
+      "rows": 50,
+      "features": 2,
+      "warnings": 4
+    },
+    "profile": {
+      "rows": 50,
+      "features": 2,
+      "memory_bytes": 1332,
+      "types": {
+        "numeric": 3
+      },
+      "columns": {
+        "value": {
+          "type": "numeric",
+          "unique": 5,
+          "missing": 1,
+          "missing_pct": 2.0,
+          "placeholders": {
+            "": 1
+          },
+          "min": 0.0,
+          "max": 4.0,
+          "mean": 1.8979591836734695,
+          "median": 2.0,
+          "std": 1.432435250997168,
+          "variance": 2.05187074829932,
+          "q1": 1.0,
+          "q3": 3.0,
+          "iqr": 2.0,
+          "skewness": 0.09755997615131665,
+          "histogram": [
+            11,
+            10,
+            10,
+            9,
+            9
+          ],
+          "edges": [
+            0.0,
+            0.8,
+            1.6,
+            2.4000000000000004,
+            3.2,
+            4.0
+          ],
+          "iqr_outliers": 0,
+          "z_outliers": 0
+        },
+        "copy": {
+          "type": "numeric",
+          "unique": 2,
+          "missing": 0,
+          "missing_pct": 0.0,
+          "placeholders": {},
+          "min": 0.0,
+          "max": 1.0,
+          "mean": 0.04,
+          "median": 0.0,
+          "std": 0.1979486637221574,
+          "variance": 0.03918367346938775,
+          "q1": 0.0,
+          "q3": 0.0,
+          "iqr": 0.0,
+          "skewness": 4.841322569767175,
+          "histogram": [
+            48,
+            2
+          ],
+          "edges": [
+            0.0,
+            0.5,
+            1.0
+          ],
+          "iqr_outliers": 2,
+          "z_outliers": 2
+        },
+        "label": {
+          "type": "numeric",
+          "unique": 2,
+          "missing": 0,
+          "missing_pct": 0.0,
+          "placeholders": {},
+          "min": 0.0,
+          "max": 1.0,
+          "mean": 0.04,
+          "median": 0.0,
+          "std": 0.1979486637221574,
+          "variance": 0.03918367346938775,
+          "q1": 0.0,
+          "q3": 0.0,
+          "iqr": 0.0,
+          "skewness": 4.841322569767175,
+          "histogram": [
+            48,
+            2
+          ],
+          "edges": [
+            0.0,
+            0.5,
+            1.0
+          ],
+          "iqr_outliers": 2,
+          "z_outliers": 2
+        }
+      },
+      "missing_rows": 1,
+      "patterns": [
+        [
+          [
+            "value"
+          ],
+          1
+        ]
+      ],
+      "duplicates": 42,
+      "repeated_features": 42,
+      "distribution": {
+        "counts": [
+          {
+            "label": "0",
+            "count": 48,
+            "percent": 96.0
+          },
+          {
+            "label": "1",
+            "count": 2,
+            "percent": 4.0
+          }
+        ],
+        "majority": "0",
+        "minority": "1",
+        "imbalance_ratio": 24.0,
+        "classes": 2
+      },
+      "correlations": {
+        "value": {
+          "value": 1.0,
+          "copy": -0.057903794097384574,
+          "label": -0.057903794097384574
+        },
+        "copy": {
+          "value": -0.057903794097384574,
+          "copy": 1.0,
+          "label": 1.0
+        },
+        "label": {
+          "value": -0.057903794097384574,
+          "copy": 1.0,
+          "label": 1.0
+        }
+      },
+      "quality": [],
+      "leakage": [
+        {
+          "title": "Identical to target",
+          "columns": [
+            "copy"
+          ],
+          "records": 50,
+          "evidence": "Every value matches the target",
+          "recommendation": "Exclude before modeling",
+          "basis": "confirmed",
+          "severity": "critical",
+          "review_status": "pending"
+        },
+        {
+          "title": "Strong target association",
+          "columns": [
+            "label",
+            "copy"
+          ],
+          "records": 50,
+          "evidence": "Pearson r = 1.0000",
+          "recommendation": "Check for proxies. Correlation alone does not prove leakage",
+          "basis": "potential",
+          "severity": "warning",
+          "review_status": "pending"
+        },
+        {
+          "title": "Repeated features",
+          "columns": [],
+          "records": 42,
+          "evidence": "Multiple records have identical inputs",
+          "recommendation": "Check source independence before splitting",
+          "basis": "potential",
+          "severity": "warning",
+          "review_status": "pending"
+        }
+      ],
+      "recommendations": [
+        "Verify the unit of observation and any preprocessing done before upload.",
+        "Fit imputation on training rows only. Resolve missing labels before splitting.",
+        "Investigate duplicate records before removal.",
+        "Consider balanced accuracy, macro F1 and stratified splitting.",
+        "Inspect outliers before choosing robust scaling or training-only clipping."
+      ],
+      "limitations": [
+        "Top 20 missing patterns and 100 classes shown. Blank and common placeholder tokens interpreted as missing.",
+        "Pearson and IQR diagnostics are exploratory. Independence and upstream fitting need review."
+      ]
+    }
+  }
+}

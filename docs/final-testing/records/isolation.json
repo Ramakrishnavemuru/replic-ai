@@ -1,0 +1,20 @@
+{
+  "protected": true,
+  "workspaces/1": 404,
+  "papers/1": 404,
+  "papers/1/preview/2": 404,
+  "claims/826fe546-96ce-41aa-aee8-d4c05819d0dc/evidence": 404,
+  "datasets/7a1bbae2-2085-48a3-8270-c09a28c70fde": 404,
+  "datasets/7a1bbae2-2085-48a3-8270-c09a28c70fde/download": 404,
+  "experiments/b742b468-5717-4449-b916-8addd70d3ed2": 404,
+  "runs/57803967-3e6f-4ed9-90cb-33cb3f82e4a0": 404,
+  "runs/57803967-3e6f-4ed9-90cb-33cb3f82e4a0/artifacts/metrics.json": 404,
+  "verifications/604d09af-ed85-40d6-9965-7ac2daacecae": 404,
+  "portfolio/1/reports/experiment/57803967-3e6f-4ed9-90cb-33cb3f82e4a0": 404,
+  "workflows/8223b4e8-1d0f-4a30-a478-db2174c961d9": 404,
+  "approvals/7edb8f05-a1a0-4234-80a2-c6b7d0acd36c": 404,
+  "memory/02f6603b-b027-4616-85e1-c654e2f15d72": 404,
+  "plan": 404,
+  "visibility": 0,
+  "expired": true
+}

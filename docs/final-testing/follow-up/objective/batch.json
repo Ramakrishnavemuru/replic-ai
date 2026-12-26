@@ -1,0 +1,26 @@
+[
+  {
+    "key": "0",
+    "id": "8f22b56f-7cde-436c-97e6-d0cb808003cb",
+    "fingerprint": "91c84f910a256a9c39104268b141a083327d7fcb52d1aafb6aeeae8cdec4ecf5",
+    "code_hash": "46e813ce76eeb7608f58ddeba94e3c70815f47b8dde11f1fc31fec1a72ab678f",
+    "dataset": "Iris",
+    "dataset_hash": "9e9a173037b493d682c174f608f9bbeb86787eb5484c3d917f50a0fefa2231f8",
+    "version": 1,
+    "scaling": "none",
+    "seed": 42,
+    "k": 2,
+    "split": "full",
+    "limits": {
+      "image_id": "7640f4bbc5baa2e8c8381bfa7af94cd8028c0f09ce7449533f44a6f95e311b50",
+      "timeout": 90,
+      "memory_mb": 768,
+      "cpus": 1,
+      "pids": 64,
+      "output_bytes": 8388608,
+      "network": "none",
+      "uid": 65534,
+      "extended": true
+    }
+  }
+]

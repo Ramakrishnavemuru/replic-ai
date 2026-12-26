@@ -1,0 +1,9 @@
+# Only for a dedicated native worker on the same private machine.
+services:
+  postgres:
+    ports:
+      - "127.0.0.1:55432:5432"
+    networks: [private, worker]
+networks:
+  worker:
+

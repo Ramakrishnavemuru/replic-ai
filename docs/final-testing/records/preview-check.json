@@ -1,0 +1,54 @@
+{
+  "reader": {
+    "pixels": [
+      1273,
+      1800
+    ],
+    "before": "45",
+    "after": "46",
+    "preview": "Original PDF page 2"
+  },
+  "dashboard": {
+    "stats": {
+      "indexed": 2,
+      "vectors": 2,
+      "graph": 2,
+      "datasets": 3,
+      "analyzed": 3,
+      "runs": 14,
+      "running": 0,
+      "queued": 0,
+      "completed": 14,
+      "failed": 0,
+      "studies": 1,
+      "hypotheses": 3,
+      "gaps": 25,
+      "active": 1,
+      "approvals": 1,
+      "processing_ms": 633,
+      "reproduced": 0,
+      "partially_reproduced": 0,
+      "inconclusive": 8,
+      "contradicted": 0,
+      "workflows": {
+        "awaiting_approval": 1,
+        "cancelled": 1,
+        "completed": 5,
+        "needs_review": 1
+      },
+      "optimization": {
+        "completed": 1
+      },
+      "ingestion": {
+        "completed": 2
+      },
+      "execution_seconds": 1.7678445,
+      "duration_sample": 14
+    },
+    "text": "\nDashboard\n\n Refresh\n\nACTIVE WORKSPACE\n\nK-Means Scientific Reproduction Test Laboratory\n\n8 testable claims · 25 research gaps · 3 hypotheses\n\n Upload papers\n New workspace\n Start research\nResearch papers\n2\nScientific claims\n8\nDatasets\n3\nCompleted runs\n14\nReproduced\n0\nActive workflows\n1\nResearch workflow\n Compare papers\n Create experiment\nPapers\n2 added\nEvidence\n2 indexed\nDatasets\n3 analyzed\nExperiments\n14 runs\nVerification\n8 verdicts\nOptimization\n1 study\nDiscovery\n3 proposed\nRecent research\nTimeline \nAdded\nOpened\nRuns\nHypotheses\nWorkspaces\nFeature Standardization and K-Means Clustering on Iris and Wine\n2 pages · 12/22/2026\nCompleted\nK-Means Clustering on Raw Iris and Wine Features\n2 pages · 12/22/2026\nCompleted\n1 pending approval\nReview →\nActivity breakdown\nPapers\nRuns\nVerdicts\nWorkflows\n2"
+  },
+  "quality": {
+    "filter": "alcohol",
+    "bins": 0
+  }
+}

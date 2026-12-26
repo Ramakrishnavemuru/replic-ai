@@ -1,0 +1,2537 @@
+{
+  "suites": [
+    {
+      "suite": "backend",
+      "seconds": 76.827,
+      "total": 155,
+      "passed": 126,
+      "skipped": 29
+    },
+    {
+      "suite": "livegraph",
+      "seconds": 12.875,
+      "total": 4,
+      "passed": 4
+    },
+    {
+      "suite": "unit",
+      "seconds": 0.371819374,
+      "total": 26,
+      "passed": 26
+    },
+    {
+      "suite": "compat",
+      "seconds": 6.818113,
+      "total": 9,
+      "passed": 5,
+      "skipped": 4
+    },
+    {
+      "suite": "phase",
+      "seconds": 54.095687,
+      "total": 8,
+      "passed": 7,
+      "skipped": 1
+    }
+  ],
+  "logical": {
+    "passed": 168,
+    "skipped": 28
+  },
+  "invocations": [
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_agents::test_research",
+      "status": "passed",
+      "seconds": 1.198
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_agents::test_scoped_execution",
+      "status": "passed",
+      "seconds": 1.743
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_agents::test_two_sources",
+      "status": "passed",
+      "seconds": 1.607
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_agents::test_full_cycle",
+      "status": "skipped",
+      "seconds": 0.0,
+      "reason": "Rootless VM required"
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_agents::test_restart_and_budget",
+      "status": "passed",
+      "seconds": 1.445
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_agents::test_memory_and_authorization",
+      "status": "passed",
+      "seconds": 1.699
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_agents::test_tools_and_injection",
+      "status": "passed",
+      "seconds": 1.23
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_agents::test_critical_and_budget",
+      "status": "passed",
+      "seconds": 2.087
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_agents::test_cannot_change_grant",
+      "status": "passed",
+      "seconds": 1.675
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_agents::test_review_closure",
+      "status": "passed",
+      "seconds": 2.267
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_agents::test_optuna_storage_and_adapter[tpe]",
+      "status": "passed",
+      "seconds": 0.008
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_agents::test_optuna_storage_and_adapter[random]",
+      "status": "passed",
+      "seconds": 0.005
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_agents::test_optuna_storage_and_adapter[grid]",
+      "status": "passed",
+      "seconds": 0.007
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_agents::test_rejected_config",
+      "status": "passed",
+      "seconds": 1.419
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_agents::test_projection",
+      "status": "passed",
+      "seconds": 1.265
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_agents::test_diagnostic_categories",
+      "status": "passed",
+      "seconds": 0.0
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_agents::test_draft_resources",
+      "status": "passed",
+      "seconds": 1.352
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_agents::test_hypothesis_missing_evidence",
+      "status": "passed",
+      "seconds": 1.041
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_agents::test_standalone_kmeans_and_discrepancy",
+      "status": "skipped",
+      "seconds": 0.0,
+      "reason": "Rootless VM required"
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_agents::test_sandbox_unavailable_stops_repair",
+      "status": "passed",
+      "seconds": 2.33
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_agents::test_pending_index_waits_without_repeating_work",
+      "status": "passed",
+      "seconds": 1.075
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_agents::test_focus_and_token_budget",
+      "status": "passed",
+      "seconds": 1.493
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_clustering_evidence::test_declared_protocol_follows_selected_claim[Do not apply scaling, normalization or any other transformation.-none]",
+      "status": "passed",
+      "seconds": 0.001
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_clustering_evidence::test_declared_protocol_follows_selected_claim[Apply StandardScaler (with_mean=True, with_std=True) to all features.-standard]",
+      "status": "passed",
+      "seconds": 0.0
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_clustering_evidence::test_abstains_from_ambiguous_or_invalid_reports[Do not apply scaling, normalization or any other transformation. Apply StandardScaler (with_mean=True, with_std=True) to all features.-Example at k=4 achieves silhouette 0.431247.]",
+      "status": "passed",
+      "seconds": 0.0
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_clustering_evidence::test_abstains_from_ambiguous_or_invalid_reports[Do not apply StandardScaler.-Example at k=4 achieves silhouette 0.431247.]",
+      "status": "passed",
+      "seconds": 0.0
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_clustering_evidence::test_abstains_from_ambiguous_or_invalid_reports[Do not apply scaling, normalization or any other transformation.-Example at k=4 achieves silhouette 0.431247%.]",
+      "status": "passed",
+      "seconds": 0.0
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_clustering_evidence::test_abstains_from_ambiguous_or_invalid_reports[Do not apply scaling, normalization or any other transformation.-Example at k=4 achieves silhouette 1.01.]",
+      "status": "passed",
+      "seconds": 0.0
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_clustering_evidence::test_abstains_from_ambiguous_or_invalid_reports[Do not apply scaling, normalization or any other transformation.-Example at k=4 achieves accuracy 0.431247.]",
+      "status": "passed",
+      "seconds": 0.0
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_clustering_evidence::test_styled_title_and_borderless_results",
+      "status": "passed",
+      "seconds": 0.009
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_clustering_evidence::test_scale_difference_is_a_methodological_gap",
+      "status": "passed",
+      "seconds": 0.0
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_clustering_evidence::test_select_quoted_result_or_abstain[Which silhouette score does Example report with four clusters?-True]",
+      "status": "passed",
+      "seconds": 0.0
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_clustering_evidence::test_select_quoted_result_or_abstain[Which silhouette score does Example report at k=8?-False]",
+      "status": "passed",
+      "seconds": 0.0
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_clustering_evidence::test_select_quoted_result_or_abstain[What classification accuracy is reported?-False]",
+      "status": "passed",
+      "seconds": 0.0
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_clustering_evidence::test_scaling_hypothesis_uses_reported_evidence",
+      "status": "passed",
+      "seconds": 0.001
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_clustering_evidence::test_report_does_not_assume_publication",
+      "status": "passed",
+      "seconds": 0.0
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_clustering_evidence::test_verification_distinguishes_prose_from_real_scaling_changes[Do not apply scaling, normalization or any other transformation.-standard]",
+      "status": "passed",
+      "seconds": 0.001
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_clustering_evidence::test_verification_distinguishes_prose_from_real_scaling_changes[Apply StandardScaler (with_mean=True, with_std=True) to all features.-standard]",
+      "status": "passed",
+      "seconds": 0.0
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_contract::test_contract_inventory",
+      "status": "passed",
+      "seconds": 0.177
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_contract::test_private_portfolio",
+      "status": "passed",
+      "seconds": 0.017
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_graph::test_graph_disabled_and_entity_aliases",
+      "status": "passed",
+      "seconds": 0.002
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_graph::test_wrapped_pdf_claim_retains_dataset_and_literal_provenance",
+      "status": "passed",
+      "seconds": 0.0
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_graph::test_source_backed_parameterized_index_and_traversal",
+      "status": "passed",
+      "seconds": 0.001
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_graph::test_graph_api_owner_and_unavailable",
+      "status": "passed",
+      "seconds": 0.806
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_graph::test_reviewed_extraction_requires_literal_chunk_evidence",
+      "status": "passed",
+      "seconds": 0.001
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_graph_live::test_live_graph_persistence_traversal_and_cleanup",
+      "status": "skipped",
+      "seconds": 0.0,
+      "reason": "Live Neo4j integration was not requested"
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_graph_live::test_reviewed_evidence_without_numeric_claim",
+      "status": "skipped",
+      "seconds": 0.0,
+      "reason": "Live Neo4j integration was not requested"
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_graph_live::test_cross_paper_alias_retrieval_and_review_correction",
+      "status": "skipped",
+      "seconds": 0.0,
+      "reason": "Live Neo4j integration was not requested"
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_intelligence::test_auth_session_rotation_expiry_and_errors",
+      "status": "passed",
+      "seconds": 0.507
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_intelligence::test_workspace_crud_and_idor",
+      "status": "passed",
+      "seconds": 0.397
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_intelligence::test_pdf_batch_artifacts_and_access",
+      "status": "passed",
+      "seconds": 1.26
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_intelligence::test_limits_password_and_traversal",
+      "status": "passed",
+      "seconds": 0.678
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_intelligence::test_ocr_fallback_then_retry",
+      "status": "passed",
+      "seconds": 1.965
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_intelligence::test_private_addresses[http://127.0.0.1/]",
+      "status": "passed",
+      "seconds": 0.001
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_intelligence::test_private_addresses[file:///etc/hosts]",
+      "status": "passed",
+      "seconds": 0.0
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_intelligence::test_private_addresses[https://user@localhost/a]",
+      "status": "passed",
+      "seconds": 0.0
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_intelligence::test_private_addresses[http://[::1]/]",
+      "status": "passed",
+      "seconds": 0.0
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_intelligence::test_private_addresses[http://169.254.169.254/]",
+      "status": "passed",
+      "seconds": 0.003
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_intelligence::test_private_addresses[http://10.2.3.4/]",
+      "status": "passed",
+      "seconds": 0.001
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_intelligence::test_private_addresses[https://[::ffff:127.0.0.1]/]",
+      "status": "passed",
+      "seconds": 0.0
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_intelligence::test_private_addresses[http://localhost:3000/]",
+      "status": "passed",
+      "seconds": 0.0
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_intelligence::test_private_addresses[http://192.168.1.1/]",
+      "status": "passed",
+      "seconds": 0.001
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_intelligence::test_private_addresses[http://[fd00::1]/]",
+      "status": "passed",
+      "seconds": 0.0
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_intelligence::test_redirect_revalidation_and_mixed_dns",
+      "status": "passed",
+      "seconds": 0.0
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_intelligence::test_import_doi_arxiv_paywall",
+      "status": "passed",
+      "seconds": 0.913
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_intelligence::test_extraction_review_revisions_and_isolation",
+      "status": "passed",
+      "seconds": 1.048
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_intelligence::test_provider_partial_preserves_pages[malformed]",
+      "status": "passed",
+      "seconds": 0.77
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_intelligence::test_provider_partial_preserves_pages[rate]",
+      "status": "passed",
+      "seconds": 0.768
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_intelligence::test_provider_partial_preserves_pages[unsupported]",
+      "status": "passed",
+      "seconds": 0.76
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_intelligence::test_schema_config_and_migration",
+      "status": "passed",
+      "seconds": 0.059
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_intelligence::test_restart_after_timeout",
+      "status": "passed",
+      "seconds": 1.516
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_intelligence::test_compact_model_selects_results_only",
+      "status": "passed",
+      "seconds": 0.877
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_intelligence::test_cloud_adapter_credentials_are_server_only[groq-api.groq.com]",
+      "status": "passed",
+      "seconds": 0.003
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_intelligence::test_cloud_adapter_credentials_are_server_only[gemini-generativelanguage.googleapis.com]",
+      "status": "passed",
+      "seconds": 0.003
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_approval",
+      "status": "passed",
+      "seconds": 1.711
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_live[classification-decision_tree-accuracy]",
+      "status": "skipped",
+      "seconds": 0.0,
+      "reason": "Disposable rootless Podman only"
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_live[regression-linear_regression-rmse]",
+      "status": "skipped",
+      "seconds": 0.0,
+      "reason": "Disposable rootless Podman only"
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_live[clustering-kmeans-silhouette]",
+      "status": "skipped",
+      "seconds": 0.0,
+      "reason": "Disposable rootless Podman only"
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_live[classification-ann-accuracy]",
+      "status": "skipped",
+      "seconds": 0.0,
+      "reason": "Disposable rootless Podman only"
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_live[classification-xgboost-accuracy]",
+      "status": "skipped",
+      "seconds": 0.0,
+      "reason": "Disposable rootless Podman only"
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_live[classification-logistic_regression-accuracy]",
+      "status": "skipped",
+      "seconds": 0.0,
+      "reason": "Disposable rootless Podman only"
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_live[classification-random_forest-accuracy]",
+      "status": "skipped",
+      "seconds": 0.0,
+      "reason": "Disposable rootless Podman only"
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_live[classification-svm-accuracy]",
+      "status": "skipped",
+      "seconds": 0.0,
+      "reason": "Disposable rootless Podman only"
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_live[classification-knn-accuracy]",
+      "status": "skipped",
+      "seconds": 0.0,
+      "reason": "Disposable rootless Podman only"
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_live[classification-gaussian_nb-accuracy]",
+      "status": "skipped",
+      "seconds": 0.0,
+      "reason": "Disposable rootless Podman only"
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_live[classification-gradient_boosting-accuracy]",
+      "status": "skipped",
+      "seconds": 0.0,
+      "reason": "Disposable rootless Podman only"
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_live[regression-ridge-rmse]",
+      "status": "skipped",
+      "seconds": 0.0,
+      "reason": "Disposable rootless Podman only"
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_live[regression-lasso-rmse]",
+      "status": "skipped",
+      "seconds": 0.0,
+      "reason": "Disposable rootless Podman only"
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_live[regression-random_forest_regressor-rmse]",
+      "status": "skipped",
+      "seconds": 0.0,
+      "reason": "Disposable rootless Podman only"
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_live[regression-decision_tree_regressor-rmse]",
+      "status": "skipped",
+      "seconds": 0.0,
+      "reason": "Disposable rootless Podman only"
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_live[regression-gradient_boosting_regressor-rmse]",
+      "status": "skipped",
+      "seconds": 0.0,
+      "reason": "Disposable rootless Podman only"
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_live[regression-svr-rmse]",
+      "status": "skipped",
+      "seconds": 0.0,
+      "reason": "Disposable rootless Podman only"
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_live[regression-ann-rmse]",
+      "status": "skipped",
+      "seconds": 0.0,
+      "reason": "Disposable rootless Podman only"
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_live[clustering-dbscan-silhouette]",
+      "status": "skipped",
+      "seconds": 0.0,
+      "reason": "Disposable rootless Podman only"
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_live[clustering-agglomerative-silhouette]",
+      "status": "skipped",
+      "seconds": 0.0,
+      "reason": "Disposable rootless Podman only"
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_units",
+      "status": "passed",
+      "seconds": 0.0
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_dataset_intelligence",
+      "status": "passed",
+      "seconds": 3.182
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_formats",
+      "status": "passed",
+      "seconds": 2.594
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_partition_issues_and_validation",
+      "status": "passed",
+      "seconds": 1.535
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_verdict_cases_and_ranges",
+      "status": "passed",
+      "seconds": 0.001
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_tamper_before_worker",
+      "status": "passed",
+      "seconds": 2.16
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_runtime_boundaries",
+      "status": "skipped",
+      "seconds": 0.0,
+      "reason": "Disposable Podman only"
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_fold_isolation",
+      "status": "skipped",
+      "seconds": 0.0,
+      "reason": "Disposable Podman only"
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_proposal_provider_restricted_to_citations",
+      "status": "passed",
+      "seconds": 1.465
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_recovery_and_invalid_artifacts",
+      "status": "passed",
+      "seconds": 1.546
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_regression_eligibility_and_template_security",
+      "status": "passed",
+      "seconds": 1.63
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_explanation_is_only_a_ranking",
+      "status": "passed",
+      "seconds": 1.029
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_method_agreement_requires_all_essential_conditions",
+      "status": "passed",
+      "seconds": 0.001
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_podman::test_runner_security_cleanup_and_failures[completed]",
+      "status": "passed",
+      "seconds": 0.003
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_podman::test_runner_security_cleanup_and_failures[failed]",
+      "status": "passed",
+      "seconds": 0.002
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_podman::test_runner_security_cleanup_and_failures[timeout]",
+      "status": "passed",
+      "seconds": 0.002
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_podman::test_runner_security_cleanup_and_failures[bad-metrics]",
+      "status": "passed",
+      "seconds": 0.002
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_podman::test_unavailable_never_executes",
+      "status": "passed",
+      "seconds": 0.0
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_podman::test_live_podman_pipeline",
+      "status": "skipped",
+      "seconds": 0.001,
+      "reason": "Set RUN_PODMAN_INTEGRATION=1 for the real engine acceptance test"
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_portfolio::test_portfolio_and_scoping",
+      "status": "passed",
+      "seconds": 2.949
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_portfolio::test_schema_and_health",
+      "status": "passed",
+      "seconds": 1.137
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_portfolio::test_sanitized_cells",
+      "status": "passed",
+      "seconds": 0.0
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_rag::test_real_chroma_persistence_upsert_query_and_isolation",
+      "status": "passed",
+      "seconds": 0.037
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_rag::test_chunk_boundaries_ids_and_overlap",
+      "status": "passed",
+      "seconds": 0.002
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_rag::test_retrieval_modes_use_intended_methods[bm25-expected0]",
+      "status": "passed",
+      "seconds": 0.001
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_rag::test_retrieval_modes_use_intended_methods[vector-expected1]",
+      "status": "passed",
+      "seconds": 0.001
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_rag::test_retrieval_modes_use_intended_methods[hybrid-expected2]",
+      "status": "passed",
+      "seconds": 0.001
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_rag::test_fusion_and_reranking_use_real_text",
+      "status": "passed",
+      "seconds": 0.001
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_rag::test_correction_bounded_insufficient_and_provider_failure",
+      "status": "passed",
+      "seconds": 0.001
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_rag::test_citation_rejection_and_no_fabricated_answer",
+      "status": "passed",
+      "seconds": 0.001
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_rag::test_provider_real_http_shapes_retries_usage_and_untrusted_context[ollama]",
+      "status": "passed",
+      "seconds": 0.002
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_rag::test_provider_real_http_shapes_retries_usage_and_untrusted_context[openai-compatible]",
+      "status": "passed",
+      "seconds": 0.002
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_rag::test_provider_malformed_timeout_and_unavailable",
+      "status": "passed",
+      "seconds": 0.005
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_rag::test_extraction_requires_literal_provenance",
+      "status": "passed",
+      "seconds": 0.0
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_rag::test_extraction_uses_only_literal_source_snippets",
+      "status": "passed",
+      "seconds": 0.0
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_rag::test_chat_history_persistence_and_api_isolation",
+      "status": "passed",
+      "seconds": 0.69
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_research::test_boundaries_routing_metrics",
+      "status": "passed",
+      "seconds": 0.001
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_research::test_retrieval_and_citations",
+      "status": "passed",
+      "seconds": 1.093
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_research::test_index_graph_versions_and_deletion",
+      "status": "passed",
+      "seconds": 1.612
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_research::test_comparison_gaps_discovery_and_authorization",
+      "status": "passed",
+      "seconds": 1.202
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_research::test_scholarly_and_traversal_limits",
+      "status": "passed",
+      "seconds": 0.0
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_research::test_populated_upgrade",
+      "status": "passed",
+      "seconds": 0.07
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_research::test_provider_backoff_and_failures",
+      "status": "passed",
+      "seconds": 0.506
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_research::test_claim_update_reindexes_and_import_protections",
+      "status": "passed",
+      "seconds": 2.059
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_research::test_live_research_graph",
+      "status": "skipped",
+      "seconds": 0.001,
+      "reason": "Live Neo4j disabled"
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_research::test_numeric_conflict_safeguards_and_comparison_edit",
+      "status": "passed",
+      "seconds": 1.877
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_research::test_caption_vision_and_unsupported_model_values",
+      "status": "passed",
+      "seconds": 1.293
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_research::test_graph_alias_identity_and_inferred_provenance",
+      "status": "passed",
+      "seconds": 0.0
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_workflow::test_supported_database_urls",
+      "status": "passed",
+      "seconds": 0.08
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_workflow::test_pdf_claim_and_literal_citation",
+      "status": "passed",
+      "seconds": 0.003
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_workflow::test_upload_to_report_and_approval_boundary",
+      "status": "passed",
+      "seconds": 0.802
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_workflow::test_owner_isolation",
+      "status": "passed",
+      "seconds": 0.497
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_workflow::test_claim_edit_rolls_back_when_graph_index_fails",
+      "status": "passed",
+      "seconds": 0.416
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_workflow::test_approved_run_consumes_approval_and_uses_recorded_metrics",
+      "status": "passed",
+      "seconds": 0.45
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_workflow::test_project_deletion_removes_records_and_files",
+      "status": "passed",
+      "seconds": 0.444
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_workflow::test_claim_edit_requires_replanning_before_approval",
+      "status": "passed",
+      "seconds": 0.43
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_workflow::test_verification_never_calls_one_discrepancy_a_contradiction",
+      "status": "passed",
+      "seconds": 0.0
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_workflow::test_logout_revokes_server_session",
+      "status": "passed",
+      "seconds": 0.235
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_workflow::test_cross_user_execution_and_superseded_approvals",
+      "status": "passed",
+      "seconds": 0.49
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_workflow::test_activity_history_persistence_and_scope",
+      "status": "passed",
+      "seconds": 1.562
+    },
+    {
+      "suite": "livegraph",
+      "test": "backend.tests.test_graph_live::test_live_graph_persistence_traversal_and_cleanup",
+      "status": "passed",
+      "seconds": 1.87
+    },
+    {
+      "suite": "livegraph",
+      "test": "backend.tests.test_graph_live::test_reviewed_evidence_without_numeric_claim",
+      "status": "passed",
+      "seconds": 0.581
+    },
+    {
+      "suite": "livegraph",
+      "test": "backend.tests.test_graph_live::test_cross_paper_alias_retrieval_and_review_correction",
+      "status": "passed",
+      "seconds": 0.413
+    },
+    {
+      "suite": "livegraph",
+      "test": "backend.tests.test_research::test_live_research_graph",
+      "status": "passed",
+      "seconds": 6.73
+    },
+    {
+      "suite": "unit",
+      "test": "lab.test.tsx::sends no browser token and translates API errors",
+      "status": "passed",
+      "seconds": 0.004973166
+    },
+    {
+      "suite": "unit",
+      "test": "lab.test.tsx::submits workspace details and chooses the created project",
+      "status": "passed",
+      "seconds": 0.03998575
+    },
+    {
+      "suite": "unit",
+      "test": "lab.test.tsx::reports multi-PDF upload progress and preserves individual errors",
+      "status": "passed",
+      "seconds": 0.000843417
+    },
+    {
+      "suite": "unit",
+      "test": "lab.test.tsx::renders processing transitions and opens the paper",
+      "status": "passed",
+      "seconds": 0.025182458
+    },
+    {
+      "suite": "unit",
+      "test": "lab.test.tsx::displays page content and navigates from a summary citation",
+      "status": "passed",
+      "seconds": 0.030388916
+    },
+    {
+      "suite": "unit",
+      "test": "lab.test.tsx::rejects an extraction without changing verification",
+      "status": "passed",
+      "seconds": 0.019226291
+    },
+    {
+      "suite": "unit",
+      "test": "lab.test.tsx::shows service failures instead of made-up statistics",
+      "status": "passed",
+      "seconds": 0.025620084
+    },
+    {
+      "suite": "unit",
+      "test": "lab.test.tsx::selects a retrieval mode and posts a scoped research question",
+      "status": "passed",
+      "seconds": 0.022817166
+    },
+    {
+      "suite": "unit",
+      "test": "lab.test.tsx::opens the cited page and preserves the reference to the parent workspace",
+      "status": "passed",
+      "seconds": 0.010524917
+    },
+    {
+      "suite": "unit",
+      "test": "lab.test.tsx::requires two papers to build a matrix",
+      "status": "passed",
+      "seconds": 0.011637083
+    },
+    {
+      "suite": "unit",
+      "test": "lab.test.tsx::filters gap candidates and shows empty results",
+      "status": "passed",
+      "seconds": 0.007148125
+    },
+    {
+      "suite": "unit",
+      "test": "lab.test.tsx::shows operational indexing warnings and refreshes the job",
+      "status": "passed",
+      "seconds": 0.006833791
+    },
+    {
+      "suite": "unit",
+      "test": "lab.test.tsx::distinguishes scholarly provider errors from missing metadata",
+      "status": "passed",
+      "seconds": 0.007056791
+    },
+    {
+      "suite": "unit",
+      "test": "lab.test.tsx::shows a dataset empty state and disables execution without evidence",
+      "status": "passed",
+      "seconds": 0.011229625
+    },
+    {
+      "suite": "unit",
+      "test": "lab.test.tsx::surfaces a dataset permission error",
+      "status": "passed",
+      "seconds": 0.006142125
+    },
+    {
+      "suite": "unit",
+      "test": "lab.test.tsx::shows a measured curve and its data range",
+      "status": "passed",
+      "seconds": 0.002986625
+    },
+    {
+      "suite": "unit",
+      "test": "lab.test.tsx::keeps an empty verification history separate from model review",
+      "status": "passed",
+      "seconds": 0.004706834
+    },
+    {
+      "suite": "unit",
+      "test": "lab.test.tsx::shows scoped empty workflow and repair states",
+      "status": "passed",
+      "seconds": 0.005350042
+    },
+    {
+      "suite": "unit",
+      "test": "lab.test.tsx::reports workflow API failures without inventing stages",
+      "status": "passed",
+      "seconds": 0.003993542
+    },
+    {
+      "suite": "unit",
+      "test": "lab.test.tsx::distinguishes pending feedback from an approved operation",
+      "status": "passed",
+      "seconds": 0.013164625
+    },
+    {
+      "suite": "unit",
+      "test": "lab.test.tsx::distinguishes an empty benchmark from a measured zero",
+      "status": "passed",
+      "seconds": 0.00458475
+    },
+    {
+      "suite": "unit",
+      "test": "redesign.test.tsx::maps each side of a multi-hunk repair to its own source line numbers",
+      "status": "passed",
+      "seconds": 0.001508542
+    },
+    {
+      "suite": "unit",
+      "test": "redesign.test.tsx::renders equations and scientific tables without loading links, raw HTML or images",
+      "status": "passed",
+      "seconds": 0.063309666
+    },
+    {
+      "suite": "unit",
+      "test": "redesign.test.tsx::filters the recorded log by keyword and text without calculating progress",
+      "status": "passed",
+      "seconds": 0.014031583
+    },
+    {
+      "suite": "unit",
+      "test": "redesign.test.tsx::makes sample scope and the review boundary visible for policy cases",
+      "status": "passed",
+      "seconds": 0.012280584
+    },
+    {
+      "suite": "unit",
+      "test": "redesign.test.tsx::allows keyboard exploration of actual observations and retains zeroes",
+      "status": "passed",
+      "seconds": 0.014408667
+    },
+    {
+      "suite": "compat",
+      "test": "api.spec.ts::API errors, authentication, request headers, and no-content responses",
+      "status": "passed",
+      "seconds": 0.009
+    },
+    {
+      "suite": "compat",
+      "test": "api.spec.ts::PDF selection rejects wrong types, empty files, and oversized uploads",
+      "status": "passed",
+      "seconds": 0.001
+    },
+    {
+      "suite": "compat",
+      "test": "workspace.spec.ts::real API: create account explains invalid input and signs in",
+      "status": "skipped",
+      "seconds": 0.0,
+      "reason": "Requires a running local backend"
+    },
+    {
+      "suite": "compat",
+      "test": "workspace.spec.ts::real Ollama extraction: assistant saves source-linked candidates",
+      "status": "skipped",
+      "seconds": 0.0,
+      "reason": "Requires a running local backend with Ollama"
+    },
+    {
+      "suite": "compat",
+      "test": "workspace.spec.ts::mocked UI: navigation, search, upload errors, approval, reports, and mobile layout",
+      "status": "passed",
+      "seconds": 1.936
+    },
+    {
+      "suite": "compat",
+      "test": "workspace.spec.ts::real API: register, project, PDF upload, claims, planning, report, persistence and cleanup",
+      "status": "skipped",
+      "seconds": 0.0,
+      "reason": "Opt in with RUN_REAL_E2E=1 against a running local backend"
+    },
+    {
+      "suite": "compat",
+      "test": "workspace.spec.ts::mocked assistant: pending state, citations, conversation, extraction review, evaluation, and errors",
+      "status": "passed",
+      "seconds": 2.11
+    },
+    {
+      "suite": "compat",
+      "test": "workspace.spec.ts::mocked graph: filters, keyboard node inspection, zoom, source links, refresh and errors",
+      "status": "passed",
+      "seconds": 1.972
+    },
+    {
+      "suite": "compat",
+      "test": "workspace.spec.ts::real AI services: uploaded paper to GraphRAG answer, source citation, and graph inspection",
+      "status": "skipped",
+      "seconds": 0.0,
+      "reason": "Requires backend configured with working Neo4j and local LLM"
+    },
+    {
+      "suite": "phase",
+      "test": "autonomous.spec.ts::autonomous studio and reviewer checkpoints",
+      "status": "passed",
+      "seconds": 15.422
+    },
+    {
+      "suite": "phase",
+      "test": "cycle.spec.ts::real API: synthetic repair, optimization and hypothesis review",
+      "status": "skipped",
+      "seconds": 0.0,
+      "reason": "Requires disposable phase server and rootless worker"
+    },
+    {
+      "suite": "phase",
+      "test": "laboratory.spec.ts::reproduction studio with synthetic paper and dataset",
+      "status": "passed",
+      "seconds": 7.313
+    },
+    {
+      "suite": "phase",
+      "test": "navigation.spec.ts::real API: every workspace navigation entry opens a distinct route",
+      "status": "passed",
+      "seconds": 4.817
+    },
+    {
+      "suite": "phase",
+      "test": "phase.spec.ts::workspace to source-backed claim review and dashboard",
+      "status": "passed",
+      "seconds": 6.635
+    },
+    {
+      "suite": "phase",
+      "test": "research.spec.ts::advanced research from PDFs to a saved discovery",
+      "status": "passed",
+      "seconds": 8.711
+    },
+    {
+      "suite": "phase",
+      "test": "workspace.spec.ts::real API: create account explains invalid input and signs in",
+      "status": "passed",
+      "seconds": 0.667
+    },
+    {
+      "suite": "phase",
+      "test": "workspace.spec.ts::real API: register, project, PDF upload, claims, planning, report, persistence and cleanup",
+      "status": "passed",
+      "seconds": 4.487
+    }
+  ],
+  "unique": [
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_agents::test_research",
+      "status": "passed",
+      "seconds": 1.198
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_agents::test_scoped_execution",
+      "status": "passed",
+      "seconds": 1.743
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_agents::test_two_sources",
+      "status": "passed",
+      "seconds": 1.607
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_agents::test_full_cycle",
+      "status": "skipped",
+      "seconds": 0.0,
+      "reason": "Rootless VM required"
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_agents::test_restart_and_budget",
+      "status": "passed",
+      "seconds": 1.445
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_agents::test_memory_and_authorization",
+      "status": "passed",
+      "seconds": 1.699
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_agents::test_tools_and_injection",
+      "status": "passed",
+      "seconds": 1.23
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_agents::test_critical_and_budget",
+      "status": "passed",
+      "seconds": 2.087
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_agents::test_cannot_change_grant",
+      "status": "passed",
+      "seconds": 1.675
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_agents::test_review_closure",
+      "status": "passed",
+      "seconds": 2.267
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_agents::test_optuna_storage_and_adapter[tpe]",
+      "status": "passed",
+      "seconds": 0.008
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_agents::test_optuna_storage_and_adapter[random]",
+      "status": "passed",
+      "seconds": 0.005
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_agents::test_optuna_storage_and_adapter[grid]",
+      "status": "passed",
+      "seconds": 0.007
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_agents::test_rejected_config",
+      "status": "passed",
+      "seconds": 1.419
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_agents::test_projection",
+      "status": "passed",
+      "seconds": 1.265
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_agents::test_diagnostic_categories",
+      "status": "passed",
+      "seconds": 0.0
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_agents::test_draft_resources",
+      "status": "passed",
+      "seconds": 1.352
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_agents::test_hypothesis_missing_evidence",
+      "status": "passed",
+      "seconds": 1.041
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_agents::test_standalone_kmeans_and_discrepancy",
+      "status": "skipped",
+      "seconds": 0.0,
+      "reason": "Rootless VM required"
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_agents::test_sandbox_unavailable_stops_repair",
+      "status": "passed",
+      "seconds": 2.33
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_agents::test_pending_index_waits_without_repeating_work",
+      "status": "passed",
+      "seconds": 1.075
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_agents::test_focus_and_token_budget",
+      "status": "passed",
+      "seconds": 1.493
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_clustering_evidence::test_declared_protocol_follows_selected_claim[Do not apply scaling, normalization or any other transformation.-none]",
+      "status": "passed",
+      "seconds": 0.001
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_clustering_evidence::test_declared_protocol_follows_selected_claim[Apply StandardScaler (with_mean=True, with_std=True) to all features.-standard]",
+      "status": "passed",
+      "seconds": 0.0
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_clustering_evidence::test_abstains_from_ambiguous_or_invalid_reports[Do not apply scaling, normalization or any other transformation. Apply StandardScaler (with_mean=True, with_std=True) to all features.-Example at k=4 achieves silhouette 0.431247.]",
+      "status": "passed",
+      "seconds": 0.0
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_clustering_evidence::test_abstains_from_ambiguous_or_invalid_reports[Do not apply StandardScaler.-Example at k=4 achieves silhouette 0.431247.]",
+      "status": "passed",
+      "seconds": 0.0
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_clustering_evidence::test_abstains_from_ambiguous_or_invalid_reports[Do not apply scaling, normalization or any other transformation.-Example at k=4 achieves silhouette 0.431247%.]",
+      "status": "passed",
+      "seconds": 0.0
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_clustering_evidence::test_abstains_from_ambiguous_or_invalid_reports[Do not apply scaling, normalization or any other transformation.-Example at k=4 achieves silhouette 1.01.]",
+      "status": "passed",
+      "seconds": 0.0
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_clustering_evidence::test_abstains_from_ambiguous_or_invalid_reports[Do not apply scaling, normalization or any other transformation.-Example at k=4 achieves accuracy 0.431247.]",
+      "status": "passed",
+      "seconds": 0.0
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_clustering_evidence::test_styled_title_and_borderless_results",
+      "status": "passed",
+      "seconds": 0.009
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_clustering_evidence::test_scale_difference_is_a_methodological_gap",
+      "status": "passed",
+      "seconds": 0.0
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_clustering_evidence::test_select_quoted_result_or_abstain[Which silhouette score does Example report with four clusters?-True]",
+      "status": "passed",
+      "seconds": 0.0
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_clustering_evidence::test_select_quoted_result_or_abstain[Which silhouette score does Example report at k=8?-False]",
+      "status": "passed",
+      "seconds": 0.0
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_clustering_evidence::test_select_quoted_result_or_abstain[What classification accuracy is reported?-False]",
+      "status": "passed",
+      "seconds": 0.0
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_clustering_evidence::test_scaling_hypothesis_uses_reported_evidence",
+      "status": "passed",
+      "seconds": 0.001
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_clustering_evidence::test_report_does_not_assume_publication",
+      "status": "passed",
+      "seconds": 0.0
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_clustering_evidence::test_verification_distinguishes_prose_from_real_scaling_changes[Do not apply scaling, normalization or any other transformation.-standard]",
+      "status": "passed",
+      "seconds": 0.001
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_clustering_evidence::test_verification_distinguishes_prose_from_real_scaling_changes[Apply StandardScaler (with_mean=True, with_std=True) to all features.-standard]",
+      "status": "passed",
+      "seconds": 0.0
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_contract::test_contract_inventory",
+      "status": "passed",
+      "seconds": 0.177
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_contract::test_private_portfolio",
+      "status": "passed",
+      "seconds": 0.017
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_graph::test_graph_disabled_and_entity_aliases",
+      "status": "passed",
+      "seconds": 0.002
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_graph::test_wrapped_pdf_claim_retains_dataset_and_literal_provenance",
+      "status": "passed",
+      "seconds": 0.0
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_graph::test_source_backed_parameterized_index_and_traversal",
+      "status": "passed",
+      "seconds": 0.001
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_graph::test_graph_api_owner_and_unavailable",
+      "status": "passed",
+      "seconds": 0.806
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_graph::test_reviewed_extraction_requires_literal_chunk_evidence",
+      "status": "passed",
+      "seconds": 0.001
+    },
+    {
+      "suite": "livegraph",
+      "test": "backend.tests.test_graph_live::test_live_graph_persistence_traversal_and_cleanup",
+      "status": "passed",
+      "seconds": 1.87
+    },
+    {
+      "suite": "livegraph",
+      "test": "backend.tests.test_graph_live::test_reviewed_evidence_without_numeric_claim",
+      "status": "passed",
+      "seconds": 0.581
+    },
+    {
+      "suite": "livegraph",
+      "test": "backend.tests.test_graph_live::test_cross_paper_alias_retrieval_and_review_correction",
+      "status": "passed",
+      "seconds": 0.413
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_intelligence::test_auth_session_rotation_expiry_and_errors",
+      "status": "passed",
+      "seconds": 0.507
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_intelligence::test_workspace_crud_and_idor",
+      "status": "passed",
+      "seconds": 0.397
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_intelligence::test_pdf_batch_artifacts_and_access",
+      "status": "passed",
+      "seconds": 1.26
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_intelligence::test_limits_password_and_traversal",
+      "status": "passed",
+      "seconds": 0.678
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_intelligence::test_ocr_fallback_then_retry",
+      "status": "passed",
+      "seconds": 1.965
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_intelligence::test_private_addresses[http://127.0.0.1/]",
+      "status": "passed",
+      "seconds": 0.001
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_intelligence::test_private_addresses[file:///etc/hosts]",
+      "status": "passed",
+      "seconds": 0.0
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_intelligence::test_private_addresses[https://user@localhost/a]",
+      "status": "passed",
+      "seconds": 0.0
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_intelligence::test_private_addresses[http://[::1]/]",
+      "status": "passed",
+      "seconds": 0.0
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_intelligence::test_private_addresses[http://169.254.169.254/]",
+      "status": "passed",
+      "seconds": 0.003
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_intelligence::test_private_addresses[http://10.2.3.4/]",
+      "status": "passed",
+      "seconds": 0.001
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_intelligence::test_private_addresses[https://[::ffff:127.0.0.1]/]",
+      "status": "passed",
+      "seconds": 0.0
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_intelligence::test_private_addresses[http://localhost:3000/]",
+      "status": "passed",
+      "seconds": 0.0
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_intelligence::test_private_addresses[http://192.168.1.1/]",
+      "status": "passed",
+      "seconds": 0.001
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_intelligence::test_private_addresses[http://[fd00::1]/]",
+      "status": "passed",
+      "seconds": 0.0
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_intelligence::test_redirect_revalidation_and_mixed_dns",
+      "status": "passed",
+      "seconds": 0.0
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_intelligence::test_import_doi_arxiv_paywall",
+      "status": "passed",
+      "seconds": 0.913
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_intelligence::test_extraction_review_revisions_and_isolation",
+      "status": "passed",
+      "seconds": 1.048
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_intelligence::test_provider_partial_preserves_pages[malformed]",
+      "status": "passed",
+      "seconds": 0.77
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_intelligence::test_provider_partial_preserves_pages[rate]",
+      "status": "passed",
+      "seconds": 0.768
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_intelligence::test_provider_partial_preserves_pages[unsupported]",
+      "status": "passed",
+      "seconds": 0.76
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_intelligence::test_schema_config_and_migration",
+      "status": "passed",
+      "seconds": 0.059
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_intelligence::test_restart_after_timeout",
+      "status": "passed",
+      "seconds": 1.516
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_intelligence::test_compact_model_selects_results_only",
+      "status": "passed",
+      "seconds": 0.877
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_intelligence::test_cloud_adapter_credentials_are_server_only[groq-api.groq.com]",
+      "status": "passed",
+      "seconds": 0.003
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_intelligence::test_cloud_adapter_credentials_are_server_only[gemini-generativelanguage.googleapis.com]",
+      "status": "passed",
+      "seconds": 0.003
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_approval",
+      "status": "passed",
+      "seconds": 1.711
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_live[classification-decision_tree-accuracy]",
+      "status": "skipped",
+      "seconds": 0.0,
+      "reason": "Disposable rootless Podman only"
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_live[regression-linear_regression-rmse]",
+      "status": "skipped",
+      "seconds": 0.0,
+      "reason": "Disposable rootless Podman only"
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_live[clustering-kmeans-silhouette]",
+      "status": "skipped",
+      "seconds": 0.0,
+      "reason": "Disposable rootless Podman only"
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_live[classification-ann-accuracy]",
+      "status": "skipped",
+      "seconds": 0.0,
+      "reason": "Disposable rootless Podman only"
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_live[classification-xgboost-accuracy]",
+      "status": "skipped",
+      "seconds": 0.0,
+      "reason": "Disposable rootless Podman only"
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_live[classification-logistic_regression-accuracy]",
+      "status": "skipped",
+      "seconds": 0.0,
+      "reason": "Disposable rootless Podman only"
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_live[classification-random_forest-accuracy]",
+      "status": "skipped",
+      "seconds": 0.0,
+      "reason": "Disposable rootless Podman only"
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_live[classification-svm-accuracy]",
+      "status": "skipped",
+      "seconds": 0.0,
+      "reason": "Disposable rootless Podman only"
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_live[classification-knn-accuracy]",
+      "status": "skipped",
+      "seconds": 0.0,
+      "reason": "Disposable rootless Podman only"
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_live[classification-gaussian_nb-accuracy]",
+      "status": "skipped",
+      "seconds": 0.0,
+      "reason": "Disposable rootless Podman only"
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_live[classification-gradient_boosting-accuracy]",
+      "status": "skipped",
+      "seconds": 0.0,
+      "reason": "Disposable rootless Podman only"
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_live[regression-ridge-rmse]",
+      "status": "skipped",
+      "seconds": 0.0,
+      "reason": "Disposable rootless Podman only"
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_live[regression-lasso-rmse]",
+      "status": "skipped",
+      "seconds": 0.0,
+      "reason": "Disposable rootless Podman only"
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_live[regression-random_forest_regressor-rmse]",
+      "status": "skipped",
+      "seconds": 0.0,
+      "reason": "Disposable rootless Podman only"
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_live[regression-decision_tree_regressor-rmse]",
+      "status": "skipped",
+      "seconds": 0.0,
+      "reason": "Disposable rootless Podman only"
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_live[regression-gradient_boosting_regressor-rmse]",
+      "status": "skipped",
+      "seconds": 0.0,
+      "reason": "Disposable rootless Podman only"
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_live[regression-svr-rmse]",
+      "status": "skipped",
+      "seconds": 0.0,
+      "reason": "Disposable rootless Podman only"
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_live[regression-ann-rmse]",
+      "status": "skipped",
+      "seconds": 0.0,
+      "reason": "Disposable rootless Podman only"
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_live[clustering-dbscan-silhouette]",
+      "status": "skipped",
+      "seconds": 0.0,
+      "reason": "Disposable rootless Podman only"
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_live[clustering-agglomerative-silhouette]",
+      "status": "skipped",
+      "seconds": 0.0,
+      "reason": "Disposable rootless Podman only"
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_units",
+      "status": "passed",
+      "seconds": 0.0
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_dataset_intelligence",
+      "status": "passed",
+      "seconds": 3.182
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_formats",
+      "status": "passed",
+      "seconds": 2.594
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_partition_issues_and_validation",
+      "status": "passed",
+      "seconds": 1.535
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_verdict_cases_and_ranges",
+      "status": "passed",
+      "seconds": 0.001
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_tamper_before_worker",
+      "status": "passed",
+      "seconds": 2.16
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_runtime_boundaries",
+      "status": "skipped",
+      "seconds": 0.0,
+      "reason": "Disposable Podman only"
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_fold_isolation",
+      "status": "skipped",
+      "seconds": 0.0,
+      "reason": "Disposable Podman only"
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_proposal_provider_restricted_to_citations",
+      "status": "passed",
+      "seconds": 1.465
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_recovery_and_invalid_artifacts",
+      "status": "passed",
+      "seconds": 1.546
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_regression_eligibility_and_template_security",
+      "status": "passed",
+      "seconds": 1.63
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_explanation_is_only_a_ranking",
+      "status": "passed",
+      "seconds": 1.029
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_laboratory::test_method_agreement_requires_all_essential_conditions",
+      "status": "passed",
+      "seconds": 0.001
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_podman::test_runner_security_cleanup_and_failures[completed]",
+      "status": "passed",
+      "seconds": 0.003
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_podman::test_runner_security_cleanup_and_failures[failed]",
+      "status": "passed",
+      "seconds": 0.002
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_podman::test_runner_security_cleanup_and_failures[timeout]",
+      "status": "passed",
+      "seconds": 0.002
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_podman::test_runner_security_cleanup_and_failures[bad-metrics]",
+      "status": "passed",
+      "seconds": 0.002
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_podman::test_unavailable_never_executes",
+      "status": "passed",
+      "seconds": 0.0
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_podman::test_live_podman_pipeline",
+      "status": "skipped",
+      "seconds": 0.001,
+      "reason": "Set RUN_PODMAN_INTEGRATION=1 for the real engine acceptance test"
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_portfolio::test_portfolio_and_scoping",
+      "status": "passed",
+      "seconds": 2.949
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_portfolio::test_schema_and_health",
+      "status": "passed",
+      "seconds": 1.137
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_portfolio::test_sanitized_cells",
+      "status": "passed",
+      "seconds": 0.0
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_rag::test_real_chroma_persistence_upsert_query_and_isolation",
+      "status": "passed",
+      "seconds": 0.037
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_rag::test_chunk_boundaries_ids_and_overlap",
+      "status": "passed",
+      "seconds": 0.002
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_rag::test_retrieval_modes_use_intended_methods[bm25-expected0]",
+      "status": "passed",
+      "seconds": 0.001
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_rag::test_retrieval_modes_use_intended_methods[vector-expected1]",
+      "status": "passed",
+      "seconds": 0.001
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_rag::test_retrieval_modes_use_intended_methods[hybrid-expected2]",
+      "status": "passed",
+      "seconds": 0.001
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_rag::test_fusion_and_reranking_use_real_text",
+      "status": "passed",
+      "seconds": 0.001
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_rag::test_correction_bounded_insufficient_and_provider_failure",
+      "status": "passed",
+      "seconds": 0.001
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_rag::test_citation_rejection_and_no_fabricated_answer",
+      "status": "passed",
+      "seconds": 0.001
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_rag::test_provider_real_http_shapes_retries_usage_and_untrusted_context[ollama]",
+      "status": "passed",
+      "seconds": 0.002
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_rag::test_provider_real_http_shapes_retries_usage_and_untrusted_context[openai-compatible]",
+      "status": "passed",
+      "seconds": 0.002
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_rag::test_provider_malformed_timeout_and_unavailable",
+      "status": "passed",
+      "seconds": 0.005
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_rag::test_extraction_requires_literal_provenance",
+      "status": "passed",
+      "seconds": 0.0
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_rag::test_extraction_uses_only_literal_source_snippets",
+      "status": "passed",
+      "seconds": 0.0
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_rag::test_chat_history_persistence_and_api_isolation",
+      "status": "passed",
+      "seconds": 0.69
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_research::test_boundaries_routing_metrics",
+      "status": "passed",
+      "seconds": 0.001
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_research::test_retrieval_and_citations",
+      "status": "passed",
+      "seconds": 1.093
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_research::test_index_graph_versions_and_deletion",
+      "status": "passed",
+      "seconds": 1.612
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_research::test_comparison_gaps_discovery_and_authorization",
+      "status": "passed",
+      "seconds": 1.202
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_research::test_scholarly_and_traversal_limits",
+      "status": "passed",
+      "seconds": 0.0
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_research::test_populated_upgrade",
+      "status": "passed",
+      "seconds": 0.07
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_research::test_provider_backoff_and_failures",
+      "status": "passed",
+      "seconds": 0.506
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_research::test_claim_update_reindexes_and_import_protections",
+      "status": "passed",
+      "seconds": 2.059
+    },
+    {
+      "suite": "livegraph",
+      "test": "backend.tests.test_research::test_live_research_graph",
+      "status": "passed",
+      "seconds": 6.73
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_research::test_numeric_conflict_safeguards_and_comparison_edit",
+      "status": "passed",
+      "seconds": 1.877
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_research::test_caption_vision_and_unsupported_model_values",
+      "status": "passed",
+      "seconds": 1.293
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_research::test_graph_alias_identity_and_inferred_provenance",
+      "status": "passed",
+      "seconds": 0.0
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_workflow::test_supported_database_urls",
+      "status": "passed",
+      "seconds": 0.08
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_workflow::test_pdf_claim_and_literal_citation",
+      "status": "passed",
+      "seconds": 0.003
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_workflow::test_upload_to_report_and_approval_boundary",
+      "status": "passed",
+      "seconds": 0.802
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_workflow::test_owner_isolation",
+      "status": "passed",
+      "seconds": 0.497
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_workflow::test_claim_edit_rolls_back_when_graph_index_fails",
+      "status": "passed",
+      "seconds": 0.416
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_workflow::test_approved_run_consumes_approval_and_uses_recorded_metrics",
+      "status": "passed",
+      "seconds": 0.45
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_workflow::test_project_deletion_removes_records_and_files",
+      "status": "passed",
+      "seconds": 0.444
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_workflow::test_claim_edit_requires_replanning_before_approval",
+      "status": "passed",
+      "seconds": 0.43
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_workflow::test_verification_never_calls_one_discrepancy_a_contradiction",
+      "status": "passed",
+      "seconds": 0.0
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_workflow::test_logout_revokes_server_session",
+      "status": "passed",
+      "seconds": 0.235
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_workflow::test_cross_user_execution_and_superseded_approvals",
+      "status": "passed",
+      "seconds": 0.49
+    },
+    {
+      "suite": "backend",
+      "test": "backend.tests.test_workflow::test_activity_history_persistence_and_scope",
+      "status": "passed",
+      "seconds": 1.562
+    },
+    {
+      "suite": "unit",
+      "test": "lab.test.tsx::sends no browser token and translates API errors",
+      "status": "passed",
+      "seconds": 0.004973166
+    },
+    {
+      "suite": "unit",
+      "test": "lab.test.tsx::submits workspace details and chooses the created project",
+      "status": "passed",
+      "seconds": 0.03998575
+    },
+    {
+      "suite": "unit",
+      "test": "lab.test.tsx::reports multi-PDF upload progress and preserves individual errors",
+      "status": "passed",
+      "seconds": 0.000843417
+    },
+    {
+      "suite": "unit",
+      "test": "lab.test.tsx::renders processing transitions and opens the paper",
+      "status": "passed",
+      "seconds": 0.025182458
+    },
+    {
+      "suite": "unit",
+      "test": "lab.test.tsx::displays page content and navigates from a summary citation",
+      "status": "passed",
+      "seconds": 0.030388916
+    },
+    {
+      "suite": "unit",
+      "test": "lab.test.tsx::rejects an extraction without changing verification",
+      "status": "passed",
+      "seconds": 0.019226291
+    },
+    {
+      "suite": "unit",
+      "test": "lab.test.tsx::shows service failures instead of made-up statistics",
+      "status": "passed",
+      "seconds": 0.025620084
+    },
+    {
+      "suite": "unit",
+      "test": "lab.test.tsx::selects a retrieval mode and posts a scoped research question",
+      "status": "passed",
+      "seconds": 0.022817166
+    },
+    {
+      "suite": "unit",
+      "test": "lab.test.tsx::opens the cited page and preserves the reference to the parent workspace",
+      "status": "passed",
+      "seconds": 0.010524917
+    },
+    {
+      "suite": "unit",
+      "test": "lab.test.tsx::requires two papers to build a matrix",
+      "status": "passed",
+      "seconds": 0.011637083
+    },
+    {
+      "suite": "unit",
+      "test": "lab.test.tsx::filters gap candidates and shows empty results",
+      "status": "passed",
+      "seconds": 0.007148125
+    },
+    {
+      "suite": "unit",
+      "test": "lab.test.tsx::shows operational indexing warnings and refreshes the job",
+      "status": "passed",
+      "seconds": 0.006833791
+    },
+    {
+      "suite": "unit",
+      "test": "lab.test.tsx::distinguishes scholarly provider errors from missing metadata",
+      "status": "passed",
+      "seconds": 0.007056791
+    },
+    {
+      "suite": "unit",
+      "test": "lab.test.tsx::shows a dataset empty state and disables execution without evidence",
+      "status": "passed",
+      "seconds": 0.011229625
+    },
+    {
+      "suite": "unit",
+      "test": "lab.test.tsx::surfaces a dataset permission error",
+      "status": "passed",
+      "seconds": 0.006142125
+    },
+    {
+      "suite": "unit",
+      "test": "lab.test.tsx::shows a measured curve and its data range",
+      "status": "passed",
+      "seconds": 0.002986625
+    },
+    {
+      "suite": "unit",
+      "test": "lab.test.tsx::keeps an empty verification history separate from model review",
+      "status": "passed",
+      "seconds": 0.004706834
+    },
+    {
+      "suite": "unit",
+      "test": "lab.test.tsx::shows scoped empty workflow and repair states",
+      "status": "passed",
+      "seconds": 0.005350042
+    },
+    {
+      "suite": "unit",
+      "test": "lab.test.tsx::reports workflow API failures without inventing stages",
+      "status": "passed",
+      "seconds": 0.003993542
+    },
+    {
+      "suite": "unit",
+      "test": "lab.test.tsx::distinguishes pending feedback from an approved operation",
+      "status": "passed",
+      "seconds": 0.013164625
+    },
+    {
+      "suite": "unit",
+      "test": "lab.test.tsx::distinguishes an empty benchmark from a measured zero",
+      "status": "passed",
+      "seconds": 0.00458475
+    },
+    {
+      "suite": "unit",
+      "test": "redesign.test.tsx::maps each side of a multi-hunk repair to its own source line numbers",
+      "status": "passed",
+      "seconds": 0.001508542
+    },
+    {
+      "suite": "unit",
+      "test": "redesign.test.tsx::renders equations and scientific tables without loading links, raw HTML or images",
+      "status": "passed",
+      "seconds": 0.063309666
+    },
+    {
+      "suite": "unit",
+      "test": "redesign.test.tsx::filters the recorded log by keyword and text without calculating progress",
+      "status": "passed",
+      "seconds": 0.014031583
+    },
+    {
+      "suite": "unit",
+      "test": "redesign.test.tsx::makes sample scope and the review boundary visible for policy cases",
+      "status": "passed",
+      "seconds": 0.012280584
+    },
+    {
+      "suite": "unit",
+      "test": "redesign.test.tsx::allows keyboard exploration of actual observations and retains zeroes",
+      "status": "passed",
+      "seconds": 0.014408667
+    },
+    {
+      "suite": "compat",
+      "test": "api.spec.ts::API errors, authentication, request headers, and no-content responses",
+      "status": "passed",
+      "seconds": 0.009
+    },
+    {
+      "suite": "compat",
+      "test": "api.spec.ts::PDF selection rejects wrong types, empty files, and oversized uploads",
+      "status": "passed",
+      "seconds": 0.001
+    },
+    {
+      "suite": "phase",
+      "test": "workspace.spec.ts::real API: create account explains invalid input and signs in",
+      "status": "passed",
+      "seconds": 0.667
+    },
+    {
+      "suite": "compat",
+      "test": "workspace.spec.ts::real Ollama extraction: assistant saves source-linked candidates",
+      "status": "skipped",
+      "seconds": 0.0,
+      "reason": "Requires a running local backend with Ollama"
+    },
+    {
+      "suite": "compat",
+      "test": "workspace.spec.ts::mocked UI: navigation, search, upload errors, approval, reports, and mobile layout",
+      "status": "passed",
+      "seconds": 1.936
+    },
+    {
+      "suite": "phase",
+      "test": "workspace.spec.ts::real API: register, project, PDF upload, claims, planning, report, persistence and cleanup",
+      "status": "passed",
+      "seconds": 4.487
+    },
+    {
+      "suite": "compat",
+      "test": "workspace.spec.ts::mocked assistant: pending state, citations, conversation, extraction review, evaluation, and errors",
+      "status": "passed",
+      "seconds": 2.11
+    },
+    {
+      "suite": "compat",
+      "test": "workspace.spec.ts::mocked graph: filters, keyboard node inspection, zoom, source links, refresh and errors",
+      "status": "passed",
+      "seconds": 1.972
+    },
+    {
+      "suite": "compat",
+      "test": "workspace.spec.ts::real AI services: uploaded paper to GraphRAG answer, source citation, and graph inspection",
+      "status": "skipped",
+      "seconds": 0.0,
+      "reason": "Requires backend configured with working Neo4j and local LLM"
+    },
+    {
+      "suite": "phase",
+      "test": "autonomous.spec.ts::autonomous studio and reviewer checkpoints",
+      "status": "passed",
+      "seconds": 15.422
+    },
+    {
+      "suite": "phase",
+      "test": "cycle.spec.ts::real API: synthetic repair, optimization and hypothesis review",
+      "status": "skipped",
+      "seconds": 0.0,
+      "reason": "Requires disposable phase server and rootless worker"
+    },
+    {
+      "suite": "phase",
+      "test": "laboratory.spec.ts::reproduction studio with synthetic paper and dataset",
+      "status": "passed",
+      "seconds": 7.313
+    },
+    {
+      "suite": "phase",
+      "test": "navigation.spec.ts::real API: every workspace navigation entry opens a distinct route",
+      "status": "passed",
+      "seconds": 4.817
+    },
+    {
+      "suite": "phase",
+      "test": "phase.spec.ts::workspace to source-backed claim review and dashboard",
+      "status": "passed",
+      "seconds": 6.635
+    },
+    {
+      "suite": "phase",
+      "test": "research.spec.ts::advanced research from PDFs to a saved discovery",
+      "status": "passed",
+      "seconds": 8.711
+    }
+  ],
+  "checks": [
+    {
+      "name": "typecheck",
+      "seconds": 2.955,
+      "exit_code": 0
+    },
+    {
+      "name": "lint",
+      "seconds": 1.623,
+      "exit_code": 0
+    },
+    {
+      "name": "unit",
+      "seconds": 1.72,
+      "exit_code": 0
+    },
+    {
+      "name": "build-web",
+      "seconds": 5.691,
+      "exit_code": 0
+    },
+    {
+      "name": "compose",
+      "seconds": 0.362,
+      "exit_code": 0
+    },
+    {
+      "name": "demo",
+      "seconds": 5.591,
+      "exit_code": 0
+    },
+    {
+      "name": "policy",
+      "seconds": 1.988,
+      "exit_code": 0
+    }
+  ],
+  "ruff": {
+    "check": "backend scripts",
+    "exit_code": 0,
+    "scoped_format": 0
+  }
+}

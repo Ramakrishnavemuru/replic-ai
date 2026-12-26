@@ -1,0 +1,27 @@
+report,workspace,record,generated,version,section,item,value
+Research hypothesis,Reproduction tests,5849dd60-2a53-4761-9209-77c4bf8e8ee0,2026-12-21T11:30:53.830243+00:00,1,Workflow,completed,Compare Example Set accuracy and experimental methodology
+Research hypothesis,Reproduction tests,5849dd60-2a53-4761-9209-77c4bf8e8ee0,2026-12-21T11:30:53.830243+00:00,1,Proposed,title,Effect of scaling on accuracy
+Research hypothesis,Reproduction tests,5849dd60-2a53-4761-9209-77c4bf8e8ee0,2026-12-21T11:30:53.830243+00:00,1,Proposed,research question,Does changing scaling from none to standard improve accuracy for logistic_regression on Synthetic Research Study?
+Research hypothesis,Reproduction tests,5849dd60-2a53-4761-9209-77c4bf8e8ee0,2026-12-21T11:30:53.830243+00:00,1,Proposed,research gap ids,None recorded
+Research hypothesis,Reproduction tests,5849dd60-2a53-4761-9209-77c4bf8e8ee0,2026-12-21T11:30:53.830243+00:00,1,Proposed,supporting paper ids,1 · 2
+Research hypothesis,Reproduction tests,5849dd60-2a53-4761-9209-77c4bf8e8ee0,2026-12-21T11:30:53.830243+00:00,1,Proposed,supporting experiment ids,None recorded
+Research hypothesis,Reproduction tests,5849dd60-2a53-4761-9209-77c4bf8e8ee0,2026-12-21T11:30:53.830243+00:00,1,Proposed,null hypothesis,Changing scaling from none to standard yields no mean improvement in accuracy for logistic_regression on Synthetic Research Study.
+Research hypothesis,Reproduction tests,5849dd60-2a53-4761-9209-77c4bf8e8ee0,2026-12-21T11:30:53.830243+00:00,1,Proposed,alternative hypothesis,Changing scaling from none to standard improves mean accuracy for logistic_regression on Synthetic Research Study.
+Research hypothesis,Reproduction tests,5849dd60-2a53-4761-9209-77c4bf8e8ee0,2026-12-21T11:30:53.830243+00:00,1,Proposed,independent variables,scaling
+Research hypothesis,Reproduction tests,5849dd60-2a53-4761-9209-77c4bf8e8ee0,2026-12-21T11:30:53.830243+00:00,1,Proposed,dependent variables,accuracy
+Research hypothesis,Reproduction tests,5849dd60-2a53-4761-9209-77c4bf8e8ee0,2026-12-21T11:30:53.830243+00:00,1,Proposed,control variables,dataset version · features · split within each pair · algorithm · all other preprocessing · hyperparameters
+Research hypothesis,Reproduction tests,5849dd60-2a53-4761-9209-77c4bf8e8ee0,2026-12-21T11:30:53.830243+00:00,1,Proposed,required resources,Two isolated single-CPU jobs per seed · Compatible labeled dataset and a completed baseline
+Research hypothesis,Reproduction tests,5849dd60-2a53-4761-9209-77c4bf8e8ee0,2026-12-21T11:30:53.830243+00:00,1,Proposed,proposed experiment,"baseline id = Not reported  /  algorithm = logistic_regression  /  variable = scaling  /  control = none  /  treatment = standard  /  metric = accuracy  /  direction = maximize  /  protocol = Paired seed runs, exploratory only"
+Research hypothesis,Reproduction tests,5849dd60-2a53-4761-9209-77c4bf8e8ee0,2026-12-21T11:30:53.830243+00:00,1,Proposed,success criteria,Mean paired gain exceeds the registered threshold. Every pair must complete.
+Research hypothesis,Reproduction tests,5849dd60-2a53-4761-9209-77c4bf8e8ee0,2026-12-21T11:30:53.830243+00:00,1,Proposed,novelty status,not_independently_verified
+Research hypothesis,Reproduction tests,5849dd60-2a53-4761-9209-77c4bf8e8ee0,2026-12-21T11:30:53.830243+00:00,1,Proposed,limitations,"This is a proposed contrast. Sources motivate investigation only. · Shared data, post-selection and dependent seeds limit inference. No significance or novelty claim."
+Research hypothesis,Reproduction tests,5849dd60-2a53-4761-9209-77c4bf8e8ee0,2026-12-21T11:30:53.830243+00:00,1,Proposed,feasibility,low
+Research hypothesis,Reproduction tests,5849dd60-2a53-4761-9209-77c4bf8e8ee0,2026-12-21T11:30:53.830243+00:00,1,Registered,Design,None recorded
+Research hypothesis,Reproduction tests,5849dd60-2a53-4761-9209-77c4bf8e8ee0,2026-12-21T11:30:53.830243+00:00,1,Observed,Evaluation,Not evaluated
+Research hypothesis,Reproduction tests,5849dd60-2a53-4761-9209-77c4bf8e8ee0,2026-12-21T11:30:53.830243+00:00,1,Citation,Synthetic Research Study · p. 2,The synthetic classifier achieved 94% accuracy on Example Set.
+Research hypothesis,Reproduction tests,5849dd60-2a53-4761-9209-77c4bf8e8ee0,2026-12-21T11:30:53.830243+00:00,1,Citation,Related study · p. 2,III. Results The synthetic classifier achieved 87% accuracy on Example Set. Table 1. Results
+Research hypothesis,Reproduction tests,5849dd60-2a53-4761-9209-77c4bf8e8ee0,2026-12-21T11:30:53.830243+00:00,1,Citation,Synthetic Research Study · p. 2,Method Accuracy =Example 94% Figure 1. Synthetic diagram
+Research hypothesis,Reproduction tests,5849dd60-2a53-4761-9209-77c4bf8e8ee0,2026-12-21T11:30:53.830243+00:00,1,Citation,Synthetic Research Study · p. 2,Table 1. Results Method = =Example | Accuracy = 94%
+Research hypothesis,Reproduction tests,5849dd60-2a53-4761-9209-77c4bf8e8ee0,2026-12-21T11:30:53.830243+00:00,1,Citation,Synthetic Research Study · p. 1,2. Experimental Setup Dataset name: Example Set Random seed: 27 Batch size: 8
+Research hypothesis,Reproduction tests,5849dd60-2a53-4761-9209-77c4bf8e8ee0,2026-12-21T11:30:53.830243+00:00,1,Citation,Related study · p. 2,Table 1. Results Method = =Example | Accuracy = 87%
+Research hypothesis,Reproduction tests,5849dd60-2a53-4761-9209-77c4bf8e8ee0,2026-12-21T11:30:53.830243+00:00,1,Interpretation,Limits,Proposals are exploratory. Source references establish motivation only.

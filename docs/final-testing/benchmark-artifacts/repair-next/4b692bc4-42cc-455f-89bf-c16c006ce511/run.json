@@ -1,0 +1,277 @@
+{
+  "id": "4b692bc4-42cc-455f-89bf-c16c006ce511",
+  "plan_id": "cae30dd4-e33d-4ced-bd18-e3511cde3670",
+  "name": "Research \u00b7 repair 1",
+  "version": 1,
+  "automation": {
+    "workflow_id": "10c9ad17-befd-4ea4-9071-a2e4834f4f30",
+    "operation": "repair 1",
+    "role": "repair"
+  },
+  "algorithm": "knn",
+  "paper": "Synthetic classification QA",
+  "dataset": "QA imbalanced",
+  "dataset_version": 1,
+  "seed": 42,
+  "status": "completed",
+  "error": null,
+  "exit_code": 0,
+  "created_at": "2026-12-22T09:23:00.989718+00:00",
+  "started_at": "2026-12-22T09:23:04.381954+00:00",
+  "duration": 1.443542,
+  "metrics": {
+    "accuracy": {
+      "value": 1.0,
+      "status": "measured",
+      "folds": [
+        1.0
+      ],
+      "aggregation": "unweighted fold mean",
+      "split": "stratified",
+      "definition": "accuracy"
+    },
+    "balanced_accuracy": {
+      "value": 1.0,
+      "status": "measured",
+      "folds": [
+        1.0
+      ],
+      "aggregation": "unweighted fold mean",
+      "split": "stratified",
+      "definition": "balanced accuracy"
+    }
+  },
+  "verification_status": "inconclusive",
+  "verification_id": "d251557d-2720-4dcf-9b57-537a93a4c9ee",
+  "manifest": {
+    "image_id": "58664acb780406952b52c2dd9ad0ec4f72df7e35135dce0d99e16cd5ef8ad8c7",
+    "review": {
+      "decision": "approved",
+      "reviewed_by": 1,
+      "reviewed_at": "2026-12-22T09:23:00.884782+00:00",
+      "note": "Approved operation 762c2051-5e97-4f87-b271-2b5a84527f09",
+      "warning_review": "acknowledged",
+      "findings": []
+    },
+    "limits": {
+      "image_id": "58664acb780406952b52c2dd9ad0ec4f72df7e35135dce0d99e16cd5ef8ad8c7",
+      "timeout": 90,
+      "memory_mb": 768,
+      "cpus": 1,
+      "pids": 64,
+      "output_bytes": 8388608,
+      "network": "none",
+      "uid": 65534,
+      "extended": false
+    },
+    "approval_id": "17696930-0fd9-41cc-b02d-8be865564042",
+    "fingerprint": "283451f96c4b52e3655e8f8993ff33e89a45a0bad507cb3f3a3f33b46b265335",
+    "config_version": 1,
+    "code_hash": "bc689ab6ffbc1e33c9151ad059b9eefcd1d264d250a80320cf11434cbfe7767c",
+    "dataset_sha256": "725452978d71a4c6a88c4b1f90747b9bf60e3e1682f1897b84d61ab3b00b4788",
+    "mounted_table_sha256": "55d01af6ee5b6fef236271be3f54df882411343931dd4c90377cd87dfe1e11bd",
+    "split_hash": "67ef72c8b04fc46f794392b490bf1870cb94f30ed242fe810110c6e40db2e17a",
+    "preflight_attempts": 1,
+    "resources": {
+      "training_seconds": 0.0028060029999323888,
+      "inference_seconds": 0.0015052100000048085,
+      "seconds": 0.009346010000058413,
+      "cpu_seconds": 0.669611,
+      "peak_kib": 157016
+    },
+    "environment": {
+      "python": "3.11.18",
+      "machine": "aarch64",
+      "versions": {
+        "numpy": "2.2.6",
+        "pandas": "2.3.3",
+        "scikit-learn": "1.5.2",
+        "scipy": "1.13.1"
+      }
+    },
+    "classes": [
+      "0",
+      "1"
+    ],
+    "confusion": [
+      [
+        6,
+        0
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "classification_report": {
+      "0": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 6.0
+      },
+      "1": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 2.0
+      },
+      "accuracy": 1.0,
+      "macro avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 8.0
+      },
+      "weighted avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 8.0
+      }
+    },
+    "roc": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.5
+      ],
+      [
+        0.0,
+        1.0
+      ],
+      [
+        0.3333333333333333,
+        1.0
+      ],
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "pr": [
+      [
+        1.0,
+        0.25
+      ],
+      [
+        1.0,
+        0.5
+      ],
+      [
+        1.0,
+        0.6666666666666666
+      ],
+      [
+        1.0,
+        1.0
+      ],
+      [
+        0.5,
+        1.0
+      ],
+      [
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  "logs": "Fitting training partition 1\nEvaluated partition 1",
+  "events": [
+    {
+      "status": "queued",
+      "message": "Approved workflow operation",
+      "at": "2026-12-22T09:23:01.035849+00:00"
+    },
+    {
+      "status": "preparing_sandbox",
+      "message": "Checking approval and input hashes",
+      "at": "2026-12-22T09:23:04.382478+00:00"
+    },
+    {
+      "status": "running",
+      "message": "Submitted to isolated Podman runtime",
+      "at": "2026-12-22T09:23:04.679654+00:00"
+    },
+    {
+      "status": "evaluating",
+      "message": "Validating prediction rows, metrics and environment",
+      "at": "2026-12-22T09:23:05.818679+00:00"
+    },
+    {
+      "status": "completed",
+      "message": "Validated measurements available for verification",
+      "at": "2026-12-22T09:23:05.825652+00:00"
+    }
+  ],
+  "artifacts": [
+    {
+      "name": "experiment_config.json",
+      "size": 8551,
+      "sha256": "256b31c3f5ac3f1bf6a93d15addde56b8c8951363ae8bd55bc10e66f5b626ffc"
+    },
+    {
+      "name": "experiment.py",
+      "size": 13197,
+      "sha256": "bc689ab6ffbc1e33c9151ad059b9eefcd1d264d250a80320cf11434cbfe7767c"
+    },
+    {
+      "name": "predictions.csv",
+      "size": 158,
+      "sha256": "85f7259bf9e55936d99b8f9a3ef21c39e8ceeb2ad82f4c3d4297a1201531a5b1"
+    },
+    {
+      "name": "resource_usage.json",
+      "size": 156,
+      "sha256": "4da171d6b63dbdf93de0c960a759fc2375b82a831c2a544f17b50ffcc476781b"
+    },
+    {
+      "name": "fit_diagnostics.json",
+      "size": 66,
+      "sha256": "6a4be5dbf3b1c23b9d3254eabad4fcd275bcc84b10b48226f540c7394e196b09"
+    },
+    {
+      "name": "indices.json",
+      "size": 148,
+      "sha256": "67ef72c8b04fc46f794392b490bf1870cb94f30ed242fe810110c6e40db2e17a"
+    },
+    {
+      "name": "confusion_matrix.json",
+      "size": 13,
+      "sha256": "a9e99416a1c3cc943f86cd95417c311c99f795e67a3ba9dc6068692184a44eab"
+    },
+    {
+      "name": "classification_report.json",
+      "size": 291,
+      "sha256": "c2e5a27d127d937b861889774a56e2248f0c921ea0e593df7e81cf940fbdf9cd"
+    },
+    {
+      "name": "roc.json",
+      "size": 66,
+      "sha256": "6295db2c7b448fd639c41d87a3a2c7617cd802f7e99c8cf9734d949d1766814c"
+    },
+    {
+      "name": "pr.json",
+      "size": 77,
+      "sha256": "d4c54bc3fdb5ed3a9d28846f3254814040d145f9d5ccdcc043f22a9303d38e35"
+    },
+    {
+      "name": "metrics.json",
+      "size": 301,
+      "sha256": "8096c7da2032e4684ec8db24d71ac1fda75b30fe519e16fc07c7abbbee660af3"
+    },
+    {
+      "name": "execution.log",
+      "size": 100,
+      "sha256": "c4f791e1d3c851211c5e38332972f6c9191b42209189003d3a9f9b42f0c9bef4"
+    },
+    {
+      "name": "execution_manifest.json",
+      "size": 1886,
+      "sha256": "ec7db63ce487ffecd9f71651ef470998f5583519bebea1c38ad488c7cbd363e2"
+    }
+  ]
+}

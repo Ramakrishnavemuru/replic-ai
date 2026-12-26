@@ -1,0 +1,94 @@
+[
+  {
+    "query": "Which datasets are used in both papers?",
+    "source_pairs": [
+      "1 p. 1",
+      "2 p. 1"
+    ],
+    "answer_in_evidence": true
+  },
+  {
+    "query": "Which clustering algorithm is used?",
+    "source_pairs": [
+      "1 p. 1",
+      "2 p. 1"
+    ],
+    "answer_in_evidence": true
+  },
+  {
+    "query": "What random seed is specified?",
+    "source_pairs": [
+      "1 p. 1",
+      "1 p. 2",
+      "2 p. 1",
+      "2 p. 2"
+    ],
+    "answer_in_evidence": true
+  },
+  {
+    "query": "What are the differences in preprocessing between the papers?",
+    "source_pairs": [
+      "1 p. 1",
+      "2 p. 1"
+    ],
+    "answer_in_evidence": true
+  },
+  {
+    "query": "What silhouette score does Paper A report for Iris with two clusters?",
+    "source_pairs": [
+      "1 p. 2"
+    ],
+    "answer_in_evidence": true
+  },
+  {
+    "query": "What silhouette score does Paper B report for Wine with three clusters?",
+    "source_pairs": [
+      "2 p. 2"
+    ],
+    "answer_in_evidence": true
+  },
+  {
+    "query": "Which hyperparameters are shared between both papers?",
+    "source_pairs": [
+      "1 p. 1",
+      "1 p. 2",
+      "2 p. 1",
+      "2 p. 2"
+    ],
+    "answer_in_evidence": true
+  },
+  {
+    "query": "What limitations are reported?",
+    "source_pairs": [
+      "1 p. 2",
+      "2 p. 2"
+    ],
+    "answer_in_evidence": true
+  },
+  {
+    "query": "Why are raw-space and standardized-space silhouette scores not directly interchangeable?",
+    "source_pairs": [
+      "1 p. 2",
+      "2 p. 2"
+    ],
+    "answer_in_evidence": true
+  },
+  {
+    "query": "What additional experiments could be performed?",
+    "source_pairs": [
+      "1 p. 2",
+      "2 p. 2"
+    ],
+    "answer_in_evidence": true
+  },
+  {
+    "query": "Which optimizer is used for backpropagation?",
+    "source_pairs": [],
+    "answer_in_evidence": null
+  },
+  {
+    "query": "What classification accuracy is reported?",
+    "source_pairs": [],
+    "answer_in_evidence": null
+  }
+]

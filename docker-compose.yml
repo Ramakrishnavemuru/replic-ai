@@ -1,0 +1,52 @@
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    env_file:
+      - path: .env
+        required: false
+    volumes:
+      - replicai-data:/app/data
+    environment:
+      DATABASE_URL: sqlite:////app/data/replicai.db
+      STORAGE_ROOT: /app/data/storage
+      CHROMA_PERSIST_DIRECTORY: /app/data/storage/chroma
+      HF_HOME: /app/data/models
+      RESEARCH_VECTORS: ${RESEARCH_VECTORS:-false}
+      AGENT_SCHEDULER: "true"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/ready')"]
+      interval: 15s
+      timeout: 4s
+      start_period: 45s
+      retries: 5
+    restart: unless-stopped
+    security_opt: ["no-new-privileges:true"]
+    cap_drop: ["ALL"]
+    mem_limit: 4g
+    cpus: 2
+    networks: [lab]
+  frontend:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+    ports:
+      - "127.0.0.1:5173:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "wget", "-q", "--spider", "http://127.0.0.1/"]
+      interval: 15s
+      timeout: 4s
+      retries: 4
+    restart: unless-stopped
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 192m
+    cpus: 0.5
+    networks: [lab]
+networks:
+  lab:
+volumes:
+  replicai-data:

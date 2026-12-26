@@ -1,0 +1,190 @@
+{
+  "pages": [
+    {
+      "paper_id": 3,
+      "number": 1,
+      "text": "Synthetic classification QA\n\nAbstract\nThis synthetic document tests paper extraction with "
+    },
+    {
+      "paper_id": 3,
+      "number": 2,
+      "text": "III. Results\nThe synthetic classifier achieved 94% accuracy on Example Set.\n\nTable 1. Resu"
+    },
+    {
+      "paper_id": 4,
+      "number": 1,
+      "text": "Controlled OCR sample. Visual evidence has 43 records."
+    },
+    {
+      "paper_id": 5,
+      "number": 1,
+      "text": "Figure evidence and analysis of an image of synthetic observations\n\nFigure 1. Synthetic ob"
+    }
+  ],
+  "figures": [
+    {
+      "paper_id": 3,
+      "page_number": 2,
+      "caption": "Figure 1. Synthetic diagram"
+    },
+    {
+      "paper_id": 5,
+      "page_number": 1,
+      "caption": "Figure 1. Synthetic observations."
+    }
+  ],
+  "processing": [
+    {
+      "id": 13,
+      "paper_id": 3,
+      "attempt": 1,
+      "status": "uploaded",
+      "message": null,
+      "created_at": "2026-12-22 09:18:40.314836"
+    },
+    {
+      "id": 14,
+      "paper_id": 3,
+      "attempt": 1,
+      "status": "queued",
+      "message": null,
+      "created_at": "2026-12-22 09:18:40.314837"
+    },
+    {
+      "id": 19,
+      "paper_id": 3,
+      "attempt": 1,
+      "status": "parsing",
+      "message": null,
+      "created_at": "2026-12-22 09:18:40.659341"
+    },
+    {
+      "id": 22,
+      "paper_id": 3,
+      "attempt": 1,
+      "status": "extracting_metadata",
+      "message": null,
+      "created_at": "2026-12-22 09:18:40.902268"
+    },
+    {
+      "id": 23,
+      "paper_id": 3,
+      "attempt": 1,
+      "status": "extracting_claims",
+      "message": null,
+      "created_at": "2026-12-22 09:18:40.909909"
+    },
+    {
+      "id": 30,
+      "paper_id": 3,
+      "attempt": 1,
+      "status": "completed",
+      "message": null,
+      "created_at": "2026-12-22 09:18:44.679817"
+    },
+    {
+      "id": 15,
+      "paper_id": 4,
+      "attempt": 1,
+      "status": "uploaded",
+      "message": null,
+      "created_at": "2026-12-22 09:18:40.416228"
+    },
+    {
+      "id": 16,
+      "paper_id": 4,
+      "attempt": 1,
+      "status": "queued",
+      "message": null,
+      "created_at": "2026-12-22 09:18:40.416229"
+    },
+    {
+      "id": 20,
+      "paper_id": 4,
+      "attempt": 1,
+      "status": "parsing",
+      "message": null,
+      "created_at": "2026-12-22 09:18:40.662153"
+    },
+    {
+      "id": 21,
+      "paper_id": 4,
+      "attempt": 1,
+      "status": "ocr_processing",
+      "message": null,
+      "created_at": "2026-12-22 09:18:40.881457"
+    },
+    {
+      "id": 24,
+      "paper_id": 4,
+      "attempt": 1,
+      "status": "extracting_metadata",
+      "message": null,
+      "created_at": "2026-12-22 09:18:41.353776"
+    },
+    {
+      "id": 25,
+      "paper_id": 4,
+      "attempt": 1,
+      "status": "extracting_claims",
+      "message": null,
+      "created_at": "2026-12-22 09:18:41.357934"
+    },
+    {
+      "id": 26,
+      "paper_id": 4,
+      "attempt": 1,
+      "status": "completed",
+      "message": null,
+      "created_at": "2026-12-22 09:18:42.634300"
+    },
+    {
+      "id": 17,
+      "paper_id": 5,
+      "attempt": 1,
+      "status": "uploaded",
+      "message": null,
+      "created_at": "2026-12-22 09:18:40.523663"
+    },
+    {
+      "id": 18,
+      "paper_id": 5,
+      "attempt": 1,
+      "status": "queued",
+      "message": null,
+      "created_at": "2026-12-22 09:18:40.523664"
+    },
+    {
+      "id": 27,
+      "paper_id": 5,
+      "attempt": 1,
+      "status": "parsing",
+      "message": null,
+      "created_at": "2026-12-22 09:18:42.636280"
+    },
+    {
+      "id": 28,
+      "paper_id": 5,
+      "attempt": 1,
+      "status": "extracting_metadata",
+      "message": null,
+      "created_at": "2026-12-22 09:18:42.872115"
+    },
+    {
+      "id": 29,
+      "paper_id": 5,
+      "attempt": 1,
+      "status": "extracting_claims",
+      "message": null,
+      "created_at": "2026-12-22 09:18:42.878818"
+    },
+    {
+      "id": 31,
+      "paper_id": 5,
+      "attempt": 1,
+      "status": "completed",
+      "message": null,
+      "created_at": "2026-12-22 09:18:45.628236"
+    }
+  ]
+}

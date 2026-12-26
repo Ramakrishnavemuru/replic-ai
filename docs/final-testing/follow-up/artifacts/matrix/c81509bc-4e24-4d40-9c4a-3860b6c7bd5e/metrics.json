@@ -1,0 +1,1 @@
+{"accuracy":{"aggregation":"unweighted fold mean","definition":"accuracy","folds":[1.0],"split":"train_validation_test","status":"measured","value":1.0}}

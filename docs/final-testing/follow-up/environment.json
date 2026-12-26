@@ -1,0 +1,22 @@
+{
+  "rootless": true,
+  "seccomp": true,
+  "controllers": [
+    "cpu",
+    "io",
+    "memory",
+    "pids"
+  ],
+  "cgroups": "v2",
+  "image": "7640f4bbc5baa2e8c8381bfa7af94cd8028c0f09ce7449533f44a6f95e311b50",
+  "legacy_image": "6a59d642047919a0ce5ccc7f7748a3cde6d0bcb6fb54aa332a5798f0155cb570",
+  "assigned": {
+    "cpus": 1,
+    "pids": 64,
+    "network": "none",
+    "timeout_s": 90,
+    "memory_MiB": 768,
+    "legacy_timeout_s": 70,
+    "legacy_memory_MiB": 512
+  }
+}

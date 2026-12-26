@@ -1,0 +1,199 @@
+{
+  "id": "df2c791e-1000-45fd-bafb-7ab9fd024d69",
+  "flow_id": "10c9ad17-befd-4ea4-9071-a2e4834f4f30",
+  "kind": "modified_code",
+  "agent": "coding",
+  "created_at": "2026-12-22T09:20:30.496004+00:00",
+  "digest": "1cbce4eb822f78fc344e114c552d2b8b1578514d9e21bfe77f4a6d219a82950a",
+  "decision": null,
+  "payload": {
+    "operations": [
+      {
+        "snapshot_id": "b6b07718-d2cd-4735-9c2e-8e306bf6030d",
+        "plan_id": "cae30dd4-e33d-4ced-bd18-e3511cde3670",
+        "operation": "repair 1",
+        "role": "repair",
+        "fingerprint": "283451f96c4b52e3655e8f8993ff33e89a45a0bad507cb3f3a3f33b46b265335",
+        "validation": {
+          "valid": true,
+          "errors": [],
+          "checks": [
+            "Pydantic settings",
+            "split integrity",
+            "AST",
+            "imports",
+            "template",
+            "Ruff"
+          ],
+          "code_hash": "bc689ab6ffbc1e33c9151ad059b9eefcd1d264d250a80320cf11434cbfe7767c",
+          "template_version": 1
+        },
+        "algorithm": "knn",
+        "hyperparameters": {
+          "n_neighbors": 5
+        },
+        "split_hash": "67ef72c8b04fc46f794392b490bf1870cb94f30ed242fe810110c6e40db2e17a"
+      }
+    ],
+    "objective": "Controlled software test only. Exercise detection of excessive neighbors after undersampling and request renewed review.",
+    "dataset": {
+      "id": "6a29f6e4-1ecd-4efa-9b12-57f2a42f15e1",
+      "workspace_id": 2,
+      "owner_id": 1,
+      "name": "QA imbalanced",
+      "description": "",
+      "archived": false,
+      "version": 1,
+      "version_id": "adbf2d14-8c85-4313-ad21-28b2f7932be8",
+      "paper_id": null,
+      "claim_id": null,
+      "created_at": "2026-12-22T09:19:01.231002+00:00",
+      "status": "analyzed",
+      "sha256": "725452978d71a4c6a88c4b1f90747b9bf60e3e1682f1897b84d61ab3b00b4788",
+      "filename": "control.csv",
+      "format": "csv",
+      "bytes": 298,
+      "table_hash": "55d01af6ee5b6fef236271be3f54df882411343931dd4c90377cd87dfe1e11bd",
+      "source": {
+        "provider": "upload",
+        "version": "",
+        "license": ""
+      },
+      "task_type": "classification",
+      "target_column": "y",
+      "rows": 40,
+      "features": 2,
+      "warnings": 0
+    },
+    "quality": {
+      "missing_rows": 0,
+      "duplicates": 0,
+      "distribution": {
+        "counts": [
+          {
+            "label": "0",
+            "count": 30,
+            "percent": 75.0
+          },
+          {
+            "label": "1",
+            "count": 10,
+            "percent": 25.0
+          }
+        ],
+        "majority": "0",
+        "minority": "1",
+        "imbalance_ratio": 3.0,
+        "classes": 2
+      },
+      "quality": [],
+      "recommendations": [
+        "Verify the unit of observation and any preprocessing done before upload.",
+        "Consider balanced accuracy, macro F1 and stratified splitting.",
+        "Inspect outliers before choosing robust scaling or training-only clipping."
+      ]
+    },
+    "warnings": [],
+    "resources": {
+      "image_id": "58664acb780406952b52c2dd9ad0ec4f72df7e35135dce0d99e16cd5ef8ad8c7",
+      "timeout": 90,
+      "memory_mb": 768,
+      "cpus": 1,
+      "pids": 64,
+      "output_bytes": 8388608,
+      "network": "none",
+      "uid": 65534,
+      "extended": false
+    },
+    "budget": {
+      "tool_calls": 300,
+      "steps": 80,
+      "llm_calls": 3,
+      "tokens": 32000,
+      "external": 6,
+      "retrievals": 8,
+      "graph_depth": 1,
+      "repairs": 1,
+      "runs": 2,
+      "trials": 12,
+      "seconds": 2400,
+      "concurrent": 1,
+      "artifact_mb": 512
+    },
+    "resume": "submission",
+    "justification": "A smaller neighborhood changes methodology. Review as a new experiment.",
+    "expected_outputs": [
+      "metrics",
+      "logs",
+      "predictions",
+      "manifest"
+    ],
+    "limitations": [
+      "Floating point libraries, CPU and thread scheduling can affect repeatability.",
+      "Classification reports pool held-out predictions. Scalar metrics use the unweighted fold mean.",
+      "Algorithm differs or is not reported. Treat as an approximation.",
+      "Dataset differs or is derived.",
+      "KNN neighborhood changed after failed training. New experimental configuration."
+    ],
+    "details": {
+      "diagnosis": {
+        "category": "invalid_parameter",
+        "confirmed": [
+          "failed",
+          "After registered undersampling only 16 training rows remain for 20 neighbors."
+        ],
+        "possible": [
+          "A smaller neighborhood changes methodology. Review as a new experiment."
+        ],
+        "exit_code": 1,
+        "runtime_error": "Sandbox execution failed. Inspect exit code and safe logs.",
+        "logs": "Fitting training partition 1\nValueError\nneighbors_exceed_training",
+        "fingerprint": "7d86d53b68a5d2f9f0e324df2a2881d7073a8f8d0ea75b5cfc4ed0df3d23a362",
+        "validation": {
+          "valid": true,
+          "errors": [],
+          "checks": [
+            "Pydantic settings",
+            "split integrity",
+            "AST",
+            "imports",
+            "template",
+            "Ruff"
+          ],
+          "code_hash": "4b73d605904561d4e8d882429504ed3f9838e745fd44c7b7dc8e5c77c8d7eb00",
+          "template_version": 1
+        },
+        "proposal": {
+          "n_neighbors": 5
+        }
+      },
+      "review": {
+        "valid": true,
+        "validation": {
+          "valid": true,
+          "errors": [],
+          "checks": [
+            "Pydantic settings",
+            "split integrity",
+            "AST",
+            "imports",
+            "template",
+            "Ruff"
+          ],
+          "code_hash": "bc689ab6ffbc1e33c9151ad059b9eefcd1d264d250a80320cf11434cbfe7767c",
+          "template_version": 1
+        },
+        "pytest": {
+          "exit_code": 0,
+          "passed": true,
+          "scope": "Two JSON contract tests only"
+        },
+        "diff": "--- original\n+++ proposed\n@@ -1,4 +1,4 @@\n-# Reviewed configuration SHA-256 7116485d24be68a6d08e260bfdb4c4b2273bbb2e1ee33f56859092a0ee218733\n+# Reviewed configuration SHA-256 256b31c3f5ac3f1bf6a93d15addde56b8c8951363ae8bd55bc10e66f5b626ffc\n \"\"\"ReplicAI trusted template v1. Inputs and split IDs are fixed before approval.\"\"\"\n \n import json\n@@ -385,7 +385,7 @@\n     \"z\"\n   ],\n   \"hyperparameters\": {\n-    \"n_neighbors\": 20\n+    \"n_neighbors\": 5\n   },\n   \"preprocessing\": {\n     \"balance\": \"under\",",
+        "original_id": "0b2fa7ee-c790-4ed6-b46f-575299c370fe",
+        "proposed_id": "b6b07718-d2cd-4735-9c2e-8e306bf6030d",
+        "classification": "new_experiment_configuration"
+      }
+    }
+  },
+  "status": "awaiting_approval"
+}

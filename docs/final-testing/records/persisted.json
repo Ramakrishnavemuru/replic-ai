@@ -1,0 +1,180 @@
+{
+  "revision": [
+    {
+      "version_num": "0005_operations"
+    }
+  ],
+  "runs": [
+    {
+      "id": "eba4db9a-b032-4f03-928c-bacde7034eb9",
+      "plan_id": "329a0a8d-0ef5-4128-ac2c-3d4241f7c4fb",
+      "status": "completed",
+      "started_at": "2026-12-22 09:16:37.340736",
+      "ended_at": "2026-12-22 09:16:42.280228",
+      "exit_code": 0
+    },
+    {
+      "id": "57803967-3e6f-4ed9-90cb-33cb3f82e4a0",
+      "plan_id": "1e693752-d09d-4d87-9a2a-33e949087b47",
+      "status": "completed",
+      "started_at": "2026-12-22 09:16:42.286582",
+      "ended_at": "2026-12-22 09:16:44.166428",
+      "exit_code": 0
+    },
+    {
+      "id": "f0454252-c89c-4549-990e-4310b17c4d3d",
+      "plan_id": "eff93fdd-906f-42ba-a126-540d850cf9f5",
+      "status": "completed",
+      "started_at": "2026-12-22 09:16:44.169013",
+      "ended_at": "2026-12-22 09:16:45.601122",
+      "exit_code": 0
+    },
+    {
+      "id": "3ded11b9-5e50-482a-a401-4d46e64b2977",
+      "plan_id": "7b991f4c-c796-466d-aec0-69035af0c466",
+      "status": "completed",
+      "started_at": "2026-12-22 09:16:45.603665",
+      "ended_at": "2026-12-22 09:16:47.057732",
+      "exit_code": 0
+    },
+    {
+      "id": "3f6233fb-6daa-4e7a-bd3e-368d7bb7d3f7",
+      "plan_id": "7dd9a6b9-94a2-4d77-8a91-ea63c3571903",
+      "status": "completed",
+      "started_at": "2026-12-22 09:16:47.060565",
+      "ended_at": "2026-12-22 09:16:48.504811",
+      "exit_code": 0
+    },
+    {
+      "id": "4e8650ed-1415-45d8-8dd3-0bae111b2a73",
+      "plan_id": "a7813cb0-20b0-43b1-8bbf-694e680dc01a",
+      "status": "completed",
+      "started_at": "2026-12-22 09:16:48.507559",
+      "ended_at": "2026-12-22 09:16:49.941640",
+      "exit_code": 0
+    },
+    {
+      "id": "4e0c5590-c4be-412e-9e6b-eb2c67d4d595",
+      "plan_id": "2fa4d47e-1e84-4e22-8dd9-79149cec3fb2",
+      "status": "completed",
+      "started_at": "2026-12-22 09:16:49.943996",
+      "ended_at": "2026-12-22 09:16:51.384774",
+      "exit_code": 0
+    },
+    {
+      "id": "56a95c02-d9b8-4876-a4ed-4ade69de541e",
+      "plan_id": "fd9276c2-bf83-4f75-bd01-fb7a97080a0d",
+      "status": "completed",
+      "started_at": "2026-12-22 09:16:51.387114",
+      "ended_at": "2026-12-22 09:16:52.820005",
+      "exit_code": 0
+    },
+    {
+      "id": "ce05976b-6e3b-4788-a741-4b4d6febff61",
+      "plan_id": "83563c7a-7b22-46b0-9e6c-f0d839bb00fc",
+      "status": "completed",
+      "started_at": "2026-12-22 09:20:26.573601",
+      "ended_at": "2026-12-22 09:20:28.355899",
+      "exit_code": 0
+    },
+    {
+      "id": "d567451f-db68-451d-90b2-edcde3902bdb",
+      "plan_id": "6dff4b7d-1cc9-4923-8ed5-dd73951c3897",
+      "status": "failed",
+      "started_at": "2026-12-22 09:20:28.358922",
+      "ended_at": "2026-12-22 09:20:29.786696",
+      "exit_code": 1
+    },
+    {
+      "id": "12616a7e-ca5a-48ec-8d05-c65aa96e35bb",
+      "plan_id": "e52dc897-c059-4ee7-88fb-cf391a662cc8",
+      "status": "completed",
+      "started_at": "2026-12-22 09:20:29.789312",
+      "ended_at": "2026-12-22 09:20:31.232001",
+      "exit_code": 0
+    },
+    {
+      "id": "08a54879-a955-447f-ae6f-8beda5d0d939",
+      "plan_id": "43d5526a-02f3-4926-8416-94ff8e0ef206",
+      "status": "completed",
+      "started_at": "2026-12-22 09:20:32.239636",
+      "ended_at": "2026-12-22 09:20:33.695729",
+      "exit_code": 0
+    },
+    {
+      "id": "2be80059-d8e9-47cf-9c5b-0ca432af00b0",
+      "plan_id": "37c7206b-4a9e-4a42-9b76-dff7f204c493",
+      "status": "completed",
+      "started_at": "2026-12-22 09:20:34.704908",
+      "ended_at": "2026-12-22 09:20:36.145004",
+      "exit_code": 0
+    },
+    {
+      "id": "81633690-eff5-44db-b0bf-09281ea8d400",
+      "plan_id": "51f389ad-a681-4a2f-9905-5aa22b81f073",
+      "status": "completed",
+      "started_at": "2026-12-22 09:20:37.154898",
+      "ended_at": "2026-12-22 09:20:38.595083",
+      "exit_code": 0
+    },
+    {
+      "id": "526109f1-1245-4ad7-8e90-9d54613349f2",
+      "plan_id": "31823255-fd0e-4a88-94b8-308912caddfa",
+      "status": "completed",
+      "started_at": "2026-12-22 09:23:02.647750",
+      "ended_at": "2026-12-22 09:23:04.378702",
+      "exit_code": 0
+    },
+    {
+      "id": "4b692bc4-42cc-455f-89bf-c16c006ce511",
+      "plan_id": "cae30dd4-e33d-4ced-bd18-e3511cde3670",
+      "status": "completed",
+      "started_at": "2026-12-22 09:23:04.381954",
+      "ended_at": "2026-12-22 09:23:05.825496",
+      "exit_code": 0
+    }
+  ],
+  "indexes": [
+    {
+      "paper_id": 1,
+      "status": "completed",
+      "details": "{\"warnings\": [], \"chunking\": [175, 24], \"encoded\": 0, \"embedding_ms\": 42, \"duration_ms\": 203}"
+    },
+    {
+      "paper_id": 2,
+      "status": "completed",
+      "details": "{\"warnings\": [], \"chunking\": [175, 24], \"encoded\": 0, \"embedding_ms\": 40, \"duration_ms\": 185}"
+    },
+    {
+      "paper_id": 3,
+      "status": "completed",
+      "details": "{\"warnings\": [], \"chunking\": [175, 24], \"encoded\": 1, \"embedding_ms\": 33, \"duration_ms\": 137}"
+    },
+    {
+      "paper_id": 4,
+      "status": "completed",
+      "details": "{\"warnings\": [], \"chunking\": [175, 24], \"encoded\": 1, \"embedding_ms\": 202, \"duration_ms\": 356}"
+    },
+    {
+      "paper_id": 5,
+      "status": "completed",
+      "details": "{\"warnings\": [], \"chunking\": [175, 24], \"encoded\": 2, \"embedding_ms\": 21, \"duration_ms\": 44}"
+    }
+  ],
+  "checkpoints": [
+    {
+      "n": 59
+    }
+  ],
+  "memory": [
+    {
+      "n": 28
+    }
+  ],
+  "approvals": [
+    {
+      "decision": "approved",
+      "n": 16
+    }
+  ]
+}

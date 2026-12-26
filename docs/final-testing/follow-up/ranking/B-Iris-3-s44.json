@@ -1,0 +1,748 @@
+{
+  "id": "34bdf70b-c7ac-4298-9ea0-a16c73146897",
+  "name": "B-Iris-3-s44",
+  "workspace_id": 1,
+  "claim_id": "b3c951ce-57e5-4475-9c95-e4b57b2a84e7",
+  "automation": null,
+  "algorithm": "kmeans",
+  "paper": "Feature Standardization and K-Means Clustering on Iris and Wine",
+  "dataset": "Iris",
+  "dataset_version": 1,
+  "version": 1,
+  "status": "awaiting_approval",
+  "created_at": "2026-12-23T05:10:38.966957+00:00",
+  "config": {
+    "features": [
+      "sepal length (cm)",
+      "sepal width (cm)",
+      "petal length (cm)",
+      "petal width (cm)"
+    ],
+    "split_configuration": {
+      "strategy": "full",
+      "test_size": 0.2,
+      "validation_size": 0.15,
+      "folds": 5,
+      "random_seed": 44,
+      "group_column": null,
+      "time_column": null
+    },
+    "algorithm": "kmeans",
+    "hyperparameters": {
+      "n_clusters": 3,
+      "init": "k-means++",
+      "n_init": 10,
+      "max_iter": 300,
+      "tol": 0.0001,
+      "algorithm": "lloyd"
+    },
+    "preprocessing": {
+      "missing_values": "median",
+      "scaling": "standard",
+      "encoding": "one_hot",
+      "categorical": [],
+      "numeric": [
+        "sepal length (cm)",
+        "sepal width (cm)",
+        "petal length (cm)",
+        "petal width (cm)"
+      ],
+      "balance": "none",
+      "outliers": "none",
+      "remove_constants": false,
+      "pca": null
+    },
+    "evaluation_metrics": [
+      "silhouette"
+    ],
+    "verification_tolerance": {
+      "silhouette": 0.02
+    },
+    "assumptions": [
+      "Full unlabeled features in original order. Preserve duplicates and evaluate in the fitted feature space. No reference verification.",
+      "Confirm preprocessing against the cited methods."
+    ],
+    "methodology_deviations": [
+      "Exploratory paired ranking only. The seed differs from the reference and the approved worker uses different software versions."
+    ],
+    "positive_label": null,
+    "experiment_id": "34bdf70b-c7ac-4298-9ea0-a16c73146897",
+    "version": 1,
+    "workspace_id": 1,
+    "paper_id": 2,
+    "paper_title": "Feature Standardization and K-Means Clustering on Iris and Wine",
+    "paper_sha256": "ca194b55c113bde62235523c3c72e4f0a9865665f89e8139f773c992fdc5b539",
+    "claim_id": "b3c951ce-57e5-4475-9c95-e4b57b2a84e7",
+    "objective": "Iris\nat k=3 achieves silhouette 0.459948",
+    "dataset_id": "7a1bbae2-2085-48a3-8270-c09a28c70fde",
+    "dataset_version": 1,
+    "dataset": {
+      "id": "7a1bbae2-2085-48a3-8270-c09a28c70fde",
+      "workspace_id": 1,
+      "owner_id": 1,
+      "name": "Iris",
+      "description": "",
+      "archived": false,
+      "version": 1,
+      "version_id": "65de1234-7c92-4707-99ee-3b20cb4db65a",
+      "paper_id": null,
+      "claim_id": null,
+      "created_at": "2026-12-22T09:12:32.653221+00:00",
+      "status": "analyzed",
+      "sha256": "9e9a173037b493d682c174f608f9bbeb86787eb5484c3d917f50a0fefa2231f8",
+      "filename": "Iris.csv",
+      "format": "csv",
+      "bytes": 2470,
+      "table_hash": "39d616cb483f706f6bd3386f2dd6535f84c17cb16db0125b7a2aafce740ec280",
+      "source": {
+        "provider": "upload",
+        "version": "scikit-learn 1.5.2",
+        "license": ""
+      },
+      "task_type": "clustering",
+      "target_column": null,
+      "rows": 150,
+      "features": 4,
+      "warnings": 2
+    },
+    "task_type": "clustering",
+    "target_column": null,
+    "baseline": "kmeans",
+    "quality_hash": "a26faeba6b39bbf140adbe97108e5a18fc220d1cd4c318842006a272a81b1afc",
+    "split_id": "656b6625-67b9-488d-a472-4ffc05d6e8d6",
+    "split_hash": "c6ab2867a528766d1a64627261e932fb00b4a92943306950a25eca52b261787f",
+    "leakage": [
+      {
+        "title": "Repeated features",
+        "columns": [],
+        "records": 1,
+        "evidence": "Multiple records have identical inputs",
+        "recommendation": "Check source independence before splitting",
+        "basis": "potential",
+        "severity": "warning",
+        "review_status": "pending"
+      }
+    ],
+    "origins": {
+      "features": "user specified",
+      "split_configuration.strategy": "user specified",
+      "split_configuration.test_size": "user specified",
+      "split_configuration.validation_size": "user specified",
+      "split_configuration.folds": "user specified",
+      "split_configuration.random_seed": "user specified",
+      "split_configuration.group_column": "user specified",
+      "split_configuration.time_column": "user specified",
+      "algorithm": "user specified",
+      "hyperparameters.n_clusters": "user specified",
+      "hyperparameters.init": "user specified",
+      "hyperparameters.n_init": "user specified",
+      "hyperparameters.max_iter": "user specified",
+      "hyperparameters.tol": "user specified",
+      "hyperparameters.algorithm": "user specified",
+      "preprocessing.missing_values": "user specified",
+      "preprocessing.scaling": "user specified",
+      "preprocessing.encoding": "user specified",
+      "preprocessing.categorical": "user specified",
+      "preprocessing.numeric": "user specified",
+      "preprocessing.balance": "user specified",
+      "preprocessing.outliers": "user specified",
+      "preprocessing.remove_constants": "user specified",
+      "preprocessing.pca": "user specified",
+      "evaluation_metrics": "user specified",
+      "verification_tolerance.silhouette": "user specified",
+      "assumptions": "user specified",
+      "methodology_deviations": "user specified",
+      "positive_label": "proposed assumption",
+      "task_type": "user specified",
+      "target_column": "user specified",
+      "dataset_id": "user specified",
+      "objective": "reported",
+      "published_results": "reported",
+      "dependencies": "proposed assumption",
+      "resources": "proposed assumption",
+      "baseline": "proposed assumption"
+    },
+    "published_results": [
+      {
+        "id": "b3c951ce-57e5-4475-9c95-e4b57b2a84e7",
+        "version": 1,
+        "review": "pending",
+        "reported": {
+          "claim_text": "Iris\nat k=3 achieves silhouette 0.459948",
+          "claim_type": "performance",
+          "algorithm": "KMeans",
+          "dataset": "Iris",
+          "metric": "silhouette",
+          "reported_value": 0.459948,
+          "unit": null,
+          "experimental_settings": {
+            "init": "k-means++",
+            "n_init": "10",
+            "random_state": "42",
+            "max_iter": "300",
+            "tol": "0.0001",
+            "algorithm": "lloyd",
+            "scaling": "standard",
+            "metric": "euclidean",
+            "split": "full",
+            "n_clusters": "3"
+          },
+          "testable": true,
+          "missing_information": [],
+          "basis": "reported"
+        },
+        "evidence": [
+          {
+            "page_number": 2,
+            "section": "Results",
+            "evidence_text": "Iris\nat k=3 achieves silhouette 0.459948"
+          },
+          {
+            "page_number": 1,
+            "section": "Experimental Setup",
+            "evidence_text": "KMeans: init=k-means++, n_init=10, random_state=42, max_iter=300, tol=0.0001, algorithm=lloyd. Fit"
+          },
+          {
+            "page_number": 1,
+            "section": "Dataset Description",
+            "evidence_text": "Apply StandardScaler (with_mean=True, with_std=True) to the entire unlabeled feature matrix before clustering."
+          },
+          {
+            "page_number": 1,
+            "section": "Experimental Setup",
+            "evidence_text": "silhouette_score(X, predicted_labels, metric=euclidean)"
+          },
+          {
+            "page_number": 1,
+            "section": "Dataset Description",
+            "evidence_text": "Use all rows and all feature columns; do not shuffle, split, deduplicate, impute or remove\noutliers."
+          },
+          {
+            "page_number": 1,
+            "section": "Dataset Description",
+            "evidence_text": "Target labels are excluded\nfrom all computations."
+          },
+          {
+            "page_number": 1,
+            "section": "Experimental Setup",
+            "evidence_text": "Runtime: Python 3.12.16, scikit-learn 1.8.0, NumPy 2.3.5. One CPU thread requested."
+          }
+        ]
+      }
+    ],
+    "sources": {
+      "retrieved": [
+        {
+          "chunk_id": "a8a3f782-935c-531d-aa8b-a93b635479a7",
+          "paper_id": 2,
+          "paper_title": "Feature Standardization and K-Means Clustering on Iris and Wine",
+          "page_number": 1,
+          "section": "Dataset Description",
+          "evidence_text": "2. Data and preparation Use the feature matrix returned by scikit-learn loaders load_iris() and load_wine(). Target labels are excluded from all computations. Use all rows and all feature columns; do not shuffle, split, deduplicate, impute or remove outliers. Dataset Rows Features Duplicate feature rows Missing cells Iris 150 4 1 0 Wine 178 13 0 0 Apply StandardScaler (with_mean=True, with_std=True) to the entire unlabeled feature matrix before clustering. Compute silhouette in this same transformed space.",
+          "content_type": "text",
+          "source_version": 8,
+          "source_element_ids": [
+            46,
+            47,
+            48,
+            49,
+            50,
+            51
+          ],
+          "relationships": []
+        },
+        {
+          "chunk_id": "1e72d27a-b887-501d-8fc9-ffece0cb1501",
+          "paper_id": 2,
+          "paper_title": "Feature Standardization and K-Means Clustering on Iris and Wine",
+          "page_number": 2,
+          "section": "Results",
+          "evidence_text": "Iris at k=3 achieves silhouette 0.459948",
+          "content_type": "scientific_claim",
+          "source_version": 8,
+          "source_element_ids": [
+            "b3c951ce-57e5-4475-9c95-e4b57b2a84e7",
+            8
+          ],
+          "claim_id": "b3c951ce-57e5-4475-9c95-e4b57b2a84e7",
+          "review": "pending",
+          "relationships": []
+        },
+        {
+          "chunk_id": "cc34aec3-b86c-5c4c-a75a-5c2d329cda55",
+          "paper_id": 2,
+          "paper_title": "Feature Standardization and K-Means Clustering on Iris and Wine",
+          "page_number": 2,
+          "section": "Results",
+          "evidence_text": "Wine at k=3 achieves silhouette 0.284859",
+          "content_type": "scientific_claim",
+          "source_version": 8,
+          "source_element_ids": [
+            "f7f56d7b-4e1d-401e-9e99-34bf2a57f069",
+            22
+          ],
+          "claim_id": "f7f56d7b-4e1d-401e-9e99-34bf2a57f069",
+          "review": "pending",
+          "relationships": []
+        },
+        {
+          "chunk_id": "d768fe22-d177-5d98-a61e-2a9261218ffe",
+          "paper_id": 2,
+          "paper_title": "Feature Standardization and K-Means Clustering on Iris and Wine",
+          "page_number": 2,
+          "section": "Results",
+          "evidence_text": "Iris at k=2 achieves silhouette 0.581750",
+          "content_type": "scientific_claim",
+          "source_version": 8,
+          "source_element_ids": [
+            "826fe546-96ce-41aa-aee8-d4c05819d0dc",
+            1
+          ],
+          "claim_id": "826fe546-96ce-41aa-aee8-d4c05819d0dc",
+          "review": "pending",
+          "relationships": []
+        },
+        {
+          "chunk_id": "7dd91815-f787-5fa8-8dd8-78f103cce329",
+          "paper_id": 2,
+          "paper_title": "Feature Standardization and K-Means Clustering on Iris and Wine",
+          "page_number": 2,
+          "section": "Results",
+          "evidence_text": "Wine at k=2 achieves silhouette 0.259317",
+          "content_type": "scientific_claim",
+          "source_version": 8,
+          "source_element_ids": [
+            "aab0a3da-b92b-447d-874a-b7b8bce1d320",
+            15
+          ],
+          "claim_id": "aab0a3da-b92b-447d-874a-b7b8bce1d320",
+          "review": "pending",
+          "relationships": []
+        }
+      ],
+      "facts": {
+        "preprocessing": [
+          {
+            "value": "Apply StandardScaler (with_mean=True, with_std=True) to the entire unlabeled feature matrix before clustering",
+            "page": 1,
+            "chunk_id": "a8a3f782-935c-531d-aa8b-a93b635479a7"
+          }
+        ],
+        "split": [
+          {
+            "value": "Use all rows and all feature columns; do not shuffle, split, deduplicate, impute or remove outliers",
+            "page": 1,
+            "chunk_id": "a8a3f782-935c-531d-aa8b-a93b635479a7"
+          }
+        ],
+        "training": [
+          {
+            "value": "Target labels are excluded from all computations",
+            "page": 1,
+            "chunk_id": "a8a3f782-935c-531d-aa8b-a93b635479a7"
+          }
+        ],
+        "proposed_algorithm": [
+          {
+            "value": "KMeans",
+            "page": 1,
+            "chunk_id": "59005fe9-2292-58c6-b1f1-4dd18a82cac4"
+          }
+        ],
+        "hyperparameters": [
+          {
+            "value": "init=k-means++, n_init=10, random_state=42, max_iter=300, tol=0.0001, algorithm=lloyd. Fit",
+            "page": 1,
+            "chunk_id": "59005fe9-2292-58c6-b1f1-4dd18a82cac4"
+          },
+          {
+            "value": "k=2",
+            "page": 2,
+            "chunk_id": "dac2ceae-169e-5ec5-8e76-161eb8eff7db"
+          },
+          {
+            "value": "k=3",
+            "page": 2,
+            "chunk_id": "dac2ceae-169e-5ec5-8e76-161eb8eff7db"
+          },
+          {
+            "value": "k=2",
+            "page": 2,
+            "chunk_id": "d768fe22-d177-5d98-a61e-2a9261218ffe"
+          },
+          {
+            "value": "k=3",
+            "page": 2,
+            "chunk_id": "1e72d27a-b887-501d-8fc9-ffece0cb1501"
+          },
+          {
+            "value": "k=2",
+            "page": 2,
+            "chunk_id": "7dd91815-f787-5fa8-8dd8-78f103cce329"
+          },
+          {
+            "value": "k=3",
+            "page": 2,
+            "chunk_id": "cc34aec3-b86c-5c4c-a75a-5c2d329cda55"
+          }
+        ],
+        "random_seed": [
+          {
+            "value": "42",
+            "page": 1,
+            "chunk_id": "59005fe9-2292-58c6-b1f1-4dd18a82cac4"
+          }
+        ],
+        "metric_definition": [
+          {
+            "value": "silhouette_score(X, predicted_labels, metric=euclidean)",
+            "page": 1,
+            "chunk_id": "59005fe9-2292-58c6-b1f1-4dd18a82cac4"
+          }
+        ],
+        "software_dependencies": [
+          {
+            "value": "Runtime: Python 3.12.16, scikit-learn 1.8.0, NumPy 2.3.5. One CPU thread requested",
+            "page": 1,
+            "chunk_id": "59005fe9-2292-58c6-b1f1-4dd18a82cac4"
+          }
+        ],
+        "dataset": [
+          {
+            "value": "Iris",
+            "page": 2,
+            "chunk_id": "dac2ceae-169e-5ec5-8e76-161eb8eff7db"
+          },
+          {
+            "value": "Wine",
+            "page": 2,
+            "chunk_id": "dac2ceae-169e-5ec5-8e76-161eb8eff7db"
+          },
+          {
+            "value": "Iris",
+            "page": 1,
+            "chunk_id": "f4ff7812-d2e9-5f94-bffb-e5b161aad131"
+          },
+          {
+            "value": "Wine",
+            "page": 1,
+            "chunk_id": "e53f5615-d290-5ebc-8507-95abaa641e7e"
+          },
+          {
+            "value": "Iris",
+            "page": 2,
+            "chunk_id": "8ddbe8e1-d6f4-5c29-ac16-01b158ca42ed"
+          },
+          {
+            "value": "Iris",
+            "page": 2,
+            "chunk_id": "7b1d0055-4654-505b-926d-447c3d3dd88b"
+          },
+          {
+            "value": "Wine",
+            "page": 2,
+            "chunk_id": "5f377ccd-2729-535b-bb8e-3c505137ea98"
+          },
+          {
+            "value": "Wine",
+            "page": 2,
+            "chunk_id": "dff312d6-a587-5aad-842d-0709cd9eb1a0"
+          }
+        ],
+        "metric": [
+          {
+            "value": "silhouette",
+            "page": 2,
+            "chunk_id": "dac2ceae-169e-5ec5-8e76-161eb8eff7db"
+          },
+          {
+            "value": "silhouette",
+            "page": 2,
+            "chunk_id": "d768fe22-d177-5d98-a61e-2a9261218ffe"
+          },
+          {
+            "value": "silhouette",
+            "page": 2,
+            "chunk_id": "1e72d27a-b887-501d-8fc9-ffece0cb1501"
+          },
+          {
+            "value": "silhouette",
+            "page": 2,
+            "chunk_id": "7dd91815-f787-5fa8-8dd8-78f103cce329"
+          },
+          {
+            "value": "silhouette",
+            "page": 2,
+            "chunk_id": "cc34aec3-b86c-5c4c-a75a-5c2d329cda55"
+          }
+        ],
+        "measurement": [
+          {
+            "value": "Iris at k=2 achieves silhouette 0.581750",
+            "page": 2,
+            "chunk_id": "dac2ceae-169e-5ec5-8e76-161eb8eff7db"
+          },
+          {
+            "value": "Iris at k=3 achieves silhouette 0.459948",
+            "page": 2,
+            "chunk_id": "dac2ceae-169e-5ec5-8e76-161eb8eff7db"
+          },
+          {
+            "value": "Wine at k=2 achieves silhouette 0.259317",
+            "page": 2,
+            "chunk_id": "dac2ceae-169e-5ec5-8e76-161eb8eff7db"
+          },
+          {
+            "value": "Wine at k=3 achieves silhouette 0.284859",
+            "page": 2,
+            "chunk_id": "dac2ceae-169e-5ec5-8e76-161eb8eff7db"
+          },
+          {
+            "value": "Iris at k=2 achieves silhouette 0.581750",
+            "page": 2,
+            "chunk_id": "d768fe22-d177-5d98-a61e-2a9261218ffe"
+          },
+          {
+            "value": "Iris at k=3 achieves silhouette 0.459948",
+            "page": 2,
+            "chunk_id": "1e72d27a-b887-501d-8fc9-ffece0cb1501"
+          },
+          {
+            "value": "Wine at k=2 achieves silhouette 0.259317",
+            "page": 2,
+            "chunk_id": "7dd91815-f787-5fa8-8dd8-78f103cce329"
+          },
+          {
+            "value": "Wine at k=3 achieves silhouette 0.284859",
+            "page": 2,
+            "chunk_id": "cc34aec3-b86c-5c4c-a75a-5c2d329cda55"
+          }
+        ],
+        "limitation": [
+          {
+            "value": "Limitations and research gap Standardization weights each feature by its observed variability",
+            "page": 2,
+            "chunk_id": "cbda1279-35d0-502e-b76d-aa15ef24be5c"
+          },
+          {
+            "value": "Its effect may differ across datasets, and standardized-space silhouettes are not directly interchangeable with raw-space silhouettes",
+            "page": 2,
+            "chunk_id": "cbda1279-35d0-502e-b76d-aa15ef24be5c"
+          },
+          {
+            "value": "The analysis uses only one random seed, two cluster counts, and internal scores on the fitting data",
+            "page": 2,
+            "chunk_id": "cbda1279-35d0-502e-b76d-aa15ef24be5c"
+          },
+          {
+            "value": "Repeated seeds, alternative clustering methods and external evaluation remain unexplored",
+            "page": 2,
+            "chunk_id": "cbda1279-35d0-502e-b76d-aa15ef24be5c"
+          },
+          {
+            "value": "Duplicate rows are retained and should be flagged by dataset profiling",
+            "page": 2,
+            "chunk_id": "cbda1279-35d0-502e-b76d-aa15ef24be5c"
+          }
+        ],
+        "algorithm": [
+          {
+            "value": "KMeans",
+            "page": 1,
+            "chunk_id": "1d835bcf-f59b-5c89-951d-5d23f41c1ef6"
+          },
+          {
+            "value": "KMeans",
+            "page": 1,
+            "chunk_id": "f8a1b30f-64a0-5580-b8a9-341704c5cf6f"
+          },
+          {
+            "value": "KMeans",
+            "page": 1,
+            "chunk_id": "2a25ce2e-0de1-5c7e-ab3a-68d3c66032ec"
+          },
+          {
+            "value": "KMeans",
+            "page": 1,
+            "chunk_id": "dcec7814-a007-5da7-bc38-d2aa50fa706b"
+          }
+        ]
+      },
+      "graph": [
+        {
+          "subject": "Feature Standardization and K-Means Clustering on Iris and Wine",
+          "relation": "USES_CONFIGURATION",
+          "object": "init=k-means++, n_init=10, random_state=42, max_iter=300, tol=0.0001, algorithm=lloyd. Fit",
+          "basis": "reported",
+          "chunk_id": "59005fe9-2292-58c6-b1f1-4dd18a82cac4"
+        },
+        {
+          "subject": "Feature Standardization and K-Means Clustering on Iris and Wine",
+          "relation": "USES_CONFIGURATION",
+          "object": "k=2",
+          "basis": "reported",
+          "chunk_id": "dac2ceae-169e-5ec5-8e76-161eb8eff7db"
+        },
+        {
+          "subject": "Feature Standardization and K-Means Clustering on Iris and Wine",
+          "relation": "USES_CONFIGURATION",
+          "object": "k=3",
+          "basis": "reported",
+          "chunk_id": "dac2ceae-169e-5ec5-8e76-161eb8eff7db"
+        },
+        {
+          "subject": "Feature Standardization and K-Means Clustering on Iris and Wine",
+          "relation": "USES_CONFIGURATION",
+          "object": "k=2",
+          "basis": "reported",
+          "chunk_id": "d768fe22-d177-5d98-a61e-2a9261218ffe"
+        },
+        {
+          "subject": "Iris at k=2 achieves silhouette 0.581750",
+          "relation": "CONCERNS",
+          "object": "Iris",
+          "basis": "inferred",
+          "chunk_id": "d768fe22-d177-5d98-a61e-2a9261218ffe"
+        },
+        {
+          "subject": "Iris at k=2 achieves silhouette 0.581750",
+          "relation": "USES_CONFIGURATION",
+          "object": "k=2",
+          "basis": "inferred",
+          "chunk_id": "d768fe22-d177-5d98-a61e-2a9261218ffe"
+        },
+        {
+          "subject": "Feature Standardization and K-Means Clustering on Iris and Wine",
+          "relation": "USES_CONFIGURATION",
+          "object": "k=3",
+          "basis": "reported",
+          "chunk_id": "1e72d27a-b887-501d-8fc9-ffece0cb1501"
+        },
+        {
+          "subject": "Iris at k=3 achieves silhouette 0.459948",
+          "relation": "CONCERNS",
+          "object": "Iris",
+          "basis": "inferred",
+          "chunk_id": "1e72d27a-b887-501d-8fc9-ffece0cb1501"
+        },
+        {
+          "subject": "Iris at k=3 achieves silhouette 0.459948",
+          "relation": "USES_CONFIGURATION",
+          "object": "k=3",
+          "basis": "inferred",
+          "chunk_id": "1e72d27a-b887-501d-8fc9-ffece0cb1501"
+        },
+        {
+          "subject": "Feature Standardization and K-Means Clustering on Iris and Wine",
+          "relation": "USES_CONFIGURATION",
+          "object": "k=2",
+          "basis": "reported",
+          "chunk_id": "7dd91815-f787-5fa8-8dd8-78f103cce329"
+        },
+        {
+          "subject": "Wine at k=2 achieves silhouette 0.259317",
+          "relation": "CONCERNS",
+          "object": "Wine",
+          "basis": "inferred",
+          "chunk_id": "7dd91815-f787-5fa8-8dd8-78f103cce329"
+        },
+        {
+          "subject": "Wine at k=2 achieves silhouette 0.259317",
+          "relation": "USES_CONFIGURATION",
+          "object": "k=2",
+          "basis": "inferred",
+          "chunk_id": "7dd91815-f787-5fa8-8dd8-78f103cce329"
+        },
+        {
+          "subject": "Feature Standardization and K-Means Clustering on Iris and Wine",
+          "relation": "USES_CONFIGURATION",
+          "object": "k=3",
+          "basis": "reported",
+          "chunk_id": "cc34aec3-b86c-5c4c-a75a-5c2d329cda55"
+        },
+        {
+          "subject": "Wine at k=3 achieves silhouette 0.284859",
+          "relation": "CONCERNS",
+          "object": "Wine",
+          "basis": "inferred",
+          "chunk_id": "cc34aec3-b86c-5c4c-a75a-5c2d329cda55"
+        },
+        {
+          "subject": "Wine at k=3 achieves silhouette 0.284859",
+          "relation": "USES_CONFIGURATION",
+          "object": "k=3",
+          "basis": "inferred",
+          "chunk_id": "cc34aec3-b86c-5c4c-a75a-5c2d329cda55"
+        },
+        {
+          "subject": "Plan fd9276c2",
+          "relation": "USES_CONFIGURATION",
+          "object": "kmeans configuration",
+          "basis": "measured",
+          "chunk_id": "16a56a35-239f-587f-a932-98c6ed3c612c"
+        },
+        {
+          "subject": "Plan 2fa4d47e",
+          "relation": "USES_CONFIGURATION",
+          "object": "kmeans configuration",
+          "basis": "measured",
+          "chunk_id": "4ee3d0e4-8870-55bb-a01d-8ee07b9e3d00"
+        },
+        {
+          "subject": "Plan a7813cb0",
+          "relation": "USES_CONFIGURATION",
+          "object": "kmeans configuration",
+          "basis": "measured",
+          "chunk_id": "f95d2082-7481-5d7c-9d87-ae6a87a0b032"
+        },
+        {
+          "subject": "Plan 7dd9a6b9",
+          "relation": "USES_CONFIGURATION",
+          "object": "kmeans configuration",
+          "basis": "measured",
+          "chunk_id": "2010f1ae-c575-575a-b3a7-349bca1377dd"
+        }
+      ],
+      "requirements": "",
+      "ai": null
+    },
+    "resources": {
+      "image_id": "7640f4bbc5baa2e8c8381bfa7af94cd8028c0f09ce7449533f44a6f95e311b50",
+      "timeout": 90,
+      "memory_mb": 768,
+      "cpus": 1,
+      "pids": 64,
+      "output_bytes": 8388608,
+      "network": "none",
+      "uid": 65534,
+      "extended": true
+    },
+    "dependencies": {
+      "numpy": "2.2.6",
+      "scipy": "1.13.1",
+      "pandas": "2.3.3",
+      "scikit-learn": "1.5.2"
+    },
+    "limitations": [
+      "Floating point libraries, CPU and thread scheduling can affect repeatability.",
+      "Classification reports pool held-out predictions. Scalar metrics use the unweighted fold mean."
+    ]
+  },
+  "fingerprint": "3886be686492a08945814eaecb7b9903be53b66aad033d97e4a5ae5238f7aad5",
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "checks": [
+      "Pydantic settings",
+      "split integrity",
+      "AST",
+      "imports",
+      "template",
+      "Ruff"
+    ],
+    "code_hash": "21b039dddd6074fbb7fbc96c78810e2beac399f531e4961b43deb7c595efd324",
+    "template_version": 1
+  },
+  "code": "# Reviewed configuration SHA-256 09564f96ed01dfbe13f28020608b9f56307deda7a8ad8a310dc0194b1b887c5c\n\"\"\"ReplicAI trusted template v1. Inputs and split IDs are fixed before approval.\"\"\"\n\nimport json\nimport platform\nimport resource\nimport sys\nimport time\nfrom importlib.metadata import version\nfrom pathlib import Path\nimport numpy as np\nimport pandas as pd\nfrom sklearn import metrics as m, cluster, ensemble, tree, svm, linear_model, neighbors, naive_bayes\nfrom sklearn.compose import ColumnTransformer\nfrom sklearn.decomposition import PCA\nfrom sklearn.feature_selection import VarianceThreshold\nfrom sklearn.impute import SimpleImputer\nfrom sklearn.pipeline import Pipeline\nfrom sklearn.preprocessing import (\n    StandardScaler,\n    MinMaxScaler,\n    RobustScaler,\n    OneHotEncoder,\n    OrdinalEncoder,\n)\nfrom sklearn.base import BaseEstimator, TransformerMixin\n\nstart = time.perf_counter()\nconfig = json.loads(Path(\"/work/config.json\").read_bytes())\ndata = pd.DataFrame(**json.loads(Path(\"/work/table.json\").read_bytes()))\nfolds = json.loads(Path(\"/work/indices.json\").read_bytes())\ntask = config[\"task_type\"]\nclassification = task == \"classification\"\nclustering = task == \"clustering\"\nalgorithm = config[\"algorithm\"]\nseed = config[\"split_configuration\"][\"random_seed\"]\nnp.random.seed(seed)\nprep = config[\"preprocessing\"]\nparams = config[\"hyperparameters\"].copy()\ntarget = config[\"target_column\"]\nX = data[config[\"features\"]].copy()\nfor key in prep[\"categorical\"]:\n    X[key] = X[key].map(lambda x: str(x) if pd.notna(x) else np.nan)\nclasses = []\nif target:\n    if classification or clustering:\n        values = data[target].astype(str)\n        classes = sorted(values.unique())\n        positive = config.get(\"positive_label\")\n        if positive:\n            classes = sorted(classes, key=lambda x: x == positive)\n        y = pd.Categorical(values, categories=classes).codes.astype(int)\n    else:\n        y = data[target].to_numpy(float)\nelse:\n    y = None\n\n\nclass Clip(TransformerMixin, BaseEstimator):\n    def fit(self, x, y=None):\n        lo, hi = np.percentile(x, [25, 75], axis=0)\n        self.limits = (lo - 1.5 * (hi - lo), hi + 1.5 * (hi - lo))\n        return self\n\n    def transform(self, x):\n        return np.clip(x, *self.limits)\n\n\ndef pipeline():\n    scaler = dict(\n        standard=StandardScaler(), minmax=MinMaxScaler(), robust=RobustScaler(), none=\"passthrough\"\n    )\n    numeric = Pipeline(\n        [\n            (\"fill\", SimpleImputer(strategy=prep[\"missing_values\"], keep_empty_features=True)),\n            (\"clip\", Clip() if prep[\"outliers\"] == \"clip_iqr\" else \"passthrough\"),\n            (\"scale\", scaler[prep[\"scaling\"]]),\n        ]\n    )\n    enc = (\n        OneHotEncoder(handle_unknown=\"ignore\", sparse_output=False)\n        if prep[\"encoding\"] == \"one_hot\"\n        else OrdinalEncoder(handle_unknown=\"use_encoded_value\", unknown_value=-1)\n    )\n    categorical = Pipeline(\n        [\n            (\n                \"fill\",\n                SimpleImputer(\n                    strategy=\"most_frequent\"\n                    if prep[\"missing_values\"] != \"constant\"\n                    else \"constant\",\n                    keep_empty_features=True,\n                ),\n            ),\n            (\"encode\", enc),\n        ]\n    )\n    steps = [\n        (\n            \"columns\",\n            ColumnTransformer(\n                [(\"num\", numeric, prep[\"numeric\"]), (\"cat\", categorical, prep[\"categorical\"])]\n            ),\n        )\n    ]\n    if prep[\"remove_constants\"]:\n        steps.append((\"variance\", VarianceThreshold()))\n    if prep[\"pca\"]:\n        steps.append((\"pca\", PCA(n_components=prep[\"pca\"], random_state=seed)))\n    return Pipeline(steps)\n\n\ndef estimator():\n    models = dict(\n        logistic_regression=linear_model.LogisticRegression,\n        decision_tree=tree.DecisionTreeClassifier,\n        random_forest=ensemble.RandomForestClassifier,\n        svm=svm.SVC,\n        knn=neighbors.KNeighborsClassifier,\n        gaussian_nb=naive_bayes.GaussianNB,\n        gradient_boosting=ensemble.GradientBoostingClassifier,\n        linear_regression=linear_model.LinearRegression,\n        ridge=linear_model.Ridge,\n        lasso=linear_model.Lasso,\n        decision_tree_regressor=tree.DecisionTreeRegressor,\n        random_forest_regressor=ensemble.RandomForestRegressor,\n        svr=svm.SVR,\n        gradient_boosting_regressor=ensemble.GradientBoostingRegressor,\n        kmeans=cluster.KMeans,\n        dbscan=cluster.DBSCAN,\n        agglomerative=cluster.AgglomerativeClustering,\n    )\n    if algorithm == \"xgboost\":\n        from xgboost import XGBClassifier\n\n        models[algorithm] = XGBClassifier\n    settings = params.copy()\n    if algorithm == \"svm\":\n        settings[\"probability\"] = True\n    if prep[\"balance\"] == \"class_weight\":\n        settings[\"class_weight\"] = \"balanced\"\n    model = models[algorithm](**settings)\n    if \"random_state\" in model.get_params():\n        model.set_params(random_state=seed)\n    return model\n\n\ndef sample(a, b):\n    if prep[\"balance\"] not in (\"over\", \"under\"):\n        return a, b\n    rng = np.random.default_rng(seed)\n    bins = [np.flatnonzero(b == k) for k in np.unique(b)]\n    count = (max if prep[\"balance\"] == \"over\" else min)(map(len, bins))\n    if count * len(bins) * a.shape[1] > 8000000:\n        raise ValueError(\"Resampling exceeds design limit\")\n    indices = np.concatenate([rng.choice(i, count, replace=len(i) < count) for i in bins])\n    rng.shuffle(indices)\n    return a[indices], b[indices]\n\n\nhistory = []\n\n\ndef neural(a, b, v, w):\n    import torch\n    from torch import nn\n\n    torch.set_num_threads(1)\n    torch.manual_seed(seed)\n    layers = []\n    size = a.shape[1]\n    for _ in range(params[\"layers\"]):\n        layers.extend(\n            [\n                nn.Linear(size, params[\"hidden\"]),\n                nn.Tanh() if params[\"activation\"] == \"tanh\" else nn.ReLU(),\n            ]\n        )\n        size = params[\"hidden\"]\n    net = nn.Sequential(*layers, nn.Linear(size, len(classes) if classification else 1))\n    opt = (torch.optim.Adam if params[\"optimizer\"] == \"adam\" else torch.optim.SGD)(\n        net.parameters(), lr=params[\"learning_rate\"]\n    )\n    loss = nn.CrossEntropyLoss() if classification else nn.MSELoss()\n\n    def labels(z):\n        return torch.tensor(z, dtype=torch.long) if classification else torch.Tensor(z).view(-1, 1)\n\n    a, b, v, w = torch.Tensor(a), labels(b), torch.Tensor(v), labels(w)\n    best = float(\"inf\")\n    for epoch in range(params[\"epochs\"]):\n        since = time.perf_counter()\n        for idx in torch.randperm(len(a)).split(params[\"batch_size\"]):\n            opt.zero_grad()\n            error = loss(net(a[idx]), b[idx])\n            error.backward()\n            opt.step()\n        with torch.no_grad():\n            train, valid = net(a), net(v)\n            score = loss(valid, w).item()\n            info = dict(\n                epoch=epoch + 1,\n                train_loss=loss(train, b).item(),\n                validation_loss=score,\n                seconds=time.perf_counter() - since,\n            )\n            if classification:\n                info.update(\n                    train_accuracy=(train.argmax(1) == b).float().mean().item(),\n                    validation_accuracy=(valid.argmax(1) == w).float().mean().item(),\n                )\n            history.append(info)\n            if score < best:\n                best = score\n                saved = {k: x.clone() for k, x in net.state_dict().items()}\n                at = epoch\n            elif epoch - at >= params[\"patience\"]:\n                break\n    net.load_state_dict(saved)\n    net.train(False)\n    return net\n\n\ndef score(name, b, p, probs, x):\n    if classification:\n        if name == \"accuracy\":\n            return m.accuracy_score(b, p)\n        if name == \"balanced_accuracy\":\n            return m.balanced_accuracy_score(b, p)\n        if name == \"log_loss\":\n            return m.log_loss(b, probs, labels=np.arange(len(classes)))\n        if name in (\"roc_auc\", \"pr_auc\"):\n            if len(np.unique(b)) != len(classes):\n                return None\n            if len(classes) == 2:\n                return (m.roc_auc_score if name == \"roc_auc\" else m.average_precision_score)(\n                    b, probs[:, 1]\n                )\n            if name == \"roc_auc\":\n                return m.roc_auc_score(b, probs, multi_class=\"ovr\", average=\"macro\")\n            return m.average_precision_score(np.eye(len(classes))[b], probs, average=\"macro\")\n        method, _, avg = name.partition(\"_\")\n        if not avg and len(classes) != 2:\n            return None\n        return dict(f1=m.f1_score, precision=m.precision_score, recall=m.recall_score)[method](\n            b, p, average=avg or \"binary\", zero_division=0\n        )\n    if clustering:\n        if name == \"adjusted_rand\":\n            return m.adjusted_rand_score(b, p) if b is not None else None\n        if not 1 < len(set(p)) < len(p):\n            return None\n        return dict(\n            silhouette=m.silhouette_score,\n            davies_bouldin=m.davies_bouldin_score,\n            calinski_harabasz=m.calinski_harabasz_score,\n        )[name](x, p)\n    if name == \"r2\":\n        if len(b) < 2 or np.ptp(b) == 0:\n            return None\n        return m.r2_score(b, p, force_finite=False)\n    return dict(\n        mae=m.mean_absolute_error,\n        mse=m.mean_squared_error,\n        rmse=m.root_mean_squared_error,\n        median_absolute_error=m.median_absolute_error,\n    )[name](b, p)\n\n\nscores = {name: [] for name in config[\"evaluation_metrics\"]}\npredictions = []\ndiagnostics = []\ntraining = inference = 0.0\nfor i, fold in enumerate(folds):\n    print(\"Fitting training partition\", i + 1, file=sys.stderr, flush=True)\n    train, val, test = [np.array(fold[k], dtype=int) for k in [\"train\", \"validation\", \"test\"]]\n    tick = time.perf_counter()\n    transform = pipeline()\n    a = transform.fit_transform(X.iloc[train])\n    diagnostic = dict(train_count=len(train), encoded_width=a.shape[1])\n    if prep[\"numeric\"]:\n        transformer = transform.named_steps[\"columns\"].named_transformers_[\"num\"]\n        diagnostic[\"training_fill\"] = transformer.named_steps[\"fill\"].statistics_.tolist()\n    diagnostics.append(diagnostic)\n    if clustering:\n        test = train\n        x = a\n        p = estimator().fit_predict(a)\n    else:\n        a, labels = sample(a, y[train])\n        if algorithm == \"ann\":\n            model = neural(a, labels, transform.transform(X.iloc[val]), y[val])\n        else:\n            model = estimator().fit(a, labels)\n    training += time.perf_counter() - tick\n    tick = time.perf_counter()\n    probs = None\n    if not clustering:\n        x = transform.transform(X.iloc[test])\n        if algorithm == \"ann\":\n            import torch\n\n            with torch.no_grad():\n                out = model(torch.Tensor(x))\n                if classification:\n                    probs = torch.softmax(out, 1).numpy()\n                p = out.argmax(1).numpy() if classification else out.numpy().ravel()\n        else:\n            p = model.predict(x)\n            if classification:\n                probs = model.predict_proba(x)\n    inference += time.perf_counter() - tick\n    b = y[test] if target else None\n    for name in scores:\n        try:\n            value = score(name, b, p, probs, x)\n            scores[name].append(float(value) if value is not None and np.isfinite(value) else None)\n        except (ValueError, ZeroDivisionError):\n            scores[name].append(None)\n    for j, key in enumerate(test):\n        predictions.append(\n            [\n                i,\n                int(key),\n                b[j].item() if target else None,\n                p[j].item(),\n                float(probs[j, 1]) if classification and len(classes) == 2 else None,\n            ]\n        )\n    print(\"Evaluated partition\", i + 1, file=sys.stderr, flush=True)\n\nresult = {\n    \"predictions\": predictions,\n    \"classes\": classes,\n    \"folds\": scores,\n    \"diagnostics\": diagnostics,\n    \"history\": history,\n}\nif classification:\n    b, p = map(np.array, zip(*[(r[2], r[3]) for r in predictions]))\n    labels = np.arange(len(classes))\n    result[\"confusion\"] = m.confusion_matrix(b, p, labels=labels).tolist()\n    result[\"report\"] = m.classification_report(\n        b, p, labels=labels, output_dict=True, zero_division=0\n    )\n    if len(classes) == len(set(b)) == 2:\n        probability = [r[-1] for r in predictions]\n        fpr, tpr, _ = m.roc_curve(b, probability)\n        precision, recall, _ = m.precision_recall_curve(b, probability)\n        result[\"roc\"] = list(zip(fpr, tpr))\n        result[\"pr\"] = list(zip(recall, precision))\nusage = resource.getrusage(resource.RUSAGE_SELF)\nresult[\"resources\"] = dict(\n    training_seconds=training,\n    inference_seconds=inference,\n    seconds=time.perf_counter() - start,\n    cpu_seconds=usage.ru_utime + usage.ru_stime,\n    peak_kib=usage.ru_maxrss,\n)\nresult[\"environment\"] = dict(\n    python=platform.python_version(),\n    machine=platform.machine(),\n    versions={dep: version(dep) for dep in config[\"dependencies\"]},\n)\noutput = Path(\"/output/result.json\")\noutput.write_text(json.dumps(result, allow_nan=False, separators=(\",\", \":\")))\nsys.stdout.buffer.write(output.read_bytes())\n",
+  "decisions": []
+}

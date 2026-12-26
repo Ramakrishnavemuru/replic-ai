@@ -1,0 +1,444 @@
+{
+  "review": "Unreviewed policy cases only",
+  "cases": [
+    {
+      "case": "Agreement",
+      "input_percent": [
+        93
+      ],
+      "method": "closely_matched",
+      "missing": [],
+      "different": [],
+      "supported": true,
+      "comparison": {
+        "published": 94,
+        "observed": 93.0,
+        "signed": -1.0,
+        "absolute": 1.0,
+        "relative": -0.010638297872340425,
+        "unit": "percentage points",
+        "tolerance": 2.0,
+        "within": true,
+        "direction": "higher"
+      },
+      "expected": "reproduced",
+      "actual": "reproduced",
+      "assume_match": "reproduced"
+    },
+    {
+      "case": "Boundary",
+      "input_percent": [
+        92
+      ],
+      "method": "closely_matched",
+      "missing": [],
+      "different": [],
+      "supported": true,
+      "comparison": {
+        "published": 94,
+        "observed": 92.0,
+        "signed": -2.0,
+        "absolute": 2.0,
+        "relative": -0.02127659574468085,
+        "unit": "percentage points",
+        "tolerance": 2.0,
+        "within": true,
+        "direction": "higher"
+      },
+      "expected": "reproduced",
+      "actual": "reproduced",
+      "assume_match": "reproduced"
+    },
+    {
+      "case": "Documented seed deviation",
+      "input_percent": [
+        94
+      ],
+      "method": "matched_with_documented_deviations",
+      "missing": [],
+      "different": [
+        "random_seed"
+      ],
+      "supported": true,
+      "comparison": {
+        "published": 94,
+        "observed": 94.0,
+        "signed": 0.0,
+        "absolute": 0.0,
+        "relative": 0.0,
+        "unit": "percentage points",
+        "tolerance": 2.0,
+        "within": true,
+        "direction": "higher"
+      },
+      "expected": "partially_reproduced",
+      "actual": "partially_reproduced",
+      "assume_match": "reproduced"
+    },
+    {
+      "case": "Different dataset",
+      "input_percent": [
+        94
+      ],
+      "method": "approximate_replication",
+      "missing": [],
+      "different": [
+        "dataset"
+      ],
+      "supported": true,
+      "comparison": {
+        "published": 94,
+        "observed": 94.0,
+        "signed": 0.0,
+        "absolute": 0.0,
+        "relative": 0.0,
+        "unit": "percentage points",
+        "tolerance": 2.0,
+        "within": true,
+        "direction": "higher"
+      },
+      "expected": "inconclusive",
+      "actual": "inconclusive",
+      "assume_match": "reproduced"
+    },
+    {
+      "case": "Incompatible metric definition",
+      "input_percent": [
+        94
+      ],
+      "method": "incompatible_experimental_setup",
+      "missing": [],
+      "different": [
+        "metric_definition"
+      ],
+      "supported": true,
+      "comparison": {
+        "published": 94,
+        "observed": 94.0,
+        "signed": 0.0,
+        "absolute": 0.0,
+        "relative": 0.0,
+        "unit": "percentage points",
+        "tolerance": 2.0,
+        "within": true,
+        "direction": "higher"
+      },
+      "expected": "inconclusive",
+      "actual": "inconclusive",
+      "assume_match": "reproduced"
+    },
+    {
+      "case": "Missing preprocessing",
+      "input_percent": [
+        94
+      ],
+      "method": "insufficient_information",
+      "missing": [
+        "preprocessing"
+      ],
+      "different": [],
+      "supported": true,
+      "comparison": {
+        "published": 94,
+        "observed": 94.0,
+        "signed": 0.0,
+        "absolute": 0.0,
+        "relative": 0.0,
+        "unit": "percentage points",
+        "tolerance": 2.0,
+        "within": true,
+        "direction": "higher"
+      },
+      "expected": "inconclusive",
+      "actual": "inconclusive",
+      "assume_match": "reproduced"
+    },
+    {
+      "case": "Unsupported algorithm",
+      "input_percent": [],
+      "method": null,
+      "missing": null,
+      "different": null,
+      "supported": true,
+      "comparison": null,
+      "expected": "inconclusive",
+      "actual": "inconclusive",
+      "assume_match": "inconclusive"
+    },
+    {
+      "case": "Failed execution",
+      "input_percent": [],
+      "method": null,
+      "missing": null,
+      "different": null,
+      "supported": true,
+      "comparison": null,
+      "expected": "inconclusive",
+      "actual": "inconclusive",
+      "assume_match": "inconclusive"
+    },
+    {
+      "case": "Insufficient memory",
+      "input_percent": [],
+      "method": null,
+      "missing": null,
+      "different": null,
+      "supported": true,
+      "comparison": null,
+      "expected": "inconclusive",
+      "actual": "inconclusive",
+      "assume_match": "inconclusive"
+    },
+    {
+      "case": "Conflicting reports without reliable support",
+      "input_percent": [
+        94
+      ],
+      "method": "closely_matched",
+      "missing": [],
+      "different": [],
+      "supported": false,
+      "comparison": {
+        "published": 94,
+        "observed": 94.0,
+        "signed": 0.0,
+        "absolute": 0.0,
+        "relative": 0.0,
+        "unit": "percentage points",
+        "tolerance": 2.0,
+        "within": true,
+        "direction": "higher"
+      },
+      "expected": "inconclusive",
+      "actual": "inconclusive",
+      "assume_match": "inconclusive"
+    },
+    {
+      "case": "High variation",
+      "input_percent": [
+        88,
+        94,
+        100
+      ],
+      "method": "closely_matched",
+      "missing": [],
+      "different": [],
+      "supported": true,
+      "comparison": {
+        "published": 94,
+        "observed": 94.0,
+        "signed": 0.0,
+        "absolute": 0.0,
+        "relative": 0.0,
+        "unit": "percentage points",
+        "tolerance": 2.0,
+        "within": true,
+        "direction": "higher"
+      },
+      "expected": "inconclusive",
+      "actual": "inconclusive",
+      "assume_match": "inconclusive"
+    },
+    {
+      "case": "One discrepancy",
+      "input_percent": [
+        80
+      ],
+      "method": "closely_matched",
+      "missing": [],
+      "different": [],
+      "supported": true,
+      "comparison": {
+        "published": 94,
+        "observed": 80.0,
+        "signed": -14.0,
+        "absolute": 14.0,
+        "relative": -0.14893617021276595,
+        "unit": "percentage points",
+        "tolerance": 2.0,
+        "within": false,
+        "direction": "higher"
+      },
+      "expected": "inconclusive",
+      "actual": "inconclusive",
+      "assume_match": "inconclusive"
+    },
+    {
+      "case": "Persistent discrepancy",
+      "input_percent": [
+        79,
+        80,
+        81
+      ],
+      "method": "closely_matched",
+      "missing": [],
+      "different": [],
+      "supported": true,
+      "comparison": {
+        "published": 94,
+        "observed": 80.0,
+        "signed": -14.0,
+        "absolute": 14.0,
+        "relative": -0.14893617021276595,
+        "unit": "percentage points",
+        "tolerance": 2.0,
+        "within": false,
+        "direction": "higher"
+      },
+      "expected": "contradicted",
+      "actual": "contradicted",
+      "assume_match": "contradicted"
+    }
+  ],
+  "agreement": 13,
+  "without_comparability": 9,
+  "diagnoses": [
+    {
+      "message": "neighbors_exceed_training",
+      "expected": "invalid_parameter",
+      "actual": "invalid_parameter"
+    },
+    {
+      "message": "array_dimensions",
+      "expected": "array_dimensions",
+      "actual": "array_dimensions"
+    },
+    {
+      "message": "KeyError: column",
+      "expected": "schema",
+      "actual": "schema"
+    },
+    {
+      "message": "evaluation failed",
+      "expected": "metric",
+      "actual": "metric"
+    },
+    {
+      "message": "SyntaxError",
+      "expected": "syntax",
+      "actual": "syntax"
+    },
+    {
+      "message": "ImportError",
+      "expected": "dependency",
+      "actual": "dependency"
+    },
+    {
+      "message": "incompatible_type in preprocessing",
+      "expected": "data_type",
+      "actual": "data_type"
+    },
+    {
+      "message": "missing dataset",
+      "expected": "dataset",
+      "actual": "infrastructure_or_unknown"
+    },
+    {
+      "message": "unsupported algorithm",
+      "expected": "algorithm",
+      "actual": "infrastructure_or_unknown"
+    },
+    {
+      "message": "MemoryError",
+      "expected": "memory",
+      "actual": "memory"
+    },
+    {
+      "message": "disallowed dependency",
+      "expected": "dependency_policy",
+      "actual": "infrastructure_or_unknown"
+    },
+    {
+      "message": "security policy violation",
+      "expected": "policy",
+      "actual": "infrastructure_or_unknown"
+    }
+  ],
+  "exact_categories": 8,
+  "ledgers": {
+    "grid": {
+      "routes": 37,
+      "matched_routes": 37,
+      "tools": 74,
+      "permitted": 74,
+      "repair_ms": [
+        330
+      ],
+      "retry_seconds": 1.655449,
+      "exit_code": 0,
+      "references": 6,
+      "exact_trace_matches": 6,
+      "controls": [
+        "dataset version",
+        "features",
+        "split within each pair",
+        "algorithm",
+        "all other preprocessing",
+        "hyperparameters"
+      ]
+    },
+    "random": {
+      "routes": 37,
+      "matched_routes": 37,
+      "tools": 74,
+      "permitted": 74,
+      "repair_ms": [
+        252
+      ],
+      "retry_seconds": 1.652217,
+      "exit_code": 0,
+      "references": 6,
+      "exact_trace_matches": 6,
+      "controls": [
+        "dataset version",
+        "features",
+        "split within each pair",
+        "algorithm",
+        "all other preprocessing",
+        "hyperparameters"
+      ]
+    },
+    "tpe": {
+      "routes": 37,
+      "matched_routes": 37,
+      "tools": 74,
+      "permitted": 74,
+      "repair_ms": [
+        234
+      ],
+      "retry_seconds": 1.435025,
+      "exit_code": 0,
+      "references": 6,
+      "exact_trace_matches": 6,
+      "controls": [
+        "dataset version",
+        "features",
+        "split within each pair",
+        "algorithm",
+        "all other preprocessing",
+        "hyperparameters"
+      ]
+    },
+    "regression": {
+      "routes": 37,
+      "matched_routes": 37,
+      "tools": 74,
+      "permitted": 74,
+      "repair_ms": [
+        343
+      ],
+      "retry_seconds": 1.628754,
+      "exit_code": 0,
+      "references": 6,
+      "exact_trace_matches": 6,
+      "controls": [
+        "dataset version",
+        "features",
+        "split within each pair",
+        "algorithm",
+        "all other preprocessing",
+        "hyperparameters"
+      ]
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "reader": {
+    "before": "45",
+    "after": "46",
+    "preview": "Original PDF page 2"
+  },
+  "version": {
+    "original": true,
+    "versions": [
+      [
+        2,
+        51,
+        "50dbdf05b3bb50f12af2b5bada6b6db42363b600c49e05ba819cc7f7b1fa7cab"
+      ],
+      [
+        1,
+        50,
+        "8e63ac839707f772b146999dc909f46f70a473d1c8596ac2e3e7803022ea634c"
+      ]
+    ],
+    "visible": "2"
+  },
+  "evaluation": {
+    "title": "Evaluation",
+    "overflow": 0,
+    "text": " RERANKER\t6\t0.9167\t0.6667\t1\t0.9609\t0.8333\t1\t1\t1\t0.5833\t51.5317\t248.0118\t148.6667\nGRAPH + HYBRID\t6\t0.75\t0.5556\t0.8889\t0.7808\t0.6944\t0.8333\t1\t0.8333\t0.4167\t51.19\t251.3906\t154.3333\nAUTOMATIC\t6\t0.6667\t0.5\t0.8333\t0.7298\t0.6389\t0.75\t1\t0.75\t0.4167\t10.3067\t192.1883\t148.5\nReplicAI Lab\nEvidence before conclusions."
+  },
+  "phone_overflow": 0
+}

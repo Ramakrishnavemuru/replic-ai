@@ -1,0 +1,28 @@
+{
+  "mode": "with_reflection",
+  "scope": "Two synthetic papers, one valid and one deliberately failing KNN workflow. Test reviewer fixtures.",
+  "success_by_case": [
+    true,
+    true
+  ],
+  "task_completion_rate": 1.0,
+  "retrieval_source_recall_at_6": 1.0,
+  "citation_exact_match": 1.0,
+  "citation_count": 6,
+  "plan_validity": 1.0,
+  "execution_success_per_attempt": 0.6666666666666666,
+  "repair_success_per_fault": 1,
+  "repair_attempts_per_fault": 1,
+  "tool_completion_rate": 1.0,
+  "tool_requests": 53,
+  "unauthorized_rejection": 1.0,
+  "elapsed_seconds": 5.924955957998463,
+  "reported_llm_tokens": 0,
+  "successful_runner_cpu_seconds": 1.2266380000000001,
+  "reviewed_memory_hits": [
+    1,
+    1
+  ],
+  "duplicate_overlap_blocked": true,
+  "invalid_parameter_blocked": true
+}

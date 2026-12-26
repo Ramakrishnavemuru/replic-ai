@@ -1,0 +1,61 @@
+name: ReplicAI checks
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    env:
+      DATABASE_URL: sqlite:////tmp/replicai-ci.db
+      STORAGE_ROOT: /tmp/replicai-ci-storage
+      CHROMA_PERSIST_DIRECTORY: /tmp/replicai-ci-chroma
+      LLM_PROVIDER: none
+      HF_HUB_OFFLINE: '1'
+      PYTEST_DISABLE_PLUGIN_AUTOLOAD: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: sudo apt-get update && sudo apt-get install -y tesseract-ocr
+      - run: |
+          python -m pip install --no-deps --index-url https://download.pytorch.org/whl/cpu "$(grep '^torch==.*+cpu' backend/requirements.container.lock | cut -d ' ' -f 1)"
+          python -m pip install -r backend/requirements.container.lock
+          python -m pip check
+      - run: python -m ruff check backend scripts
+      - run: python -m ruff format --check backend/app/intelligence/{portfolio,publication}.py backend/tests/{demo_workspace,final_benchmark,test_portfolio,workspace_benchmark,answer_benchmark,local_extraction_benchmark,test_contract}.py scripts/export_evaluation.py
+      - run: python -m pytest -q backend/tests -rs
+      - run: python -m backend.tests.demo_workspace --check
+      - run: python -m backend.tests.final_benchmark | diff docs/phase-5/policy.json -
+      - run: python -m alembic upgrade head && python -m alembic check
+      - name: Dependency release gate
+        run: |
+          python -m pip freeze > "$RUNNER_TEMP/installed.txt"
+          pipx run pip-audit --no-deps --disable-pip -r "$RUNNER_TEMP/installed.txt"
+  frontend:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci
+      - run: npm run typecheck && npm run lint
+      - run: npm run test:unit && npm run build
+      - run: npx playwright install --with-deps chromium
+      - run: LAB_ISOLATED=1 npm run test:e2e
+      - run: npm audit --audit-level=high
+  images:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: docker compose config -q && docker compose build

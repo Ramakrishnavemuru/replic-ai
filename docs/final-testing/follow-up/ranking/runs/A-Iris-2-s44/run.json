@@ -1,0 +1,166 @@
+{
+  "id": "c26e1370-b36c-4e02-9985-48323b4802e9",
+  "plan_id": "4c4ee0ac-15e0-4f43-a7c9-5cb12791007c",
+  "name": "A-Iris-2-s44",
+  "version": 1,
+  "automation": null,
+  "algorithm": "kmeans",
+  "paper": "K-Means Clustering on Raw Iris and Wine Features",
+  "dataset": "Iris",
+  "dataset_version": 1,
+  "seed": 44,
+  "status": "completed",
+  "error": null,
+  "exit_code": 0,
+  "created_at": "2026-12-23T05:14:20.046439+00:00",
+  "started_at": "2026-12-23T05:14:20.050452+00:00",
+  "duration": 1.411062,
+  "metrics": {
+    "silhouette": {
+      "value": 0.6810461692117464,
+      "status": "measured",
+      "folds": [
+        0.6810461692117464
+      ],
+      "aggregation": "unweighted fold mean",
+      "split": "full",
+      "definition": "Euclidean, noise counts as a cluster"
+    }
+  },
+  "verification_status": "not_verified",
+  "verification_id": null,
+  "manifest": {
+    "image_id": "7640f4bbc5baa2e8c8381bfa7af94cd8028c0f09ce7449533f44a6f95e311b50",
+    "review": {
+      "decision": "approved",
+      "reviewed_by": 1,
+      "reviewed_at": "2026-12-23T05:14:20.000477+00:00",
+      "note": "Human decision for these 16 ranking jobs once. No retries. Batch e8c2e2787af3ddc1a4db8f20dee062698c2ca176a40d4f019f6012768b2322be",
+      "warning_review": "acknowledged",
+      "findings": [
+        {
+          "title": "Repeated features",
+          "columns": [],
+          "records": 1,
+          "evidence": "Multiple records have identical inputs",
+          "recommendation": "Check source independence before splitting",
+          "basis": "potential",
+          "severity": "warning",
+          "review_status": "pending"
+        }
+      ]
+    },
+    "limits": {
+      "image_id": "7640f4bbc5baa2e8c8381bfa7af94cd8028c0f09ce7449533f44a6f95e311b50",
+      "timeout": 90,
+      "memory_mb": 768,
+      "cpus": 1,
+      "pids": 64,
+      "output_bytes": 8388608,
+      "network": "none",
+      "uid": 65534,
+      "extended": true
+    },
+    "approval_id": "a3e59fee-5916-45ca-8971-18ed4ef4227c",
+    "fingerprint": "56fe513fb2d682c51b71e55278c3e12376de25afc26744d2b53021ad6458ab26",
+    "config_version": 1,
+    "code_hash": "2d827094c22802f8f9e99d3933034314ccf77b4eb1cf4ac133d668649db718ee",
+    "dataset_sha256": "9e9a173037b493d682c174f608f9bbeb86787eb5484c3d917f50a0fefa2231f8",
+    "mounted_table_sha256": "39d616cb483f706f6bd3386f2dd6535f84c17cb16db0125b7a2aafce740ec280",
+    "split_hash": "c6ab2867a528766d1a64627261e932fb00b4a92943306950a25eca52b261787f",
+    "preflight_attempts": 1,
+    "resources": {
+      "training_seconds": 0.009102573000006942,
+      "inference_seconds": 2.4999997094710125e-07,
+      "seconds": 0.01151685100001032,
+      "cpu_seconds": 0.58802,
+      "peak_kib": 157560
+    },
+    "environment": {
+      "python": "3.11.18",
+      "machine": "aarch64",
+      "versions": {
+        "numpy": "2.2.6",
+        "pandas": "2.3.3",
+        "scikit-learn": "1.5.2",
+        "scipy": "1.13.1"
+      }
+    },
+    "classes": []
+  },
+  "logs": "Fitting training partition 1\nEvaluated partition 1",
+  "events": [
+    {
+      "status": "queued",
+      "message": "Waiting for the dedicated worker",
+      "at": "2026-12-23T05:14:20.046990+00:00"
+    },
+    {
+      "status": "preparing_sandbox",
+      "message": "Checking approval and input hashes",
+      "at": "2026-12-23T05:14:20.051011+00:00"
+    },
+    {
+      "status": "running",
+      "message": "Submitted to isolated Podman runtime",
+      "at": "2026-12-23T05:14:20.332107+00:00"
+    },
+    {
+      "status": "evaluating",
+      "message": "Validating prediction rows, metrics and environment",
+      "at": "2026-12-23T05:14:21.459074+00:00"
+    },
+    {
+      "status": "completed",
+      "message": "Validated measurements available for verification",
+      "at": "2026-12-23T05:14:21.461641+00:00"
+    }
+  ],
+  "artifacts": [
+    {
+      "name": "experiment_config.json",
+      "size": 16886,
+      "sha256": "bca5dc1e46154d8c43b24d23e257dcc212f4e1d4f97599fba656a1ddfc64a7d8"
+    },
+    {
+      "name": "experiment.py",
+      "size": 13197,
+      "sha256": "2d827094c22802f8f9e99d3933034314ccf77b4eb1cf4ac133d668649db718ee"
+    },
+    {
+      "name": "predictions.csv",
+      "size": 1588,
+      "sha256": "cf26cc2c99532cbfcc11e6af984db2d1706219c808b91cfbcece1cbbbc1fbf61"
+    },
+    {
+      "name": "resource_usage.json",
+      "size": 154,
+      "sha256": "6085fe0a5af00fd79c950677fbad58ae9ede3b742ccdb6c59dad17bd9a46c40a"
+    },
+    {
+      "name": "fit_diagnostics.json",
+      "size": 74,
+      "sha256": "7469f6197e201cd23066e8b7231a3ed4e80121beac86382cf0c787a750f25792"
+    },
+    {
+      "name": "indices.json",
+      "size": 529,
+      "sha256": "c6ab2867a528766d1a64627261e932fb00b4a92943306950a25eca52b261787f"
+    },
+    {
+      "name": "metrics.json",
+      "size": 196,
+      "sha256": "a0ce031ac4216b89deb1b8f4eda38bf24b481237a65eecd50357e2735ecde250"
+    },
+    {
+      "name": "execution.log",
+      "size": 100,
+      "sha256": "c4f791e1d3c851211c5e38332972f6c9191b42209189003d3a9f9b42f0c9bef4"
+    },
+    {
+      "name": "execution_manifest.json",
+      "size": 1687,
+      "sha256": "586c334e266a9b4c956a82d8904b36f4bcf8ac3d956ce9103679e3681a02c90a"
+    }
+  ]
+}

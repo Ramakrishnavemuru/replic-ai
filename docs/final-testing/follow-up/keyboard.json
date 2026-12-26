@@ -1,0 +1,41 @@
+[
+  {
+    "name": "Skip link moves focus to page heading",
+    "passed": true,
+    "result": true
+  },
+  {
+    "name": "Command palette opens, closes and restores focus",
+    "passed": true,
+    "result": true
+  },
+  {
+    "name": "Keyboard scrolls the named results region",
+    "passed": true,
+    "result": {
+      "width": 935,
+      "content": 1888,
+      "moved": 37
+    }
+  },
+  {
+    "name": "Accessibility tree exposes the graph and alternative controls",
+    "passed": true,
+    "result": [
+      "Scientific network",
+      "Inspect entity",
+      "Fit graph",
+      "Graph layout"
+    ]
+  },
+  {
+    "name": "Mobile menu responds to keyboard and Escape",
+    "passed": true,
+    "result": true
+  },
+  {
+    "name": "Narrow forced-colors view has no document overflow",
+    "passed": true,
+    "result": 320
+  }
+]

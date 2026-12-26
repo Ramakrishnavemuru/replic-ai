@@ -1,0 +1,316 @@
+{
+  "title": "Paper analysis",
+  "kind": "paper",
+  "version": 1,
+  "workspace": "Reproduction tests",
+  "workspace_id": 1,
+  "key": "1",
+  "generated": "2026-12-21T11:30:53.637941+00:00",
+  "conclusion": "Extracted claims require source and methodological review.",
+  "rows": [
+    [
+      "Source",
+      "Title",
+      "Synthetic Research Study"
+    ],
+    [
+      "Source",
+      "doi",
+      "Not reported"
+    ],
+    [
+      "Source",
+      "abstract",
+      "Abstract This synthetic document tests paper extraction with controlled evidence."
+    ],
+    [
+      "Source",
+      "venue",
+      "Not reported"
+    ],
+    [
+      "Source",
+      "year",
+      "Not reported"
+    ],
+    [
+      "Extraction",
+      "summary",
+      "The fixture compares a synthetic classifier."
+    ],
+    [
+      "Reported",
+      "performance",
+      "The synthetic classifier achieved 94% accuracy on Example Set."
+    ],
+    [
+      "Review",
+      "pending",
+      "not_verified"
+    ],
+    [
+      "Indexed passage",
+      "dataset · p. 1",
+      "Example Set"
+    ],
+    [
+      "Indexed passage",
+      "random seed · p. 1",
+      "27"
+    ],
+    [
+      "Indexed passage",
+      "batch size · p. 1",
+      "8"
+    ],
+    [
+      "Indexed passage",
+      "metric · p. 2",
+      "accuracy"
+    ],
+    [
+      "Indexed passage",
+      "measurement · p. 2",
+      "94% accuracy"
+    ],
+    [
+      "Indexed passage",
+      "algorithm · p. 2",
+      "=Example"
+    ],
+    [
+      "Indexed passage",
+      "metric · p. 2",
+      "Accuracy"
+    ],
+    [
+      "Indexed passage",
+      "measurement · p. 2",
+      "Accuracy = 94%"
+    ],
+    [
+      "Indexed passage",
+      "algorithm · p. 2",
+      "Synthetic classifier"
+    ],
+    [
+      "Coverage",
+      "objective",
+      "No separate extracted fact. Check the paper and claim evidence."
+    ],
+    [
+      "Coverage",
+      "methodology",
+      "No separate extracted fact. Check the paper and claim evidence."
+    ],
+    [
+      "Coverage",
+      "limitations",
+      "No separate extracted fact. Check the paper and claim evidence."
+    ],
+    [
+      "Citation",
+      "Source · p. 2",
+      "The synthetic classifier achieved 94% accuracy on Example Set."
+    ],
+    [
+      "Citation",
+      "Source · p. 2",
+      "The synthetic classifier achieved 94% accuracy on Example Set."
+    ],
+    [
+      "Citation",
+      "Source · p. 1",
+      "2. Experimental Setup Dataset name: Example Set Random seed: 27 Batch size: 8"
+    ],
+    [
+      "Citation",
+      "Source · p. 2",
+      "III. Results The synthetic classifier achieved 94% accuracy on Example Set. Table 1. Results"
+    ],
+    [
+      "Citation",
+      "Source · p. 2",
+      "Table 1. Results Method = =Example | Accuracy = 94%"
+    ],
+    [
+      "Citation",
+      "Source · p. 2",
+      "The synthetic classifier achieved 94% accuracy on Example Set."
+    ],
+    [
+      "Interpretation",
+      "Limits",
+      "Extracted claims require source and methodological review."
+    ]
+  ],
+  "sources": [
+    {
+      "page_number": 2,
+      "evidence_text": "The synthetic classifier achieved 94% accuracy on Example Set."
+    },
+    {
+      "page_number": 2,
+      "section": "Results",
+      "evidence_text": "The synthetic classifier achieved 94% accuracy on Example Set."
+    },
+    {
+      "chunk_id": "9c828883-67f5-56b1-ae8f-f887e1440d28",
+      "page_number": 1,
+      "evidence_text": "2. Experimental Setup Dataset name: Example Set Random seed: 27 Batch size: 8"
+    },
+    {
+      "chunk_id": "83993603-6fe0-52a4-b288-3d88ac950776",
+      "page_number": 2,
+      "evidence_text": "III. Results The synthetic classifier achieved 94% accuracy on Example Set. Table 1. Results"
+    },
+    {
+      "chunk_id": "d9a1977f-f285-5493-b73a-1922dd6383e4",
+      "page_number": 2,
+      "evidence_text": "Table 1. Results Method = =Example | Accuracy = 94%"
+    },
+    {
+      "chunk_id": "6bde6803-576c-5d40-b1df-76131e627a2c",
+      "page_number": 2,
+      "evidence_text": "The synthetic classifier achieved 94% accuracy on Example Set."
+    }
+  ],
+  "chart": [],
+  "record": {
+    "title": "Synthetic Research Study",
+    "sha256": "6f7e70755db5cd2e2d0e0f28b5d36fe4ee6b25ccc947f7ca3830154df5e25379",
+    "pages": 2,
+    "analysis": {
+      "status": "completed",
+      "facts": [
+        {
+          "field": "summary",
+          "value": "The fixture compares a synthetic classifier.",
+          "basis": "inferred",
+          "reference": {
+            "page_number": 2,
+            "evidence_text": "The synthetic classifier achieved 94% accuracy on Example Set."
+          }
+        }
+      ],
+      "usage": [
+        {
+          "total_tokens": 90
+        }
+      ],
+      "model": "controlled-test",
+      "provider": "openai-compatible"
+    },
+    "claims": [
+      {
+        "claim_text": "The synthetic classifier achieved 94% accuracy on Example Set.",
+        "claim_type": "performance",
+        "algorithm": "Synthetic classifier",
+        "dataset": "Example Set",
+        "metric": "accuracy",
+        "reported_value": 94.0,
+        "unit": "percent",
+        "experimental_settings": {},
+        "testable": true,
+        "missing_information": [
+          "Dataset version"
+        ],
+        "basis": "reported",
+        "claim_id": "82633870-a5a7-40ae-90c0-aa27374842ff",
+        "paper_id": 1,
+        "source_references": [
+          {
+            "page_number": 2,
+            "section": "Results",
+            "evidence_text": "The synthetic classifier achieved 94% accuracy on Example Set."
+          }
+        ],
+        "extraction_status": "extracted",
+        "review_status": "pending",
+        "verification_status": "not_verified",
+        "version": 1,
+        "edited": false
+      }
+    ],
+    "readiness": {
+      "checklist": [
+        {
+          "label": "Dataset name",
+          "available": true,
+          "reference": {
+            "page_number": 1,
+            "evidence_text": "is study is synthetic.\n\n2. Experimental Setup\nDataset name: Example Set\nRandom seed: 27\nBatch"
+          }
+        },
+        {
+          "label": "Dataset source",
+          "available": false,
+          "reference": null
+        },
+        {
+          "label": "Dataset version",
+          "available": false,
+          "reference": null
+        },
+        {
+          "label": "Algorithm details",
+          "available": false,
+          "reference": null
+        },
+        {
+          "label": "Preprocessing",
+          "available": false,
+          "reference": null
+        },
+        {
+          "label": "Hyperparameters",
+          "available": true,
+          "reference": {
+            "page_number": 1,
+            "evidence_text": "taset name: Example Set\nRandom seed: 27\nBatch size: 8"
+          }
+        },
+        {
+          "label": "Train and test split",
+          "available": false,
+          "reference": null
+        },
+        {
+          "label": "Random seed",
+          "available": true,
+          "reference": {
+            "page_number": 1,
+            "evidence_text": "imental Setup\nDataset name: Example Set\nRandom seed: 27\nBatch size: 8"
+          }
+        },
+        {
+          "label": "Evaluation metrics",
+          "available": true,
+          "reference": {
+            "page_number": 2,
+            "evidence_text": "sults\nThe synthetic classifier achieved 94% accuracy on Example Set.\n\nTable 1. Results\n\nMeth"
+          }
+        },
+        {
+          "label": "Code or implementation",
+          "available": false,
+          "reference": null
+        },
+        {
+          "label": "Computational requirements",
+          "available": false,
+          "reference": null
+        }
+      ],
+      "classification": "Partially specified",
+      "available": 4,
+      "total": 11
+    },
+    "metadata": {
+      "doi": null,
+      "abstract": "Abstract\nThis synthetic document tests paper extraction with controlled evidence.",
+      "venue": "",
+      "year": null
+    }
+  }
+}

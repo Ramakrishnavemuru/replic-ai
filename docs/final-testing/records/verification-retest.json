@@ -1,0 +1,818 @@
+[
+  {
+    "case": "A-Iris-2",
+    "snapshot": "inconclusive",
+    "assessment": {
+      "grade": "insufficient_information",
+      "missing": [
+        "dataset",
+        "dataset_version",
+        "features",
+        "hardware",
+        "hyperparameters",
+        "preprocessing",
+        "protocol",
+        "samples",
+        "statistics",
+        "target_column",
+        "task"
+      ],
+      "different": [
+        "software_dependencies"
+      ],
+      "reported": {
+        "dataset": [
+          "iris",
+          "wine"
+        ],
+        "dataset_version": [],
+        "samples": [],
+        "algorithm": [
+          "kmeans"
+        ],
+        "task": [],
+        "target_column": [],
+        "features": [],
+        "split": [
+          "full"
+        ],
+        "protocol": [],
+        "random_seed": [
+          "42"
+        ],
+        "metric_definition": [
+          "silhouette"
+        ],
+        "hyperparameters": [
+          "init=k-means++,n_init=10,random_state=42,max_iter=300,tol=0.0001,algorithm=lloyd.fit",
+          "k=2",
+          "k=3"
+        ],
+        "preprocessing": [],
+        "hardware": [],
+        "software_dependencies": [
+          "runtime:python3.12.16,scikit-learn1.8.0,numpy2.3.5.onecputhreadrequested"
+        ],
+        "statistics": [],
+        "scaling": [
+          "none"
+        ]
+      },
+      "executed": {
+        "dataset": "Iris",
+        "dataset_version": "scikit-learn 1.5.2",
+        "samples": 150,
+        "algorithm": "kmeans",
+        "task": "clustering",
+        "target_column": "none",
+        "features": "sepal length (cm), sepal width (cm), petal length (cm), petal width (cm)",
+        "split": "full",
+        "protocol": "full",
+        "random_seed": 42,
+        "metric_definition": "silhouette",
+        "hyperparameters": "algorithm=lloyd, init=k-means++, max_iter=300, n_clusters=2, n_init=10, tol=0.0001",
+        "preprocessing": "balance=none, categorical=[], encoding=one_hot, missing_values=median, numeric=['sepal length (cm)', 'sepal width (cm)', 'petal length (cm)', 'petal width (cm)'], outliers=none, pca=None, remove_constants=False, scaling=none",
+        "hardware": "aarch64",
+        "software_dependencies": "numpy=2.2.6, pandas=2.3.3, scikit-learn=1.5.2, scipy=1.13.1",
+        "statistics": "single evaluation",
+        "scaling": "none"
+      },
+      "phase_two": {
+        "status": "insufficient_experimental_information",
+        "different": [],
+        "missing": [
+          "dataset",
+          "dataset_version",
+          "protocol",
+          "preprocessing",
+          "task",
+          "hyperparameters",
+          "statistics"
+        ],
+        "reasons": [
+          "Missing or ambiguous dataset",
+          "Missing or ambiguous dataset_version",
+          "Missing or ambiguous protocol",
+          "Missing or ambiguous preprocessing",
+          "Missing or ambiguous task",
+          "Missing or ambiguous hyperparameters",
+          "Missing or ambiguous statistics"
+        ]
+      }
+    }
+  },
+  {
+    "case": "A-Iris-3",
+    "snapshot": "inconclusive",
+    "assessment": {
+      "grade": "insufficient_information",
+      "missing": [
+        "dataset",
+        "dataset_version",
+        "features",
+        "hardware",
+        "hyperparameters",
+        "preprocessing",
+        "protocol",
+        "samples",
+        "statistics",
+        "target_column",
+        "task"
+      ],
+      "different": [
+        "software_dependencies"
+      ],
+      "reported": {
+        "dataset": [
+          "iris",
+          "wine"
+        ],
+        "dataset_version": [],
+        "samples": [],
+        "algorithm": [
+          "kmeans"
+        ],
+        "task": [],
+        "target_column": [],
+        "features": [],
+        "split": [
+          "full"
+        ],
+        "protocol": [],
+        "random_seed": [
+          "42"
+        ],
+        "metric_definition": [
+          "silhouette"
+        ],
+        "hyperparameters": [
+          "init=k-means++,n_init=10,random_state=42,max_iter=300,tol=0.0001,algorithm=lloyd.fit",
+          "k=2",
+          "k=3"
+        ],
+        "preprocessing": [],
+        "hardware": [],
+        "software_dependencies": [
+          "runtime:python3.12.16,scikit-learn1.8.0,numpy2.3.5.onecputhreadrequested"
+        ],
+        "statistics": [],
+        "scaling": [
+          "none"
+        ]
+      },
+      "executed": {
+        "dataset": "Iris",
+        "dataset_version": "scikit-learn 1.5.2",
+        "samples": 150,
+        "algorithm": "kmeans",
+        "task": "clustering",
+        "target_column": "none",
+        "features": "sepal length (cm), sepal width (cm), petal length (cm), petal width (cm)",
+        "split": "full",
+        "protocol": "full",
+        "random_seed": 42,
+        "metric_definition": "silhouette",
+        "hyperparameters": "algorithm=lloyd, init=k-means++, max_iter=300, n_clusters=3, n_init=10, tol=0.0001",
+        "preprocessing": "balance=none, categorical=[], encoding=one_hot, missing_values=median, numeric=['sepal length (cm)', 'sepal width (cm)', 'petal length (cm)', 'petal width (cm)'], outliers=none, pca=None, remove_constants=False, scaling=none",
+        "hardware": "aarch64",
+        "software_dependencies": "numpy=2.2.6, pandas=2.3.3, scikit-learn=1.5.2, scipy=1.13.1",
+        "statistics": "single evaluation",
+        "scaling": "none"
+      },
+      "phase_two": {
+        "status": "insufficient_experimental_information",
+        "different": [],
+        "missing": [
+          "dataset",
+          "dataset_version",
+          "protocol",
+          "preprocessing",
+          "task",
+          "hyperparameters",
+          "statistics"
+        ],
+        "reasons": [
+          "Missing or ambiguous dataset",
+          "Missing or ambiguous dataset_version",
+          "Missing or ambiguous protocol",
+          "Missing or ambiguous preprocessing",
+          "Missing or ambiguous task",
+          "Missing or ambiguous hyperparameters",
+          "Missing or ambiguous statistics"
+        ]
+      }
+    }
+  },
+  {
+    "case": "A-Wine-2",
+    "snapshot": "inconclusive",
+    "assessment": {
+      "grade": "insufficient_information",
+      "missing": [
+        "dataset",
+        "dataset_version",
+        "features",
+        "hardware",
+        "hyperparameters",
+        "preprocessing",
+        "protocol",
+        "samples",
+        "statistics",
+        "target_column",
+        "task"
+      ],
+      "different": [
+        "software_dependencies"
+      ],
+      "reported": {
+        "dataset": [
+          "iris",
+          "wine"
+        ],
+        "dataset_version": [],
+        "samples": [],
+        "algorithm": [
+          "kmeans"
+        ],
+        "task": [],
+        "target_column": [],
+        "features": [],
+        "split": [
+          "full"
+        ],
+        "protocol": [],
+        "random_seed": [
+          "42"
+        ],
+        "metric_definition": [
+          "silhouette"
+        ],
+        "hyperparameters": [
+          "init=k-means++,n_init=10,random_state=42,max_iter=300,tol=0.0001,algorithm=lloyd.fit",
+          "k=2",
+          "k=3"
+        ],
+        "preprocessing": [],
+        "hardware": [],
+        "software_dependencies": [
+          "runtime:python3.12.16,scikit-learn1.8.0,numpy2.3.5.onecputhreadrequested"
+        ],
+        "statistics": [],
+        "scaling": [
+          "none"
+        ]
+      },
+      "executed": {
+        "dataset": "Wine",
+        "dataset_version": "scikit-learn 1.5.2",
+        "samples": 178,
+        "algorithm": "kmeans",
+        "task": "clustering",
+        "target_column": "none",
+        "features": "alcohol, malic_acid, ash, alcalinity_of_ash, magnesium, total_phenols, flavanoids, nonflavanoid_phenols, proanthocyanins, color_intensity, hue, od280/od315_of_diluted_wines, proline",
+        "split": "full",
+        "protocol": "full",
+        "random_seed": 42,
+        "metric_definition": "silhouette",
+        "hyperparameters": "algorithm=lloyd, init=k-means++, max_iter=300, n_clusters=2, n_init=10, tol=0.0001",
+        "preprocessing": "balance=none, categorical=[], encoding=one_hot, missing_values=median, numeric=['alcohol', 'malic_acid', 'ash', 'alcalinity_of_ash', 'magnesium', 'total_phenols', 'flavanoids', 'nonflavanoid_phenols', 'proanthocyanins', 'color_intensity', 'hue', 'od280/od315_of_diluted_wines', 'proline'], outliers=none, pca=None, remove_constants=False, scaling=none",
+        "hardware": "aarch64",
+        "software_dependencies": "numpy=2.2.6, pandas=2.3.3, scikit-learn=1.5.2, scipy=1.13.1",
+        "statistics": "single evaluation",
+        "scaling": "none"
+      },
+      "phase_two": {
+        "status": "insufficient_experimental_information",
+        "different": [],
+        "missing": [
+          "dataset",
+          "dataset_version",
+          "protocol",
+          "preprocessing",
+          "task",
+          "hyperparameters",
+          "statistics"
+        ],
+        "reasons": [
+          "Missing or ambiguous dataset",
+          "Missing or ambiguous dataset_version",
+          "Missing or ambiguous protocol",
+          "Missing or ambiguous preprocessing",
+          "Missing or ambiguous task",
+          "Missing or ambiguous hyperparameters",
+          "Missing or ambiguous statistics"
+        ]
+      }
+    }
+  },
+  {
+    "case": "A-Wine-3",
+    "snapshot": "inconclusive",
+    "assessment": {
+      "grade": "insufficient_information",
+      "missing": [
+        "dataset",
+        "dataset_version",
+        "features",
+        "hardware",
+        "hyperparameters",
+        "preprocessing",
+        "protocol",
+        "samples",
+        "statistics",
+        "target_column",
+        "task"
+      ],
+      "different": [
+        "software_dependencies"
+      ],
+      "reported": {
+        "dataset": [
+          "iris",
+          "wine"
+        ],
+        "dataset_version": [],
+        "samples": [],
+        "algorithm": [
+          "kmeans"
+        ],
+        "task": [],
+        "target_column": [],
+        "features": [],
+        "split": [
+          "full"
+        ],
+        "protocol": [],
+        "random_seed": [
+          "42"
+        ],
+        "metric_definition": [
+          "silhouette"
+        ],
+        "hyperparameters": [
+          "init=k-means++,n_init=10,random_state=42,max_iter=300,tol=0.0001,algorithm=lloyd.fit",
+          "k=2",
+          "k=3"
+        ],
+        "preprocessing": [],
+        "hardware": [],
+        "software_dependencies": [
+          "runtime:python3.12.16,scikit-learn1.8.0,numpy2.3.5.onecputhreadrequested"
+        ],
+        "statistics": [],
+        "scaling": [
+          "none"
+        ]
+      },
+      "executed": {
+        "dataset": "Wine",
+        "dataset_version": "scikit-learn 1.5.2",
+        "samples": 178,
+        "algorithm": "kmeans",
+        "task": "clustering",
+        "target_column": "none",
+        "features": "alcohol, malic_acid, ash, alcalinity_of_ash, magnesium, total_phenols, flavanoids, nonflavanoid_phenols, proanthocyanins, color_intensity, hue, od280/od315_of_diluted_wines, proline",
+        "split": "full",
+        "protocol": "full",
+        "random_seed": 42,
+        "metric_definition": "silhouette",
+        "hyperparameters": "algorithm=lloyd, init=k-means++, max_iter=300, n_clusters=3, n_init=10, tol=0.0001",
+        "preprocessing": "balance=none, categorical=[], encoding=one_hot, missing_values=median, numeric=['alcohol', 'malic_acid', 'ash', 'alcalinity_of_ash', 'magnesium', 'total_phenols', 'flavanoids', 'nonflavanoid_phenols', 'proanthocyanins', 'color_intensity', 'hue', 'od280/od315_of_diluted_wines', 'proline'], outliers=none, pca=None, remove_constants=False, scaling=none",
+        "hardware": "aarch64",
+        "software_dependencies": "numpy=2.2.6, pandas=2.3.3, scikit-learn=1.5.2, scipy=1.13.1",
+        "statistics": "single evaluation",
+        "scaling": "none"
+      },
+      "phase_two": {
+        "status": "insufficient_experimental_information",
+        "different": [],
+        "missing": [
+          "dataset",
+          "dataset_version",
+          "protocol",
+          "preprocessing",
+          "task",
+          "hyperparameters",
+          "statistics"
+        ],
+        "reasons": [
+          "Missing or ambiguous dataset",
+          "Missing or ambiguous dataset_version",
+          "Missing or ambiguous protocol",
+          "Missing or ambiguous preprocessing",
+          "Missing or ambiguous task",
+          "Missing or ambiguous hyperparameters",
+          "Missing or ambiguous statistics"
+        ]
+      }
+    }
+  },
+  {
+    "case": "B-Iris-2",
+    "snapshot": "inconclusive",
+    "assessment": {
+      "grade": "insufficient_information",
+      "missing": [
+        "dataset",
+        "dataset_version",
+        "features",
+        "hardware",
+        "hyperparameters",
+        "preprocessing",
+        "protocol",
+        "samples",
+        "statistics",
+        "target_column",
+        "task"
+      ],
+      "different": [
+        "software_dependencies"
+      ],
+      "reported": {
+        "dataset": [
+          "iris",
+          "wine"
+        ],
+        "dataset_version": [],
+        "samples": [],
+        "algorithm": [
+          "kmeans"
+        ],
+        "task": [],
+        "target_column": [],
+        "features": [],
+        "split": [
+          "full"
+        ],
+        "protocol": [],
+        "random_seed": [
+          "42"
+        ],
+        "metric_definition": [
+          "silhouette"
+        ],
+        "hyperparameters": [
+          "init=k-means++,n_init=10,random_state=42,max_iter=300,tol=0.0001,algorithm=lloyd.fit",
+          "k=2",
+          "k=3"
+        ],
+        "preprocessing": [],
+        "hardware": [],
+        "software_dependencies": [
+          "runtime:python3.12.16,scikit-learn1.8.0,numpy2.3.5.onecputhreadrequested"
+        ],
+        "statistics": [],
+        "scaling": [
+          "standard"
+        ]
+      },
+      "executed": {
+        "dataset": "Iris",
+        "dataset_version": "scikit-learn 1.5.2",
+        "samples": 150,
+        "algorithm": "kmeans",
+        "task": "clustering",
+        "target_column": "none",
+        "features": "sepal length (cm), sepal width (cm), petal length (cm), petal width (cm)",
+        "split": "full",
+        "protocol": "full",
+        "random_seed": 42,
+        "metric_definition": "silhouette",
+        "hyperparameters": "algorithm=lloyd, init=k-means++, max_iter=300, n_clusters=2, n_init=10, tol=0.0001",
+        "preprocessing": "balance=none, categorical=[], encoding=one_hot, missing_values=median, numeric=['sepal length (cm)', 'sepal width (cm)', 'petal length (cm)', 'petal width (cm)'], outliers=none, pca=None, remove_constants=False, scaling=standard",
+        "hardware": "aarch64",
+        "software_dependencies": "numpy=2.2.6, pandas=2.3.3, scikit-learn=1.5.2, scipy=1.13.1",
+        "statistics": "single evaluation",
+        "scaling": "standard"
+      },
+      "phase_two": {
+        "status": "insufficient_experimental_information",
+        "different": [],
+        "missing": [
+          "dataset",
+          "dataset_version",
+          "protocol",
+          "preprocessing",
+          "task",
+          "hyperparameters",
+          "statistics"
+        ],
+        "reasons": [
+          "Missing or ambiguous dataset",
+          "Missing or ambiguous dataset_version",
+          "Missing or ambiguous protocol",
+          "Missing or ambiguous preprocessing",
+          "Missing or ambiguous task",
+          "Missing or ambiguous hyperparameters",
+          "Missing or ambiguous statistics"
+        ]
+      }
+    }
+  },
+  {
+    "case": "B-Iris-3",
+    "snapshot": "inconclusive",
+    "assessment": {
+      "grade": "insufficient_information",
+      "missing": [
+        "dataset",
+        "dataset_version",
+        "features",
+        "hardware",
+        "hyperparameters",
+        "preprocessing",
+        "protocol",
+        "samples",
+        "statistics",
+        "target_column",
+        "task"
+      ],
+      "different": [
+        "software_dependencies"
+      ],
+      "reported": {
+        "dataset": [
+          "iris",
+          "wine"
+        ],
+        "dataset_version": [],
+        "samples": [],
+        "algorithm": [
+          "kmeans"
+        ],
+        "task": [],
+        "target_column": [],
+        "features": [],
+        "split": [
+          "full"
+        ],
+        "protocol": [],
+        "random_seed": [
+          "42"
+        ],
+        "metric_definition": [
+          "silhouette"
+        ],
+        "hyperparameters": [
+          "init=k-means++,n_init=10,random_state=42,max_iter=300,tol=0.0001,algorithm=lloyd.fit",
+          "k=2",
+          "k=3"
+        ],
+        "preprocessing": [],
+        "hardware": [],
+        "software_dependencies": [
+          "runtime:python3.12.16,scikit-learn1.8.0,numpy2.3.5.onecputhreadrequested"
+        ],
+        "statistics": [],
+        "scaling": [
+          "standard"
+        ]
+      },
+      "executed": {
+        "dataset": "Iris",
+        "dataset_version": "scikit-learn 1.5.2",
+        "samples": 150,
+        "algorithm": "kmeans",
+        "task": "clustering",
+        "target_column": "none",
+        "features": "sepal length (cm), sepal width (cm), petal length (cm), petal width (cm)",
+        "split": "full",
+        "protocol": "full",
+        "random_seed": 42,
+        "metric_definition": "silhouette",
+        "hyperparameters": "algorithm=lloyd, init=k-means++, max_iter=300, n_clusters=3, n_init=10, tol=0.0001",
+        "preprocessing": "balance=none, categorical=[], encoding=one_hot, missing_values=median, numeric=['sepal length (cm)', 'sepal width (cm)', 'petal length (cm)', 'petal width (cm)'], outliers=none, pca=None, remove_constants=False, scaling=standard",
+        "hardware": "aarch64",
+        "software_dependencies": "numpy=2.2.6, pandas=2.3.3, scikit-learn=1.5.2, scipy=1.13.1",
+        "statistics": "single evaluation",
+        "scaling": "standard"
+      },
+      "phase_two": {
+        "status": "insufficient_experimental_information",
+        "different": [],
+        "missing": [
+          "dataset",
+          "dataset_version",
+          "protocol",
+          "preprocessing",
+          "task",
+          "hyperparameters",
+          "statistics"
+        ],
+        "reasons": [
+          "Missing or ambiguous dataset",
+          "Missing or ambiguous dataset_version",
+          "Missing or ambiguous protocol",
+          "Missing or ambiguous preprocessing",
+          "Missing or ambiguous task",
+          "Missing or ambiguous hyperparameters",
+          "Missing or ambiguous statistics"
+        ]
+      }
+    }
+  },
+  {
+    "case": "B-Wine-2",
+    "snapshot": "inconclusive",
+    "assessment": {
+      "grade": "insufficient_information",
+      "missing": [
+        "dataset",
+        "dataset_version",
+        "features",
+        "hardware",
+        "hyperparameters",
+        "preprocessing",
+        "protocol",
+        "samples",
+        "statistics",
+        "target_column",
+        "task"
+      ],
+      "different": [
+        "software_dependencies"
+      ],
+      "reported": {
+        "dataset": [
+          "iris",
+          "wine"
+        ],
+        "dataset_version": [],
+        "samples": [],
+        "algorithm": [
+          "kmeans"
+        ],
+        "task": [],
+        "target_column": [],
+        "features": [],
+        "split": [
+          "full"
+        ],
+        "protocol": [],
+        "random_seed": [
+          "42"
+        ],
+        "metric_definition": [
+          "silhouette"
+        ],
+        "hyperparameters": [
+          "init=k-means++,n_init=10,random_state=42,max_iter=300,tol=0.0001,algorithm=lloyd.fit",
+          "k=2",
+          "k=3"
+        ],
+        "preprocessing": [],
+        "hardware": [],
+        "software_dependencies": [
+          "runtime:python3.12.16,scikit-learn1.8.0,numpy2.3.5.onecputhreadrequested"
+        ],
+        "statistics": [],
+        "scaling": [
+          "standard"
+        ]
+      },
+      "executed": {
+        "dataset": "Wine",
+        "dataset_version": "scikit-learn 1.5.2",
+        "samples": 178,
+        "algorithm": "kmeans",
+        "task": "clustering",
+        "target_column": "none",
+        "features": "alcohol, malic_acid, ash, alcalinity_of_ash, magnesium, total_phenols, flavanoids, nonflavanoid_phenols, proanthocyanins, color_intensity, hue, od280/od315_of_diluted_wines, proline",
+        "split": "full",
+        "protocol": "full",
+        "random_seed": 42,
+        "metric_definition": "silhouette",
+        "hyperparameters": "algorithm=lloyd, init=k-means++, max_iter=300, n_clusters=2, n_init=10, tol=0.0001",
+        "preprocessing": "balance=none, categorical=[], encoding=one_hot, missing_values=median, numeric=['alcohol', 'malic_acid', 'ash', 'alcalinity_of_ash', 'magnesium', 'total_phenols', 'flavanoids', 'nonflavanoid_phenols', 'proanthocyanins', 'color_intensity', 'hue', 'od280/od315_of_diluted_wines', 'proline'], outliers=none, pca=None, remove_constants=False, scaling=standard",
+        "hardware": "aarch64",
+        "software_dependencies": "numpy=2.2.6, pandas=2.3.3, scikit-learn=1.5.2, scipy=1.13.1",
+        "statistics": "single evaluation",
+        "scaling": "standard"
+      },
+      "phase_two": {
+        "status": "insufficient_experimental_information",
+        "different": [],
+        "missing": [
+          "dataset",
+          "dataset_version",
+          "protocol",
+          "preprocessing",
+          "task",
+          "hyperparameters",
+          "statistics"
+        ],
+        "reasons": [
+          "Missing or ambiguous dataset",
+          "Missing or ambiguous dataset_version",
+          "Missing or ambiguous protocol",
+          "Missing or ambiguous preprocessing",
+          "Missing or ambiguous task",
+          "Missing or ambiguous hyperparameters",
+          "Missing or ambiguous statistics"
+        ]
+      }
+    }
+  },
+  {
+    "case": "B-Wine-3",
+    "snapshot": "inconclusive",
+    "assessment": {
+      "grade": "insufficient_information",
+      "missing": [
+        "dataset",
+        "dataset_version",
+        "features",
+        "hardware",
+        "hyperparameters",
+        "preprocessing",
+        "protocol",
+        "samples",
+        "statistics",
+        "target_column",
+        "task"
+      ],
+      "different": [
+        "software_dependencies"
+      ],
+      "reported": {
+        "dataset": [
+          "iris",
+          "wine"
+        ],
+        "dataset_version": [],
+        "samples": [],
+        "algorithm": [
+          "kmeans"
+        ],
+        "task": [],
+        "target_column": [],
+        "features": [],
+        "split": [
+          "full"
+        ],
+        "protocol": [],
+        "random_seed": [
+          "42"
+        ],
+        "metric_definition": [
+          "silhouette"
+        ],
+        "hyperparameters": [
+          "init=k-means++,n_init=10,random_state=42,max_iter=300,tol=0.0001,algorithm=lloyd.fit",
+          "k=2",
+          "k=3"
+        ],
+        "preprocessing": [],
+        "hardware": [],
+        "software_dependencies": [
+          "runtime:python3.12.16,scikit-learn1.8.0,numpy2.3.5.onecputhreadrequested"
+        ],
+        "statistics": [],
+        "scaling": [
+          "standard"
+        ]
+      },
+      "executed": {
+        "dataset": "Wine",
+        "dataset_version": "scikit-learn 1.5.2",
+        "samples": 178,
+        "algorithm": "kmeans",
+        "task": "clustering",
+        "target_column": "none",
+        "features": "alcohol, malic_acid, ash, alcalinity_of_ash, magnesium, total_phenols, flavanoids, nonflavanoid_phenols, proanthocyanins, color_intensity, hue, od280/od315_of_diluted_wines, proline",
+        "split": "full",
+        "protocol": "full",
+        "random_seed": 42,
+        "metric_definition": "silhouette",
+        "hyperparameters": "algorithm=lloyd, init=k-means++, max_iter=300, n_clusters=3, n_init=10, tol=0.0001",
+        "preprocessing": "balance=none, categorical=[], encoding=one_hot, missing_values=median, numeric=['alcohol', 'malic_acid', 'ash', 'alcalinity_of_ash', 'magnesium', 'total_phenols', 'flavanoids', 'nonflavanoid_phenols', 'proanthocyanins', 'color_intensity', 'hue', 'od280/od315_of_diluted_wines', 'proline'], outliers=none, pca=None, remove_constants=False, scaling=standard",
+        "hardware": "aarch64",
+        "software_dependencies": "numpy=2.2.6, pandas=2.3.3, scikit-learn=1.5.2, scipy=1.13.1",
+        "statistics": "single evaluation",
+        "scaling": "standard"
+      },
+      "phase_two": {
+        "status": "insufficient_experimental_information",
+        "different": [],
+        "missing": [
+          "dataset",
+          "dataset_version",
+          "protocol",
+          "preprocessing",
+          "task",
+          "hyperparameters",
+          "statistics"
+        ],
+        "reasons": [
+          "Missing or ambiguous dataset",
+          "Missing or ambiguous dataset_version",
+          "Missing or ambiguous protocol",
+          "Missing or ambiguous preprocessing",
+          "Missing or ambiguous task",
+          "Missing or ambiguous hyperparameters",
+          "Missing or ambiguous statistics"
+        ]
+      }
+    }
+  }
+]

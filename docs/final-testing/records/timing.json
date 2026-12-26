@@ -1,0 +1,92 @@
+{
+  "baseline": [
+    {
+      "paper": 1,
+      "ingest_ms": 11730,
+      "claim_to_completion_ms": 11371.747,
+      "index_ms": 166,
+      "encoded": 7,
+      "embedding_ms": 97
+    },
+    {
+      "paper": 2,
+      "ingest_ms": 9336,
+      "claim_to_completion_ms": 8775.006,
+      "index_ms": 6357,
+      "encoded": 6,
+      "embedding_ms": 4497
+    }
+  ],
+  "observed": [
+    {
+      "paper": 1,
+      "ingest_ms": 699,
+      "claim_to_completion_ms": 31.064,
+      "index_ms": 383,
+      "encoded": 25,
+      "embedding_ms": 298
+    },
+    {
+      "paper": 2,
+      "ingest_ms": 567,
+      "claim_to_completion_ms": 9.979,
+      "index_ms": 4884,
+      "encoded": 25,
+      "embedding_ms": 4526
+    }
+  ],
+  "startup_s": [
+    6,
+    4,
+    4
+  ],
+  "rag": {
+    "ragBefore": {
+      "median_ms": 3417.0,
+      "min_ms": 104,
+      "max_ms": 10426,
+      "status": {
+        "sufficient": 8,
+        "insufficient": 4
+      }
+    },
+    "ragAfter": {
+      "median_ms": 99.5,
+      "min_ms": 65,
+      "max_ms": 2219,
+      "status": {
+        "sufficient": 3,
+        "partial": 7,
+        "insufficient": 2
+      }
+    }
+  },
+  "controls": {
+    "after-study": 15.592819624987897,
+    "after-repair": 15.663209874997847,
+    "after-study-next": 6.469113625003956,
+    "after-repair-next": 6.5251134160062065
+  },
+  "runs": {
+    "study": {
+      "total_seconds": 7.561361,
+      "max_peak_kib": 157500
+    },
+    "study-next": {
+      "total_seconds": 1.730952,
+      "max_peak_kib": 157324
+    },
+    "repair": {
+      "total_seconds": 1.427774,
+      "max_peak_kib": 0
+    },
+    "repair-next": {
+      "total_seconds": 1.443542,
+      "max_peak_kib": 157016
+    },
+    "review": {
+      "total_seconds": 15.45751,
+      "max_peak_kib": 157756
+    }
+  }
+}

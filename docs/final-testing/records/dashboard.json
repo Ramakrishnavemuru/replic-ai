@@ -1,0 +1,144 @@
+{
+  "stats": {
+    "indexed": 2,
+    "vectors": 2,
+    "graph": 2,
+    "datasets": 3,
+    "analyzed": 3,
+    "runs": 14,
+    "running": 0,
+    "queued": 0,
+    "completed": 14,
+    "failed": 0,
+    "studies": 1,
+    "hypotheses": 3,
+    "gaps": 25,
+    "active": 1,
+    "approvals": 1,
+    "processing_ms": 633.0,
+    "reproduced": 0,
+    "partially_reproduced": 0,
+    "inconclusive": 8,
+    "contradicted": 0,
+    "workflows": {
+      "awaiting_approval": 1,
+      "cancelled": 1,
+      "completed": 5,
+      "needs_review": 1
+    },
+    "optimization": {
+      "completed": 1
+    },
+    "ingestion": {
+      "completed": 2
+    },
+    "execution_seconds": 1.7678445,
+    "duration_sample": 14
+  },
+  "services": {
+    "api": "online",
+    "database": "connected",
+    "ocr": "available",
+    "scheduler": "disabled",
+    "processing": "running",
+    "sandbox": "no recent worker signal",
+    "last_worker": "2026-12-22T09:23:02.642884+00:00",
+    "llm": "disabled"
+  },
+  "events": [
+    {
+      "at": "2026-12-22T09:24:16.604427+00:00",
+      "agent": "supervisor",
+      "summary": "Report available",
+      "status": "completed",
+      "workspace_id": 1
+    },
+    {
+      "at": "2026-12-22T09:24:16.604426+00:00",
+      "agent": "supervisor",
+      "summary": "Step 5 committed",
+      "status": "completed",
+      "workspace_id": 1
+    },
+    {
+      "at": "2026-12-22T09:24:16.604276+00:00",
+      "agent": "supervisor",
+      "summary": "report → Read the report",
+      "status": "completed",
+      "workspace_id": 1
+    },
+    {
+      "at": "2026-12-22T09:24:16.595848+00:00",
+      "agent": "supervisor",
+      "summary": "report",
+      "status": "running",
+      "workspace_id": 1
+    },
+    {
+      "at": "2026-12-22T09:24:16.340953+00:00",
+      "agent": "supervisor",
+      "summary": "Step 4 committed",
+      "status": "running",
+      "workspace_id": 1
+    },
+    {
+      "at": "2026-12-22T09:24:16.340822+00:00",
+      "agent": "hypothesis",
+      "summary": "hypothesis → report",
+      "status": "running",
+      "workspace_id": 1
+    }
+  ],
+  "runs": [
+    {
+      "id": "526109f1-1245-4ad7-8e90-9d54613349f2",
+      "status": "completed",
+      "title": "Research · final evaluation",
+      "workspace_id": 1,
+      "at": "2026-12-22T09:23:00.918147+00:00",
+      "metrics": {
+        "silhouette": 0.2693448175890718
+      }
+    },
+    {
+      "id": "81633690-eff5-44db-b0bf-09281ea8d400",
+      "status": "completed",
+      "title": "Research · candidate 3",
+      "workspace_id": 1,
+      "at": "2026-12-22T09:20:36.476260+00:00",
+      "metrics": {
+        "silhouette": 0.18188000444529162
+      }
+    },
+    {
+      "id": "2be80059-d8e9-47cf-9c5b-0ca432af00b0",
+      "status": "completed",
+      "title": "Research · candidate 1",
+      "workspace_id": 1,
+      "at": "2026-12-22T09:20:34.291762+00:00",
+      "metrics": {
+        "silhouette": 0.22011437293207375
+      }
+    },
+    {
+      "id": "08a54879-a955-447f-ae6f-8beda5d0d939",
+      "status": "completed",
+      "title": "Research · candidate 4",
+      "workspace_id": 1,
+      "at": "2026-12-22T09:20:31.592580+00:00",
+      "metrics": {
+        "silhouette": 0.24401634598915029
+      }
+    },
+    {
+      "id": "12616a7e-ca5a-48ec-8d05-c65aa96e35bb",
+      "status": "completed",
+      "title": "Research · candidate 2",
+      "workspace_id": 1,
+      "at": "2026-12-22T09:20:28.807458+00:00",
+      "metrics": {
+        "silhouette": 0.19686050445506897
+      }
+    }
+  ]
+}

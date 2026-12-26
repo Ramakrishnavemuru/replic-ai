@@ -1,0 +1,33 @@
+report,workspace,record,generated,version,section,item,value
+Paper comparison,Reproduction tests,0acbc5f2-fd17-45f8-b7ee-f6bf16a6dbee,2026-12-21T11:30:53.696441+00:00,1,Reported,Synthetic Research Study / title,Synthetic Research Study
+Paper comparison,Reproduction tests,0acbc5f2-fd17-45f8-b7ee-f6bf16a6dbee,2026-12-21T11:30:53.696441+00:00,1,Reported,Related study / title,Related study
+Paper comparison,Reproduction tests,0acbc5f2-fd17-45f8-b7ee-f6bf16a6dbee,2026-12-21T11:30:53.696441+00:00,1,Reported,Synthetic Research Study / authors,Test Author
+Paper comparison,Reproduction tests,0acbc5f2-fd17-45f8-b7ee-f6bf16a6dbee,2026-12-21T11:30:53.696441+00:00,1,Reported,Related study / authors,Test Author
+Paper comparison,Reproduction tests,0acbc5f2-fd17-45f8-b7ee-f6bf16a6dbee,2026-12-21T11:30:53.696441+00:00,1,Reported,Synthetic Research Study / algorithm,'=Example · Synthetic classifier
+Paper comparison,Reproduction tests,0acbc5f2-fd17-45f8-b7ee-f6bf16a6dbee,2026-12-21T11:30:53.696441+00:00,1,Reported,Related study / algorithm,'=Example
+Paper comparison,Reproduction tests,0acbc5f2-fd17-45f8-b7ee-f6bf16a6dbee,2026-12-21T11:30:53.696441+00:00,1,Reported,Synthetic Research Study / dataset,Example Set
+Paper comparison,Reproduction tests,0acbc5f2-fd17-45f8-b7ee-f6bf16a6dbee,2026-12-21T11:30:53.696441+00:00,1,Reported,Related study / dataset,Example Set
+Paper comparison,Reproduction tests,0acbc5f2-fd17-45f8-b7ee-f6bf16a6dbee,2026-12-21T11:30:53.696441+00:00,1,Reported,Synthetic Research Study / batch_size,8
+Paper comparison,Reproduction tests,0acbc5f2-fd17-45f8-b7ee-f6bf16a6dbee,2026-12-21T11:30:53.696441+00:00,1,Reported,Related study / batch_size,8
+Paper comparison,Reproduction tests,0acbc5f2-fd17-45f8-b7ee-f6bf16a6dbee,2026-12-21T11:30:53.696441+00:00,1,Reported,Synthetic Research Study / random_seed,27
+Paper comparison,Reproduction tests,0acbc5f2-fd17-45f8-b7ee-f6bf16a6dbee,2026-12-21T11:30:53.696441+00:00,1,Reported,Related study / random_seed,27
+Paper comparison,Reproduction tests,0acbc5f2-fd17-45f8-b7ee-f6bf16a6dbee,2026-12-21T11:30:53.696441+00:00,1,Reported,Synthetic Research Study / metric,accuracy
+Paper comparison,Reproduction tests,0acbc5f2-fd17-45f8-b7ee-f6bf16a6dbee,2026-12-21T11:30:53.696441+00:00,1,Reported,Related study / metric,accuracy
+Paper comparison,Reproduction tests,0acbc5f2-fd17-45f8-b7ee-f6bf16a6dbee,2026-12-21T11:30:53.696441+00:00,1,Reported,Synthetic Research Study / measurement,94% accuracy
+Paper comparison,Reproduction tests,0acbc5f2-fd17-45f8-b7ee-f6bf16a6dbee,2026-12-21T11:30:53.696441+00:00,1,Reported,Related study / measurement,87% accuracy
+Paper comparison,Reproduction tests,0acbc5f2-fd17-45f8-b7ee-f6bf16a6dbee,2026-12-21T11:30:53.696441+00:00,1,Reported,Synthetic Research Study / limitation,Not reported
+Paper comparison,Reproduction tests,0acbc5f2-fd17-45f8-b7ee-f6bf16a6dbee,2026-12-21T11:30:53.696441+00:00,1,Reported,Related study / limitation,Limitations Only one evaluation dataset was used
+Paper comparison,Reproduction tests,0acbc5f2-fd17-45f8-b7ee-f6bf16a6dbee,2026-12-21T11:30:53.696441+00:00,1,Coverage,Absent across papers,"year, objective, research problem, contribution, domain, architecture, model, baseline, methodology, feature extraction, preprocessing, feature selection, training, validation, task, dataset version, dataset source, samples, features, class distribution, split, augmentation, missing data, learning rate, epochs, optimizer, loss, hyperparameters, cross validation, framework, hardware, implementation, protocol, metric definition, statistics, result, dataset limitation, methodology limitation, computational constraint, evaluation weakness, generalizability, future work"
+Paper comparison,Reproduction tests,0acbc5f2-fd17-45f8-b7ee-f6bf16a6dbee,2026-12-21T11:30:53.696441+00:00,1,Compatibility,insufficient_experimental_information,Missing or ambiguous dataset_version · Missing or ambiguous split · Missing or ambiguous protocol · Missing or ambiguous metric_definition · Missing or ambiguous preprocessing · Missing or ambiguous task · Missing or ambiguous hyperparameters · Missing or ambiguous statistics · No unique algorithm for this measurement.
+Paper comparison,Reproduction tests,0acbc5f2-fd17-45f8-b7ee-f6bf16a6dbee,2026-12-21T11:30:53.696441+00:00,1,Potential conflict,insufficient_evidence_for_comparison,94% accuracy · 87% accuracy
+Paper comparison,Reproduction tests,0acbc5f2-fd17-45f8-b7ee-f6bf16a6dbee,2026-12-21T11:30:53.696441+00:00,1,Citation,Synthetic Research Study · p. 1,Synthetic Research Study
+Paper comparison,Reproduction tests,0acbc5f2-fd17-45f8-b7ee-f6bf16a6dbee,2026-12-21T11:30:53.696441+00:00,1,Citation,Synthetic Research Study · p. 1,2. Experimental Setup Dataset name: Example Set Random seed: 27 Batch size: 8
+Paper comparison,Reproduction tests,0acbc5f2-fd17-45f8-b7ee-f6bf16a6dbee,2026-12-21T11:30:53.696441+00:00,1,Citation,Synthetic Research Study · p. 2,III. Results The synthetic classifier achieved 94% accuracy on Example Set. Table 1. Results
+Paper comparison,Reproduction tests,0acbc5f2-fd17-45f8-b7ee-f6bf16a6dbee,2026-12-21T11:30:53.696441+00:00,1,Citation,Synthetic Research Study · p. 2,Table 1. Results Method = =Example | Accuracy = 94%
+Paper comparison,Reproduction tests,0acbc5f2-fd17-45f8-b7ee-f6bf16a6dbee,2026-12-21T11:30:53.696441+00:00,1,Citation,Synthetic Research Study · p. 2,The synthetic classifier achieved 94% accuracy on Example Set.
+Paper comparison,Reproduction tests,0acbc5f2-fd17-45f8-b7ee-f6bf16a6dbee,2026-12-21T11:30:53.696441+00:00,1,Citation,Related study · p. 1,Related study
+Paper comparison,Reproduction tests,0acbc5f2-fd17-45f8-b7ee-f6bf16a6dbee,2026-12-21T11:30:53.696441+00:00,1,Citation,Related study · p. 1,2. Experimental Setup Dataset name: Example Set Random seed: 27 Batch size: 8
+Paper comparison,Reproduction tests,0acbc5f2-fd17-45f8-b7ee-f6bf16a6dbee,2026-12-21T11:30:53.696441+00:00,1,Citation,Related study · p. 1,Limitations Only one evaluation dataset was used.
+Paper comparison,Reproduction tests,0acbc5f2-fd17-45f8-b7ee-f6bf16a6dbee,2026-12-21T11:30:53.696441+00:00,1,Citation,Related study · p. 2,III. Results The synthetic classifier achieved 87% accuracy on Example Set. Table 1. Results
+Paper comparison,Reproduction tests,0acbc5f2-fd17-45f8-b7ee-f6bf16a6dbee,2026-12-21T11:30:53.696441+00:00,1,Citation,Related study · p. 2,Table 1. Results Method = =Example | Accuracy = 87%
+Paper comparison,Reproduction tests,0acbc5f2-fd17-45f8-b7ee-f6bf16a6dbee,2026-12-21T11:30:53.696441+00:00,1,Interpretation,Limits,This is a saved comparison. Confirm source versions and comparable protocols before interpreting differences.

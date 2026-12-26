@@ -1,0 +1,596 @@
+{
+  "proposal": {
+    "title": "Effect of scaling on silhouette",
+    "research_question": "Does scaling change the ranking of cluster counts by within-space silhouette for kmeans on Iris?",
+    "research_gap_ids": [],
+    "supporting_paper_ids": [
+      1,
+      2
+    ],
+    "supporting_experiment_ids": [
+      "57803967-3e6f-4ed9-90cb-33cb3f82e4a0"
+    ],
+    "background": {
+      "gap": "Reported limitation · Limitations and research gap Unscaled Euclidean distances are sensitive to feature units",
+      "conflicts": [
+        {
+          "category": "methodological_difference",
+          "issue": "Reported measurements require reconciliation",
+          "claims": [
+            "Iris at k=2 achieves silhouette 0.681046",
+            "Iris at k=2 achieves silhouette 0.581750"
+          ],
+          "paper_ids": [
+            1,
+            2
+          ],
+          "settings": [
+            {
+              "dataset": [
+                "iris",
+                "wine"
+              ],
+              "dataset_version": null,
+              "split": [
+                "use all rows and all feature columns; do not shuffle, split, deduplicate, impute or remove outliers"
+              ],
+              "protocol": null,
+              "metric_definition": [
+                "silhouette_score(x, predicted_labels, metric=euclidean)"
+              ],
+              "preprocessing": [
+                "do not apply scaling, normalization or any other transformation"
+              ],
+              "task": null,
+              "hyperparameters": [
+                "init=k-means++, n_init=10, random_state=42, max_iter=300, tol=0.0001, algorithm=lloyd. fit",
+                "k=2",
+                "k=3"
+              ],
+              "statistics": null
+            },
+            {
+              "dataset": [
+                "iris",
+                "wine"
+              ],
+              "dataset_version": null,
+              "split": [
+                "use all rows and all feature columns; do not shuffle, split, deduplicate, impute or remove outliers"
+              ],
+              "protocol": null,
+              "metric_definition": [
+                "silhouette_score(x, predicted_labels, metric=euclidean)"
+              ],
+              "preprocessing": [
+                "apply standardscaler (with_mean=true, with_std=true) to the entire unlabeled feature matrix before clustering"
+              ],
+              "task": null,
+              "hyperparameters": [
+                "init=k-means++, n_init=10, random_state=42, max_iter=300, tol=0.0001, algorithm=lloyd. fit",
+                "k=2",
+                "k=3"
+              ],
+              "statistics": null
+            }
+          ],
+          "assessment": {
+            "status": "not_directly_comparable",
+            "different": [
+              "preprocessing"
+            ],
+            "missing": [
+              "dataset",
+              "dataset_version",
+              "protocol",
+              "task",
+              "hyperparameters",
+              "statistics"
+            ],
+            "reasons": [
+              "Silhouette depends on distances in the fitted feature space. Scores across preprocessing choices cannot establish model superiority.",
+              "Different preprocessing",
+              "Missing or ambiguous dataset",
+              "Missing or ambiguous dataset_version",
+              "Missing or ambiguous protocol",
+              "Missing or ambiguous task",
+              "Missing or ambiguous hyperparameters",
+              "Missing or ambiguous statistics"
+            ]
+          },
+          "possible_explanations": [
+            "Silhouette depends on distances in the fitted feature space. Scores across preprocessing choices cannot establish model superiority.",
+            "Different preprocessing",
+            "Missing or ambiguous dataset",
+            "Missing or ambiguous dataset_version",
+            "Missing or ambiguous protocol",
+            "Missing or ambiguous task",
+            "Missing or ambiguous hyperparameters",
+            "Missing or ambiguous statistics",
+            "Check sampling variation, rounding and implementation choices."
+          ],
+          "evidence": [
+            {
+              "chunk_id": "dad65f56-6b3e-5afd-ba20-8b929f5aca17",
+              "paper_id": 1,
+              "paper_title": "K-Means Clustering on Raw Iris and Wine Features",
+              "page_number": 2,
+              "section": "Results",
+              "evidence_text": "4. Measured experimental results Table 2 reports actual results obtained using the supplied protocol. Silhouette is unitless; higher values indicate better internal separation under the specified representation. Inertia is the within-cluster sum of squared distances. Dataset k Silhouette Inertia Iterations Iris 2 0.681046 152.3480 2 Iris 3 0.552819 78.8514 4 Wine 2 0.656854 4543749.6145 4 Wine 3 0.571138 2370689.6868 6 5. Testable claims Iris-2: Under the stated protocol, Iris at k=2 achieves silhouette 0.681046. Iris-3: Under the stated protocol, Iris at k=3 achieves silhouette 0.552819. Wine-2: Under the stated protocol, Wine at k=2 achieves silhouette 0.656854. Wine-3: Under the stated protocol, Wine at k=3 achieves silhouette 0.571138. Iris: k = 2 yields the higher silhouette score (0.681046) among the two settings tested. Wine: k = 2 yields the higher silhouette score (0.656854) among the two settings tested. For software verification, predefine absolute silhouette tolerance of 0.02 for each test case. A match supports reproduction of this fixture only; the tolerance is an engineering acceptance rule, not a statistical confidence interval.",
+              "content_type": "experimental_results",
+              "source_version": 6,
+              "source_element_ids": [
+                20,
+                21,
+                22,
+                23,
+                24,
+                25,
+                26,
+                27,
+                28,
+                29,
+                30
+              ]
+            },
+            {
+              "chunk_id": "dac2ceae-169e-5ec5-8e76-161eb8eff7db",
+              "paper_id": 2,
+              "paper_title": "Feature Standardization and K-Means Clustering on Iris and Wine",
+              "page_number": 2,
+              "section": "Results",
+              "evidence_text": "4. Measured experimental results Table 2 reports actual results obtained using the supplied protocol. Silhouette is unitless; higher values indicate better internal separation under the specified representation. Inertia is the within-cluster sum of squared distances. Dataset k Silhouette Inertia Iterations Iris 2 0.581750 222.3617 7 Iris 3 0.459948 139.8205 4 Wine 2 0.259317 1658.7589 4 Wine 3 0.284859 1277.9285 7 5. Testable claims Iris-2: Under the stated protocol, Iris at k=2 achieves silhouette 0.581750. Iris-3: Under the stated protocol, Iris at k=3 achieves silhouette 0.459948. Wine-2: Under the stated protocol, Wine at k=2 achieves silhouette 0.259317. Wine-3: Under the stated protocol, Wine at k=3 achieves silhouette 0.284859. Iris: k = 2 yields the higher silhouette score (0.581750) among the two settings tested. Wine: k = 3 yields the higher silhouette score (0.284859) among the two settings tested. For software verification, predefine absolute silhouette tolerance of 0.02 for each test case. A match supports reproduction of this fixture only; the tolerance is an engineering acceptance rule, not a statistical confidence interval.",
+              "content_type": "experimental_results",
+              "source_version": 8,
+              "source_element_ids": [
+                57,
+                58,
+                59,
+                60,
+                61,
+                62,
+                63,
+                64,
+                65,
+                66,
+                67
+              ]
+            }
+          ]
+        },
+        {
+          "category": "methodological_difference",
+          "issue": "Reported measurements require reconciliation",
+          "claims": [
+            "Iris at k=3 achieves silhouette 0.552819",
+            "Iris at k=3 achieves silhouette 0.459948"
+          ],
+          "paper_ids": [
+            1,
+            2
+          ],
+          "settings": [
+            {
+              "dataset": [
+                "iris",
+                "wine"
+              ],
+              "dataset_version": null,
+              "split": [
+                "use all rows and all feature columns; do not shuffle, split, deduplicate, impute or remove outliers"
+              ],
+              "protocol": null,
+              "metric_definition": [
+                "silhouette_score(x, predicted_labels, metric=euclidean)"
+              ],
+              "preprocessing": [
+                "do not apply scaling, normalization or any other transformation"
+              ],
+              "task": null,
+              "hyperparameters": [
+                "init=k-means++, n_init=10, random_state=42, max_iter=300, tol=0.0001, algorithm=lloyd. fit",
+                "k=2",
+                "k=3"
+              ],
+              "statistics": null
+            },
+            {
+              "dataset": [
+                "iris",
+                "wine"
+              ],
+              "dataset_version": null,
+              "split": [
+                "use all rows and all feature columns; do not shuffle, split, deduplicate, impute or remove outliers"
+              ],
+              "protocol": null,
+              "metric_definition": [
+                "silhouette_score(x, predicted_labels, metric=euclidean)"
+              ],
+              "preprocessing": [
+                "apply standardscaler (with_mean=true, with_std=true) to the entire unlabeled feature matrix before clustering"
+              ],
+              "task": null,
+              "hyperparameters": [
+                "init=k-means++, n_init=10, random_state=42, max_iter=300, tol=0.0001, algorithm=lloyd. fit",
+                "k=2",
+                "k=3"
+              ],
+              "statistics": null
+            }
+          ],
+          "assessment": {
+            "status": "not_directly_comparable",
+            "different": [
+              "preprocessing"
+            ],
+            "missing": [
+              "dataset",
+              "dataset_version",
+              "protocol",
+              "task",
+              "hyperparameters",
+              "statistics"
+            ],
+            "reasons": [
+              "Silhouette depends on distances in the fitted feature space. Scores across preprocessing choices cannot establish model superiority.",
+              "Different preprocessing",
+              "Missing or ambiguous dataset",
+              "Missing or ambiguous dataset_version",
+              "Missing or ambiguous protocol",
+              "Missing or ambiguous task",
+              "Missing or ambiguous hyperparameters",
+              "Missing or ambiguous statistics"
+            ]
+          },
+          "possible_explanations": [
+            "Silhouette depends on distances in the fitted feature space. Scores across preprocessing choices cannot establish model superiority.",
+            "Different preprocessing",
+            "Missing or ambiguous dataset",
+            "Missing or ambiguous dataset_version",
+            "Missing or ambiguous protocol",
+            "Missing or ambiguous task",
+            "Missing or ambiguous hyperparameters",
+            "Missing or ambiguous statistics",
+            "Check sampling variation, rounding and implementation choices."
+          ],
+          "evidence": [
+            {
+              "chunk_id": "dad65f56-6b3e-5afd-ba20-8b929f5aca17",
+              "paper_id": 1,
+              "paper_title": "K-Means Clustering on Raw Iris and Wine Features",
+              "page_number": 2,
+              "section": "Results",
+              "evidence_text": "4. Measured experimental results Table 2 reports actual results obtained using the supplied protocol. Silhouette is unitless; higher values indicate better internal separation under the specified representation. Inertia is the within-cluster sum of squared distances. Dataset k Silhouette Inertia Iterations Iris 2 0.681046 152.3480 2 Iris 3 0.552819 78.8514 4 Wine 2 0.656854 4543749.6145 4 Wine 3 0.571138 2370689.6868 6 5. Testable claims Iris-2: Under the stated protocol, Iris at k=2 achieves silhouette 0.681046. Iris-3: Under the stated protocol, Iris at k=3 achieves silhouette 0.552819. Wine-2: Under the stated protocol, Wine at k=2 achieves silhouette 0.656854. Wine-3: Under the stated protocol, Wine at k=3 achieves silhouette 0.571138. Iris: k = 2 yields the higher silhouette score (0.681046) among the two settings tested. Wine: k = 2 yields the higher silhouette score (0.656854) among the two settings tested. For software verification, predefine absolute silhouette tolerance of 0.02 for each test case. A match supports reproduction of this fixture only; the tolerance is an engineering acceptance rule, not a statistical confidence interval.",
+              "content_type": "experimental_results",
+              "source_version": 6,
+              "source_element_ids": [
+                20,
+                21,
+                22,
+                23,
+                24,
+                25,
+                26,
+                27,
+                28,
+                29,
+                30
+              ]
+            },
+            {
+              "chunk_id": "dac2ceae-169e-5ec5-8e76-161eb8eff7db",
+              "paper_id": 2,
+              "paper_title": "Feature Standardization and K-Means Clustering on Iris and Wine",
+              "page_number": 2,
+              "section": "Results",
+              "evidence_text": "4. Measured experimental results Table 2 reports actual results obtained using the supplied protocol. Silhouette is unitless; higher values indicate better internal separation under the specified representation. Inertia is the within-cluster sum of squared distances. Dataset k Silhouette Inertia Iterations Iris 2 0.581750 222.3617 7 Iris 3 0.459948 139.8205 4 Wine 2 0.259317 1658.7589 4 Wine 3 0.284859 1277.9285 7 5. Testable claims Iris-2: Under the stated protocol, Iris at k=2 achieves silhouette 0.581750. Iris-3: Under the stated protocol, Iris at k=3 achieves silhouette 0.459948. Wine-2: Under the stated protocol, Wine at k=2 achieves silhouette 0.259317. Wine-3: Under the stated protocol, Wine at k=3 achieves silhouette 0.284859. Iris: k = 2 yields the higher silhouette score (0.581750) among the two settings tested. Wine: k = 3 yields the higher silhouette score (0.284859) among the two settings tested. For software verification, predefine absolute silhouette tolerance of 0.02 for each test case. A match supports reproduction of this fixture only; the tolerance is an engineering acceptance rule, not a statistical confidence interval.",
+              "content_type": "experimental_results",
+              "source_version": 8,
+              "source_element_ids": [
+                57,
+                58,
+                59,
+                60,
+                61,
+                62,
+                63,
+                64,
+                65,
+                66,
+                67
+              ]
+            }
+          ]
+        }
+      ],
+      "observed": {
+        "silhouette": {
+          "value": 0.6810461692117464,
+          "status": "measured",
+          "folds": [
+            0.6810461692117464
+          ],
+          "aggregation": "unweighted fold mean",
+          "split": "full",
+          "definition": "Euclidean, noise counts as a cluster"
+        }
+      },
+      "distribution": {},
+      "discrepancies": [],
+      "reported_claims": [
+        {
+          "statement": "Iris at k=2 achieves silhouette 0.681046",
+          "paper_id": 1,
+          "page": 2
+        },
+        {
+          "statement": "Wine at k=3 achieves silhouette 0.571138",
+          "paper_id": 1,
+          "page": 2
+        },
+        {
+          "statement": "Iris at k=2 achieves silhouette 0.581750",
+          "paper_id": 2,
+          "page": 2
+        },
+        {
+          "statement": "Wine at k=3 achieves silhouette 0.284859",
+          "paper_id": 2,
+          "page": 2
+        }
+      ]
+    },
+    "null_hypothesis": "The ordering of the prespecified cluster counts is unchanged by scaling for each dataset.",
+    "alternative_hypothesis": "At least one dataset shows a reversal of the within-space ranking under scaling.",
+    "independent_variables": [
+      "scaling",
+      "cluster count"
+    ],
+    "dependent_variables": [
+      "within-representation silhouette rank"
+    ],
+    "control_variables": [
+      "dataset version",
+      "feature columns",
+      "rows",
+      "initialization rule",
+      "paired seeds",
+      "other K-means settings"
+    ],
+    "required_resources": [
+      "Two isolated single-CPU jobs per seed",
+      "Selected version"
+    ],
+    "proposed_experiment": {
+      "baseline_id": "57803967-3e6f-4ed9-90cb-33cb3f82e4a0",
+      "algorithm": "kmeans",
+      "variable": "scaling",
+      "control": "none",
+      "treatment": "standard",
+      "metric": "silhouette",
+      "direction": "rank reversal",
+      "protocol": "Compare prespecified cluster counts within each representation on the same rows. Repeat over paired seeds. Proposed only."
+    },
+    "success_criteria": [
+      "Register cluster counts and new paired seeds before testing. Require a rank reversal in a majority of paired seeds for at least one dataset. Record ties separately."
+    ],
+    "source_references": [
+      {
+        "chunk_id": "2a638d4c-67a2-5178-be0e-b0c2e1c7499b",
+        "paper_id": 1,
+        "paper_title": "K-Means Clustering on Raw Iris and Wine Features",
+        "page_number": 2,
+        "section": "Results",
+        "evidence_text": "Iris at k=2 achieves silhouette 0.681046",
+        "content_type": "scientific_claim",
+        "source_version": 6,
+        "source_element_ids": [
+          "97640f29-8679-45da-a4df-ab92fa1a4b86",
+          29
+        ],
+        "claim_id": "97640f29-8679-45da-a4df-ab92fa1a4b86",
+        "review": "pending"
+      },
+      {
+        "chunk_id": "c4c55224-00d3-589a-90c5-f7a53aed578d",
+        "paper_id": 1,
+        "paper_title": "K-Means Clustering on Raw Iris and Wine Features",
+        "page_number": 2,
+        "section": "Results",
+        "evidence_text": "Wine at k=3 achieves silhouette 0.571138",
+        "content_type": "scientific_claim",
+        "source_version": 6,
+        "source_element_ids": [
+          "94c7508a-0dbc-4ec8-bb4d-9a75ca38c034",
+          50
+        ],
+        "claim_id": "94c7508a-0dbc-4ec8-bb4d-9a75ca38c034",
+        "review": "pending"
+      },
+      {
+        "chunk_id": "d768fe22-d177-5d98-a61e-2a9261218ffe",
+        "paper_id": 2,
+        "paper_title": "Feature Standardization and K-Means Clustering on Iris and Wine",
+        "page_number": 2,
+        "section": "Results",
+        "evidence_text": "Iris at k=2 achieves silhouette 0.581750",
+        "content_type": "scientific_claim",
+        "source_version": 8,
+        "source_element_ids": [
+          "826fe546-96ce-41aa-aee8-d4c05819d0dc",
+          1
+        ],
+        "claim_id": "826fe546-96ce-41aa-aee8-d4c05819d0dc",
+        "review": "pending"
+      },
+      {
+        "chunk_id": "cc34aec3-b86c-5c4c-a75a-5c2d329cda55",
+        "paper_id": 2,
+        "paper_title": "Feature Standardization and K-Means Clustering on Iris and Wine",
+        "page_number": 2,
+        "section": "Results",
+        "evidence_text": "Wine at k=3 achieves silhouette 0.284859",
+        "content_type": "scientific_claim",
+        "source_version": 8,
+        "source_element_ids": [
+          "f7f56d7b-4e1d-401e-9e99-34bf2a57f069",
+          22
+        ],
+        "claim_id": "f7f56d7b-4e1d-401e-9e99-34bf2a57f069",
+        "review": "pending"
+      },
+      {
+        "chunk_id": "7201400b-3f43-5d68-821d-3e2ae52c7e6d",
+        "paper_id": 2,
+        "paper_title": "Feature Standardization and K-Means Clustering on Iris and Wine",
+        "page_number": 1,
+        "section": "Abstract",
+        "evidence_text": "Abstract This controlled software benchmark investigates K-means clustering on the bundled Iris and Wine datasets using standardized feature space. Two cluster counts (k = 2 and k = 3) are evaluated with the Euclidean silhouette coefficient. The experiment uses deterministic initialization settings and excludes ground-truth class labels. Iris: k = 2 yields the higher silhouette score (0.581750) among the two settings tested. Wine: k = 3 yields the higher silhouette score (0.284859) among the two settings tested.",
+        "content_type": "abstract",
+        "source_version": 8,
+        "source_element_ids": [
+          42,
+          43
+        ],
+        "relationships": []
+      },
+      {
+        "chunk_id": "292d0b6e-6333-5e9e-baf5-7bd9d77f93b8",
+        "paper_id": 1,
+        "paper_title": "K-Means Clustering on Raw Iris and Wine Features",
+        "page_number": 1,
+        "section": "Abstract",
+        "evidence_text": "Abstract This controlled software benchmark investigates K-means clustering on the bundled Iris and Wine datasets using raw feature space. Two cluster counts (k = 2 and k = 3) are evaluated with the Euclidean silhouette coefficient. The experiment uses deterministic initialization settings and excludes ground-truth class labels. Iris: k = 2 yields the higher silhouette score (0.681046) among the two settings tested. Wine: k = 2 yields the higher silhouette score (0.656854) among the two settings tested.",
+        "content_type": "abstract",
+        "source_version": 6,
+        "source_element_ids": [
+          5,
+          6
+        ],
+        "relationships": []
+      },
+      {
+        "chunk_id": "dad65f56-6b3e-5afd-ba20-8b929f5aca17",
+        "paper_id": 1,
+        "paper_title": "K-Means Clustering on Raw Iris and Wine Features",
+        "page_number": 2,
+        "section": "Results",
+        "evidence_text": "4. Measured experimental results Table 2 reports actual results obtained using the supplied protocol. Silhouette is unitless; higher values indicate better internal separation under the specified representation. Inertia is the within-cluster sum of squared distances. Dataset k Silhouette Inertia Iterations Iris 2 0.681046 152.3480 2 Iris 3 0.552819 78.8514 4 Wine 2 0.656854 4543749.6145 4 Wine 3 0.571138 2370689.6868 6 5. Testable claims Iris-2: Under the stated protocol, Iris at k=2 achieves silhouette 0.681046. Iris-3: Under the stated protocol, Iris at k=3 achieves silhouette 0.552819. Wine-2: Under the stated protocol, Wine at k=2 achieves silhouette 0.656854. Wine-3: Under the stated protocol, Wine at k=3 achieves silhouette 0.571138. Iris: k = 2 yields the higher silhouette score (0.681046) among the two settings tested. Wine: k = 2 yields the higher silhouette score (0.656854) among the two settings tested. For software verification, predefine absolute silhouette tolerance of 0.02 for each test case. A match supports reproduction of this fixture only; the tolerance is an engineering acceptance rule, not a statistical confidence interval.",
+        "content_type": "experimental_results",
+        "source_version": 6,
+        "source_element_ids": [
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "relationships": []
+      },
+      {
+        "chunk_id": "dac2ceae-169e-5ec5-8e76-161eb8eff7db",
+        "paper_id": 2,
+        "paper_title": "Feature Standardization and K-Means Clustering on Iris and Wine",
+        "page_number": 2,
+        "section": "Results",
+        "evidence_text": "4. Measured experimental results Table 2 reports actual results obtained using the supplied protocol. Silhouette is unitless; higher values indicate better internal separation under the specified representation. Inertia is the within-cluster sum of squared distances. Dataset k Silhouette Inertia Iterations Iris 2 0.581750 222.3617 7 Iris 3 0.459948 139.8205 4 Wine 2 0.259317 1658.7589 4 Wine 3 0.284859 1277.9285 7 5. Testable claims Iris-2: Under the stated protocol, Iris at k=2 achieves silhouette 0.581750. Iris-3: Under the stated protocol, Iris at k=3 achieves silhouette 0.459948. Wine-2: Under the stated protocol, Wine at k=2 achieves silhouette 0.259317. Wine-3: Under the stated protocol, Wine at k=3 achieves silhouette 0.284859. Iris: k = 2 yields the higher silhouette score (0.581750) among the two settings tested. Wine: k = 3 yields the higher silhouette score (0.284859) among the two settings tested. For software verification, predefine absolute silhouette tolerance of 0.02 for each test case. A match supports reproduction of this fixture only; the tolerance is an engineering acceptance rule, not a statistical confidence interval.",
+        "content_type": "experimental_results",
+        "source_version": 8,
+        "source_element_ids": [
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67
+        ],
+        "relationships": []
+      },
+      {
+        "chunk_id": "00634162-22fb-5273-b969-371050eb7244",
+        "paper_id": 1,
+        "paper_title": "K-Means Clustering on Raw Iris and Wine Features",
+        "page_number": 2,
+        "section": "Table",
+        "evidence_text": "Table 2 reports actual results obtained using the supplied protocol. Silhouette is unitless; higher values indicate\nbetter internal separation under the specified representation. Inertia is the within-cluster sum of squared\ndistances. Dataset = Iris | k = 2 | Silhouette = 0.681046 | Inertia = 152.3480 | Iterations = 2",
+        "content_type": "table",
+        "source_version": 6,
+        "source_element_ids": [
+          2
+        ],
+        "columns": [
+          "Dataset",
+          "k",
+          "Silhouette",
+          "Inertia",
+          "Iterations"
+        ],
+        "row": [
+          "Iris",
+          "2",
+          "0.681046",
+          "152.3480",
+          "2"
+        ],
+        "row_index": 0,
+        "relationships": []
+      },
+      {
+        "chunk_id": "8ddbe8e1-d6f4-5c29-ac16-01b158ca42ed",
+        "paper_id": 2,
+        "paper_title": "Feature Standardization and K-Means Clustering on Iris and Wine",
+        "page_number": 2,
+        "section": "Table",
+        "evidence_text": "Table 2 reports actual results obtained using the supplied protocol. Silhouette is unitless; higher values indicate\nbetter internal separation under the specified representation. Inertia is the within-cluster sum of squared\ndistances. Dataset = Iris | k = 2 | Silhouette = 0.581750 | Inertia = 222.3617 | Iterations = 7",
+        "content_type": "table",
+        "source_version": 8,
+        "source_element_ids": [
+          4
+        ],
+        "columns": [
+          "Dataset",
+          "k",
+          "Silhouette",
+          "Inertia",
+          "Iterations"
+        ],
+        "row": [
+          "Iris",
+          "2",
+          "0.581750",
+          "222.3617",
+          "7"
+        ],
+        "row_index": 0,
+        "relationships": []
+      }
+    ],
+    "novelty_status": "not_independently_verified",
+    "limitations": [
+      "This is a proposed contrast. Sources motivate investigation only.",
+      "Shared data, post-selection and dependent seeds limit inference. No significance or novelty claim.",
+      "Silhouette values from different feature spaces cannot establish model superiority. Confirmatory testing requires new observations and a separately reviewed multi-arm design."
+    ],
+    "feasibility": "low"
+  },
+  "review_status": "candidate",
+  "design": {},
+  "evaluation": {},
+  "gate_id": null,
+  "revision": 1,
+  "flow_id": "212cf721-18d7-4427-b01a-2508604eea1f",
+  "id": "1d1af8df-2933-4251-9cd5-7435170403a0",
+  "created_at": "2026-12-22T09:23:47.563104+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "api_startup_seconds": [
+    6,
+    4,
+    4
+  ],
+  "api_readiness": [
+    1,
+    1,
+    1
+  ],
+  "frontend_ready_ms": [
+    198
+  ],
+  "ollama_ok": 16,
+  "lint_check": "ruff check backend scripts passed",
+  "python": "3.11.15"
+}

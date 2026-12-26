@@ -1,0 +1,536 @@
+{
+  "title": "Research hypothesis",
+  "kind": "hypothesis",
+  "version": 1,
+  "workspace": "Reproduction tests",
+  "workspace_id": 1,
+  "key": "5849dd60-2a53-4761-9209-77c4bf8e8ee0",
+  "generated": "2026-12-21T11:30:53.819264+00:00",
+  "conclusion": "Proposals are exploratory. Source references establish motivation only.",
+  "rows": [
+    [
+      "Workflow",
+      "completed",
+      "Compare Example Set accuracy and experimental methodology"
+    ],
+    [
+      "Proposed",
+      "title",
+      "Effect of scaling on accuracy"
+    ],
+    [
+      "Proposed",
+      "research question",
+      "Does changing scaling from none to standard improve accuracy for logistic_regression on Synthetic Research Study?"
+    ],
+    [
+      "Proposed",
+      "research gap ids",
+      "None recorded"
+    ],
+    [
+      "Proposed",
+      "supporting paper ids",
+      "1 · 2"
+    ],
+    [
+      "Proposed",
+      "supporting experiment ids",
+      "None recorded"
+    ],
+    [
+      "Proposed",
+      "null hypothesis",
+      "Changing scaling from none to standard yields no mean improvement in accuracy for logistic_regression on Synthetic Research Study."
+    ],
+    [
+      "Proposed",
+      "alternative hypothesis",
+      "Changing scaling from none to standard improves mean accuracy for logistic_regression on Synthetic Research Study."
+    ],
+    [
+      "Proposed",
+      "independent variables",
+      "scaling"
+    ],
+    [
+      "Proposed",
+      "dependent variables",
+      "accuracy"
+    ],
+    [
+      "Proposed",
+      "control variables",
+      "dataset version · features · split within each pair · algorithm · all other preprocessing · hyperparameters"
+    ],
+    [
+      "Proposed",
+      "required resources",
+      "Two isolated single-CPU jobs per seed · Compatible labeled dataset and a completed baseline"
+    ],
+    [
+      "Proposed",
+      "proposed experiment",
+      "baseline id = Not reported  /  algorithm = logistic_regression  /  variable = scaling  /  control = none  /  treatment = standard  /  metric = accuracy  /  direction = maximize  /  protocol = Paired seed runs, exploratory only"
+    ],
+    [
+      "Proposed",
+      "success criteria",
+      "Mean paired gain exceeds the registered threshold. Every pair must complete."
+    ],
+    [
+      "Proposed",
+      "novelty status",
+      "not_independently_verified"
+    ],
+    [
+      "Proposed",
+      "limitations",
+      "This is a proposed contrast. Sources motivate investigation only. · Shared data, post-selection and dependent seeds limit inference. No significance or novelty claim."
+    ],
+    [
+      "Proposed",
+      "feasibility",
+      "low"
+    ],
+    [
+      "Registered",
+      "Design",
+      "None recorded"
+    ],
+    [
+      "Observed",
+      "Evaluation",
+      "Not evaluated"
+    ],
+    [
+      "Citation",
+      "Synthetic Research Study · p. 2",
+      "The synthetic classifier achieved 94% accuracy on Example Set."
+    ],
+    [
+      "Citation",
+      "Related study · p. 2",
+      "III. Results The synthetic classifier achieved 87% accuracy on Example Set. Table 1. Results"
+    ],
+    [
+      "Citation",
+      "Synthetic Research Study · p. 2",
+      "Method Accuracy =Example 94% Figure 1. Synthetic diagram"
+    ],
+    [
+      "Citation",
+      "Synthetic Research Study · p. 2",
+      "Table 1. Results Method = =Example | Accuracy = 94%"
+    ],
+    [
+      "Citation",
+      "Synthetic Research Study · p. 1",
+      "2. Experimental Setup Dataset name: Example Set Random seed: 27 Batch size: 8"
+    ],
+    [
+      "Citation",
+      "Related study · p. 2",
+      "Table 1. Results Method = =Example | Accuracy = 87%"
+    ],
+    [
+      "Interpretation",
+      "Limits",
+      "Proposals are exploratory. Source references establish motivation only."
+    ]
+  ],
+  "sources": [
+    {
+      "chunk_id": "6bde6803-576c-5d40-b1df-76131e627a2c",
+      "paper_id": 1,
+      "paper_title": "Synthetic Research Study",
+      "page_number": 2,
+      "section": "Results",
+      "evidence_text": "The synthetic classifier achieved 94% accuracy on Example Set.",
+      "content_type": "scientific_claim",
+      "source_version": 1,
+      "source_element_ids": [
+        "82633870-a5a7-40ae-90c0-aa27374842ff",
+        1
+      ],
+      "claim_id": "82633870-a5a7-40ae-90c0-aa27374842ff",
+      "review": "pending",
+      "relationships": []
+    },
+    {
+      "chunk_id": "0e1361ca-fe33-5e8d-945f-6c541c1a48a1",
+      "paper_id": 2,
+      "paper_title": "Related study",
+      "page_number": 2,
+      "section": "Results",
+      "evidence_text": "III. Results The synthetic classifier achieved 87% accuracy on Example Set. Table 1. Results",
+      "content_type": "experimental_results",
+      "source_version": 1,
+      "source_element_ids": [
+        15,
+        16
+      ],
+      "relationships": []
+    },
+    {
+      "chunk_id": "62fc8a78-a233-5535-81f0-fbadeb24b97c",
+      "paper_id": 1,
+      "paper_title": "Synthetic Research Study",
+      "page_number": 2,
+      "section": "Methodology",
+      "evidence_text": "Method Accuracy =Example 94% Figure 1. Synthetic diagram",
+      "content_type": "methodology",
+      "source_version": 1,
+      "source_element_ids": [
+        7,
+        8,
+        9
+      ],
+      "relationships": []
+    },
+    {
+      "chunk_id": "d9a1977f-f285-5493-b73a-1922dd6383e4",
+      "paper_id": 1,
+      "paper_title": "Synthetic Research Study",
+      "page_number": 2,
+      "section": "Table",
+      "evidence_text": "Table 1. Results Method = =Example | Accuracy = 94%",
+      "content_type": "table",
+      "source_version": 1,
+      "source_element_ids": [
+        1
+      ],
+      "columns": [
+        "Method",
+        "Accuracy"
+      ],
+      "row": [
+        "=Example",
+        "94%"
+      ],
+      "row_index": 0,
+      "relationships": []
+    },
+    {
+      "chunk_id": "9c828883-67f5-56b1-ae8f-f887e1440d28",
+      "paper_id": 1,
+      "paper_title": "Synthetic Research Study",
+      "page_number": 1,
+      "section": "Experimental Setup",
+      "evidence_text": "2. Experimental Setup Dataset name: Example Set Random seed: 27 Batch size: 8",
+      "content_type": "methodology",
+      "source_version": 1,
+      "source_element_ids": [
+        4
+      ],
+      "relationships": []
+    },
+    {
+      "chunk_id": "8be04944-db48-524e-9cc3-536cc344d005",
+      "paper_id": 2,
+      "paper_title": "Related study",
+      "page_number": 2,
+      "section": "Table",
+      "evidence_text": "Table 1. Results Method = =Example | Accuracy = 87%",
+      "content_type": "table",
+      "source_version": 1,
+      "source_element_ids": [
+        2
+      ],
+      "columns": [
+        "Method",
+        "Accuracy"
+      ],
+      "row": [
+        "=Example",
+        "87%"
+      ],
+      "row_index": 0,
+      "relationships": []
+    }
+  ],
+  "chart": [],
+  "record": {
+    "proposal": {
+      "title": "Effect of scaling on accuracy",
+      "research_question": "Does changing scaling from none to standard improve accuracy for logistic_regression on Synthetic Research Study?",
+      "research_gap_ids": [],
+      "supporting_paper_ids": [
+        1,
+        2
+      ],
+      "supporting_experiment_ids": [],
+      "background": {
+        "gap": "Reported limitation · Limitations Only one evaluation dataset was used",
+        "conflicts": [
+          {
+            "category": "insufficient_evidence_for_comparison",
+            "issue": "Reported measurements require reconciliation",
+            "claims": [
+              "94% accuracy",
+              "87% accuracy"
+            ],
+            "paper_ids": [
+              1,
+              2
+            ],
+            "settings": [
+              {
+                "dataset": [
+                  "example set"
+                ],
+                "dataset_version": null,
+                "split": null,
+                "protocol": null,
+                "metric_definition": null,
+                "preprocessing": null,
+                "task": null,
+                "hyperparameters": null,
+                "statistics": null
+              },
+              {
+                "dataset": [
+                  "example set"
+                ],
+                "dataset_version": null,
+                "split": null,
+                "protocol": null,
+                "metric_definition": null,
+                "preprocessing": null,
+                "task": null,
+                "hyperparameters": null,
+                "statistics": null
+              }
+            ],
+            "assessment": {
+              "status": "insufficient_experimental_information",
+              "different": [],
+              "missing": [
+                "dataset_version",
+                "split",
+                "protocol",
+                "metric_definition",
+                "preprocessing",
+                "task",
+                "hyperparameters",
+                "statistics",
+                "unique algorithm identity"
+              ],
+              "reasons": [
+                "Missing or ambiguous dataset_version",
+                "Missing or ambiguous split",
+                "Missing or ambiguous protocol",
+                "Missing or ambiguous metric_definition",
+                "Missing or ambiguous preprocessing",
+                "Missing or ambiguous task",
+                "Missing or ambiguous hyperparameters",
+                "Missing or ambiguous statistics",
+                "No unique algorithm for this measurement."
+              ]
+            },
+            "possible_explanations": [
+              "Missing or ambiguous dataset_version",
+              "Missing or ambiguous split",
+              "Missing or ambiguous protocol",
+              "Missing or ambiguous metric_definition",
+              "Missing or ambiguous preprocessing",
+              "Missing or ambiguous task",
+              "Missing or ambiguous hyperparameters",
+              "Missing or ambiguous statistics",
+              "No unique algorithm for this measurement.",
+              "Check sampling variation, rounding and implementation choices."
+            ],
+            "evidence": [
+              {
+                "chunk_id": "83993603-6fe0-52a4-b288-3d88ac950776",
+                "paper_id": 1,
+                "paper_title": "Synthetic Research Study",
+                "page_number": 2,
+                "section": "Results",
+                "evidence_text": "III. Results The synthetic classifier achieved 94% accuracy on Example Set. Table 1. Results",
+                "content_type": "experimental_results",
+                "source_version": 1,
+                "source_element_ids": [
+                  5,
+                  6
+                ]
+              },
+              {
+                "chunk_id": "0e1361ca-fe33-5e8d-945f-6c541c1a48a1",
+                "paper_id": 2,
+                "paper_title": "Related study",
+                "page_number": 2,
+                "section": "Results",
+                "evidence_text": "III. Results The synthetic classifier achieved 87% accuracy on Example Set. Table 1. Results",
+                "content_type": "experimental_results",
+                "source_version": 1,
+                "source_element_ids": [
+                  15,
+                  16
+                ]
+              }
+            ]
+          }
+        ],
+        "observed": null
+      },
+      "null_hypothesis": "Changing scaling from none to standard yields no mean improvement in accuracy for logistic_regression on Synthetic Research Study.",
+      "alternative_hypothesis": "Changing scaling from none to standard improves mean accuracy for logistic_regression on Synthetic Research Study.",
+      "independent_variables": [
+        "scaling"
+      ],
+      "dependent_variables": [
+        "accuracy"
+      ],
+      "control_variables": [
+        "dataset version",
+        "features",
+        "split within each pair",
+        "algorithm",
+        "all other preprocessing",
+        "hyperparameters"
+      ],
+      "required_resources": [
+        "Two isolated single-CPU jobs per seed",
+        "Compatible labeled dataset and a completed baseline"
+      ],
+      "proposed_experiment": {
+        "baseline_id": null,
+        "algorithm": "logistic_regression",
+        "variable": "scaling",
+        "control": "none",
+        "treatment": "standard",
+        "metric": "accuracy",
+        "direction": "maximize",
+        "protocol": "Paired seed runs, exploratory only"
+      },
+      "success_criteria": [
+        "Mean paired gain exceeds the registered threshold. Every pair must complete."
+      ],
+      "source_references": [
+        {
+          "chunk_id": "6bde6803-576c-5d40-b1df-76131e627a2c",
+          "paper_id": 1,
+          "paper_title": "Synthetic Research Study",
+          "page_number": 2,
+          "section": "Results",
+          "evidence_text": "The synthetic classifier achieved 94% accuracy on Example Set.",
+          "content_type": "scientific_claim",
+          "source_version": 1,
+          "source_element_ids": [
+            "82633870-a5a7-40ae-90c0-aa27374842ff",
+            1
+          ],
+          "claim_id": "82633870-a5a7-40ae-90c0-aa27374842ff",
+          "review": "pending",
+          "relationships": []
+        },
+        {
+          "chunk_id": "0e1361ca-fe33-5e8d-945f-6c541c1a48a1",
+          "paper_id": 2,
+          "paper_title": "Related study",
+          "page_number": 2,
+          "section": "Results",
+          "evidence_text": "III. Results The synthetic classifier achieved 87% accuracy on Example Set. Table 1. Results",
+          "content_type": "experimental_results",
+          "source_version": 1,
+          "source_element_ids": [
+            15,
+            16
+          ],
+          "relationships": []
+        },
+        {
+          "chunk_id": "62fc8a78-a233-5535-81f0-fbadeb24b97c",
+          "paper_id": 1,
+          "paper_title": "Synthetic Research Study",
+          "page_number": 2,
+          "section": "Methodology",
+          "evidence_text": "Method Accuracy =Example 94% Figure 1. Synthetic diagram",
+          "content_type": "methodology",
+          "source_version": 1,
+          "source_element_ids": [
+            7,
+            8,
+            9
+          ],
+          "relationships": []
+        },
+        {
+          "chunk_id": "d9a1977f-f285-5493-b73a-1922dd6383e4",
+          "paper_id": 1,
+          "paper_title": "Synthetic Research Study",
+          "page_number": 2,
+          "section": "Table",
+          "evidence_text": "Table 1. Results Method = =Example | Accuracy = 94%",
+          "content_type": "table",
+          "source_version": 1,
+          "source_element_ids": [
+            1
+          ],
+          "columns": [
+            "Method",
+            "Accuracy"
+          ],
+          "row": [
+            "=Example",
+            "94%"
+          ],
+          "row_index": 0,
+          "relationships": []
+        },
+        {
+          "chunk_id": "9c828883-67f5-56b1-ae8f-f887e1440d28",
+          "paper_id": 1,
+          "paper_title": "Synthetic Research Study",
+          "page_number": 1,
+          "section": "Experimental Setup",
+          "evidence_text": "2. Experimental Setup Dataset name: Example Set Random seed: 27 Batch size: 8",
+          "content_type": "methodology",
+          "source_version": 1,
+          "source_element_ids": [
+            4
+          ],
+          "relationships": []
+        },
+        {
+          "chunk_id": "8be04944-db48-524e-9cc3-536cc344d005",
+          "paper_id": 2,
+          "paper_title": "Related study",
+          "page_number": 2,
+          "section": "Table",
+          "evidence_text": "Table 1. Results Method = =Example | Accuracy = 87%",
+          "content_type": "table",
+          "source_version": 1,
+          "source_element_ids": [
+            2
+          ],
+          "columns": [
+            "Method",
+            "Accuracy"
+          ],
+          "row": [
+            "=Example",
+            "87%"
+          ],
+          "row_index": 0,
+          "relationships": []
+        }
+      ],
+      "novelty_status": "not_independently_verified",
+      "limitations": [
+        "This is a proposed contrast. Sources motivate investigation only.",
+        "Shared data, post-selection and dependent seeds limit inference. No significance or novelty claim."
+      ],
+      "feasibility": "low"
+    },
+    "review_status": "candidate",
+    "design": {},
+    "evaluation": {},
+    "gate_id": null,
+    "revision": 1,
+    "flow_id": "31a8d23d-ed1c-45e1-b561-1594dbb395ff",
+    "id": "5849dd60-2a53-4761-9209-77c4bf8e8ee0",
+    "created_at": "2026-12-21T11:30:53.548561+00:00"
+  }
+}

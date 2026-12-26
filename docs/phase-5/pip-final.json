@@ -1,0 +1,23 @@
+[
+  {
+    "name": "chromadb",
+    "version": "1.5.9",
+    "advisories": [
+      "PYSEC-2026-311",
+      "PYSEC-2026-311",
+      "PYSEC-2026-3814",
+      "PYSEC-2026-3815",
+      "PYSEC-2026-3813"
+    ]
+  },
+  {
+    "name": "orjson",
+    "version": "3.13.0",
+    "advisories": [
+      "PYSEC-2026-4404",
+      "PYSEC-2026-4405",
+      "PYSEC-2026-4403",
+      "PYSEC-2026-4406"
+    ]
+  }
+]

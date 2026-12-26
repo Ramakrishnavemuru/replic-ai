@@ -1,0 +1,171 @@
+{
+  "id": "57803967-3e6f-4ed9-90cb-33cb3f82e4a0",
+  "plan_id": "1e693752-d09d-4d87-9a2a-33e949087b47",
+  "name": "A-Iris-2",
+  "version": 1,
+  "automation": null,
+  "algorithm": "kmeans",
+  "paper": "K-Means Clustering on Raw Iris and Wine Features",
+  "dataset": "Iris",
+  "dataset_version": 1,
+  "seed": 42,
+  "status": "completed",
+  "error": null,
+  "exit_code": 0,
+  "created_at": "2026-12-22T09:16:34.629201+00:00",
+  "started_at": "2026-12-22T09:16:42.286582+00:00",
+  "duration": 1.879846,
+  "metrics": {
+    "silhouette": {
+      "value": 0.6810461692117464,
+      "status": "measured",
+      "folds": [
+        0.6810461692117464
+      ],
+      "aggregation": "unweighted fold mean",
+      "split": "full",
+      "definition": "Euclidean, noise counts as a cluster"
+    }
+  },
+  "verification_status": "not_verified",
+  "verification_id": null,
+  "manifest": {
+    "image_id": "58664acb780406952b52c2dd9ad0ec4f72df7e35135dce0d99e16cd5ef8ad8c7",
+    "review": {
+      "decision": "approved",
+      "reviewed_by": 1,
+      "reviewed_at": "2026-12-22T09:16:34.580199+00:00",
+      "note": "Explicit human decision in session: I approve these eight frozen runs only. Batch SHA-256 5ae4f93639ff5fc7e1f9d2dc83f8d1c4e261bad89224d0a31aaef1bf765e0ed2. One execution only.",
+      "warning_review": "acknowledged",
+      "findings": [
+        {
+          "title": "Repeated features",
+          "columns": [],
+          "records": 1,
+          "evidence": "Multiple records have identical inputs",
+          "recommendation": "Check source independence before splitting",
+          "basis": "potential",
+          "severity": "warning",
+          "review_status": "pending"
+        }
+      ]
+    },
+    "limits": {
+      "image_id": "58664acb780406952b52c2dd9ad0ec4f72df7e35135dce0d99e16cd5ef8ad8c7",
+      "timeout": 90,
+      "memory_mb": 768,
+      "cpus": 1,
+      "pids": 64,
+      "output_bytes": 8388608,
+      "network": "none",
+      "uid": 65534,
+      "extended": false
+    },
+    "approval_id": "1f987c4c-e717-4519-90d5-0268cd819048",
+    "fingerprint": "1b9290aa5be22d99ca3e9743aa80932f6aefce609f04a9d722c8dd4884794e51",
+    "config_version": 1,
+    "code_hash": "3509911c1aab7335aed12c09072872293137e21114fd2f997f27f37124a52326",
+    "dataset_sha256": "9e9a173037b493d682c174f608f9bbeb86787eb5484c3d917f50a0fefa2231f8",
+    "mounted_table_sha256": "39d616cb483f706f6bd3386f2dd6535f84c17cb16db0125b7a2aafce740ec280",
+    "split_hash": "c6ab2867a528766d1a64627261e932fb00b4a92943306950a25eca52b261787f",
+    "preflight_attempts": 1,
+    "resources": {
+      "training_seconds": 0.011896037999918008,
+      "inference_seconds": 2.919999815276242e-07,
+      "seconds": 0.015633288999993056,
+      "cpu_seconds": 0.9610839999999999,
+      "peak_kib": 157648
+    },
+    "environment": {
+      "python": "3.11.18",
+      "machine": "aarch64",
+      "versions": {
+        "numpy": "2.2.6",
+        "pandas": "2.3.3",
+        "scikit-learn": "1.5.2",
+        "scipy": "1.13.1"
+      }
+    },
+    "classes": []
+  },
+  "logs": "Fitting training partition 1\nEvaluated partition 1",
+  "events": [
+    {
+      "status": "queued",
+      "message": "Waiting for the dedicated worker",
+      "at": "2026-12-22T09:16:34.629894+00:00"
+    },
+    {
+      "status": "preparing_sandbox",
+      "message": "Checking approval and input hashes",
+      "at": "2026-12-22T09:16:42.287127+00:00"
+    },
+    {
+      "status": "running",
+      "message": "Submitted to isolated Podman runtime",
+      "at": "2026-12-22T09:16:42.618750+00:00"
+    },
+    {
+      "status": "running",
+      "message": "Fitting training partition 1\nEvaluated partition 1",
+      "at": "2026-12-22T09:16:43.844097+00:00"
+    },
+    {
+      "status": "evaluating",
+      "message": "Validating prediction rows, metrics and environment",
+      "at": "2026-12-22T09:16:44.163070+00:00"
+    },
+    {
+      "status": "completed",
+      "message": "Validated measurements available for verification",
+      "at": "2026-12-22T09:16:44.166572+00:00"
+    }
+  ],
+  "artifacts": [
+    {
+      "name": "experiment_config.json",
+      "size": 16299,
+      "sha256": "e2ad87e807d60d923cdab636f5661ff364b486a1d42f5e8f4916a7d67520d0f1"
+    },
+    {
+      "name": "experiment.py",
+      "size": 13197,
+      "sha256": "3509911c1aab7335aed12c09072872293137e21114fd2f997f27f37124a52326"
+    },
+    {
+      "name": "predictions.csv",
+      "size": 1588,
+      "sha256": "cf26cc2c99532cbfcc11e6af984db2d1706219c808b91cfbcece1cbbbc1fbf61"
+    },
+    {
+      "name": "resource_usage.json",
+      "size": 165,
+      "sha256": "51e0abb719d4dccf4f18b6d3e0b0a5c53418dfa8baca5c439b0df38b5e8fc6b7"
+    },
+    {
+      "name": "fit_diagnostics.json",
+      "size": 74,
+      "sha256": "7469f6197e201cd23066e8b7231a3ed4e80121beac86382cf0c787a750f25792"
+    },
+    {
+      "name": "indices.json",
+      "size": 529,
+      "sha256": "c6ab2867a528766d1a64627261e932fb00b4a92943306950a25eca52b261787f"
+    },
+    {
+      "name": "metrics.json",
+      "size": 196,
+      "sha256": "a0ce031ac4216b89deb1b8f4eda38bf24b481237a65eecd50357e2735ecde250"
+    },
+    {
+      "name": "execution.log",
+      "size": 100,
+      "sha256": "c4f791e1d3c851211c5e38332972f6c9191b42209189003d3a9f9b42f0c9bef4"
+    },
+    {
+      "name": "execution_manifest.json",
+      "size": 1745,
+      "sha256": "d80f01f7d91c7e2f2d49a065e666b6c304a862bd15cbff24a19732c7092c5fb0"
+    }
+  ]
+}

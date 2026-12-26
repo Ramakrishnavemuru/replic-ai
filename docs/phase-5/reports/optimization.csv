@@ -1,0 +1,34 @@
+report,workspace,record,generated,version,section,item,value
+Optimization study,Reproduction tests,a7990f82-92a0-4f53-b406-40b3232dab6e,2026-12-21T11:28:02.147267+00:00,1,Workflow,completed,Compare Example Set accuracy and experimental methodology
+Optimization study,Reproduction tests,a7990f82-92a0-4f53-b406-40b3232dab6e,2026-12-21T11:28:02.147267+00:00,1,Protocol,Baseline run,ff76aa2e-c069-4bb4-b9b3-60af8d7a85e7
+Optimization study,Reproduction tests,a7990f82-92a0-4f53-b406-40b3232dab6e,2026-12-21T11:28:02.147267+00:00,1,Approved scope,metric,accuracy
+Optimization study,Reproduction tests,a7990f82-92a0-4f53-b406-40b3232dab6e,2026-12-21T11:28:02.147267+00:00,1,Approved scope,direction,maximize
+Optimization study,Reproduction tests,a7990f82-92a0-4f53-b406-40b3232dab6e,2026-12-21T11:28:02.147267+00:00,1,Approved scope,trials,3
+Optimization study,Reproduction tests,a7990f82-92a0-4f53-b406-40b3232dab6e,2026-12-21T11:28:02.147267+00:00,1,Approved scope,seconds,600
+Optimization study,Reproduction tests,a7990f82-92a0-4f53-b406-40b3232dab6e,2026-12-21T11:28:02.147267+00:00,1,Approved scope,sampler,grid
+Optimization study,Reproduction tests,a7990f82-92a0-4f53-b406-40b3232dab6e,2026-12-21T11:28:02.147267+00:00,1,Approved scope,protocol,One validation control plus sampled candidates. Inner 80/20 split on baseline training rows only. Preprocessing fit on inner training rows.
+Optimization study,Reproduction tests,a7990f82-92a0-4f53-b406-40b3232dab6e,2026-12-21T11:28:02.147267+00:00,1,Approved scope,limitation,The original benchmark was already used. Final evaluation is exploratory and requires separate approval.
+Optimization study,Reproduction tests,a7990f82-92a0-4f53-b406-40b3232dab6e,2026-12-21T11:28:02.147267+00:00,1,Approved scope,candidates,algorithm = knn  /  hyperparameters = n neighbors = 5  /  scaling = standard  /  balance = under  /  features = x · z · algorithm = knn  /  hyperparameters = n neighbors = 1  /  scaling = standard  /  balance = under  /  features = x · z · algorithm = knn  /  hyperparameters = n neighbors = 3  /  scaling = standard  /  balance = under  /  features = x · z · algorithm = knn  /  hyperparameters = n neighbors = 7  /  scaling = standard  /  balance = under  /  features = x · z
+Optimization study,Reproduction tests,a7990f82-92a0-4f53-b406-40b3232dab6e,2026-12-21T11:28:02.147267+00:00,1,Validation,Control,completed · algorithm = knn  /  hyperparameters = n neighbors = 5  /  scaling = standard  /  balance = under  /  features = x · z · 0.8571428571428571 · 53e176d1-3807-40f3-8987-7afbd014f627
+Optimization study,Reproduction tests,a7990f82-92a0-4f53-b406-40b3232dab6e,2026-12-21T11:28:02.147267+00:00,1,Validation,Trial 1,completed · algorithm = knn  /  hyperparameters = n neighbors = 1  /  scaling = standard  /  balance = under  /  features = x · z · 0.8571428571428571 · e518bb06-5692-4fa1-a9f5-d05a71944b00
+Optimization study,Reproduction tests,a7990f82-92a0-4f53-b406-40b3232dab6e,2026-12-21T11:28:02.147267+00:00,1,Validation,Trial 2,completed · algorithm = knn  /  hyperparameters = n neighbors = 3  /  scaling = standard  /  balance = under  /  features = x · z · 0.8571428571428571 · 95649192-a309-43ed-b319-d4c956129027
+Optimization study,Reproduction tests,a7990f82-92a0-4f53-b406-40b3232dab6e,2026-12-21T11:28:02.147267+00:00,1,Validation,Trial 3,completed · algorithm = knn  /  hyperparameters = n neighbors = 7  /  scaling = standard  /  balance = under  /  features = x · z · 0.8571428571428571 · b2fdd551-953c-4e72-8d4e-2c795c7b9b60
+Optimization study,Reproduction tests,a7990f82-92a0-4f53-b406-40b3232dab6e,2026-12-21T11:28:02.147267+00:00,1,Results,completed,3
+Optimization study,Reproduction tests,a7990f82-92a0-4f53-b406-40b3232dab6e,2026-12-21T11:28:02.147267+00:00,1,Results,successful,3
+Optimization study,Reproduction tests,a7990f82-92a0-4f53-b406-40b3232dab6e,2026-12-21T11:28:02.147267+00:00,1,Results,failed,0
+Optimization study,Reproduction tests,a7990f82-92a0-4f53-b406-40b3232dab6e,2026-12-21T11:28:02.147267+00:00,1,Results,pruned,0
+Optimization study,Reproduction tests,a7990f82-92a0-4f53-b406-40b3232dab6e,2026-12-21T11:28:02.147267+00:00,1,Results,baseline validation,0.8571428571428571
+Optimization study,Reproduction tests,a7990f82-92a0-4f53-b406-40b3232dab6e,2026-12-21T11:28:02.147267+00:00,1,Results,best validation,0.8571428571428571
+Optimization study,Reproduction tests,a7990f82-92a0-4f53-b406-40b3232dab6e,2026-12-21T11:28:02.147267+00:00,1,Results,difference,0.0
+Optimization study,Reproduction tests,a7990f82-92a0-4f53-b406-40b3232dab6e,2026-12-21T11:28:02.147267+00:00,1,Results,absolute difference,0.0
+Optimization study,Reproduction tests,a7990f82-92a0-4f53-b406-40b3232dab6e,2026-12-21T11:28:02.147267+00:00,1,Results,relative improvement,0.0
+Optimization study,Reproduction tests,a7990f82-92a0-4f53-b406-40b3232dab6e,2026-12-21T11:28:02.147267+00:00,1,Results,improved,False
+Optimization study,Reproduction tests,a7990f82-92a0-4f53-b406-40b3232dab6e,2026-12-21T11:28:02.147267+00:00,1,Results,best configuration,algorithm = knn  /  hyperparameters = n neighbors = 1  /  scaling = standard  /  balance = under  /  features = x · z
+Optimization study,Reproduction tests,a7990f82-92a0-4f53-b406-40b3232dab6e,2026-12-21T11:28:02.147267+00:00,1,Results,best trial id,0d2c01be-85d9-4034-841e-9a6124911f87
+Optimization study,Reproduction tests,a7990f82-92a0-4f53-b406-40b3232dab6e,2026-12-21T11:28:02.147267+00:00,1,Results,total cpu seconds,2.7286589999999995
+Optimization study,Reproduction tests,a7990f82-92a0-4f53-b406-40b3232dab6e,2026-12-21T11:28:02.147267+00:00,1,Results,peak kib,157632
+Optimization study,Reproduction tests,a7990f82-92a0-4f53-b406-40b3232dab6e,2026-12-21T11:28:02.147267+00:00,1,Results,total duration,5.889742
+Optimization study,Reproduction tests,a7990f82-92a0-4f53-b406-40b3232dab6e,2026-12-21T11:28:02.147267+00:00,1,Results,limitation,The original benchmark was already used. Final evaluation is exploratory and requires separate approval.
+Optimization study,Reproduction tests,a7990f82-92a0-4f53-b406-40b3232dab6e,2026-12-21T11:28:02.147267+00:00,1,Results,final run,7b912991-b205-407a-b84e-0e069bce08c6
+Optimization study,Reproduction tests,a7990f82-92a0-4f53-b406-40b3232dab6e,2026-12-21T11:28:02.147267+00:00,1,Results,final metrics,accuracy = value = 1.0  /  status = measured  /  folds = 1.0  /  aggregation = unweighted fold mean  /  split = final (previous benchmark)  /  definition = accuracy  /  balanced accuracy = value = 1.0  /  status = measured  /  folds = 1.0  /  aggregation = unweighted fold mean  /  split = final (previous benchmark)  /  definition = balanced accuracy
+Optimization study,Reproduction tests,a7990f82-92a0-4f53-b406-40b3232dab6e,2026-12-21T11:28:02.147267+00:00,1,Interpretation,Limits,Validation metric · accuracy. Reused test results are exploratory.

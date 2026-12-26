@@ -1,0 +1,29 @@
+{
+  "id": "6a29f6e4-1ecd-4efa-9b12-57f2a42f15e1",
+  "workspace_id": 2,
+  "owner_id": 1,
+  "name": "QA imbalanced",
+  "description": "",
+  "archived": false,
+  "version": 1,
+  "version_id": "adbf2d14-8c85-4313-ad21-28b2f7932be8",
+  "paper_id": null,
+  "claim_id": null,
+  "created_at": "2026-12-22T09:19:01.231002+00:00",
+  "status": "analyzed",
+  "sha256": "725452978d71a4c6a88c4b1f90747b9bf60e3e1682f1897b84d61ab3b00b4788",
+  "filename": "control.csv",
+  "format": "csv",
+  "bytes": 298,
+  "table_hash": "55d01af6ee5b6fef236271be3f54df882411343931dd4c90377cd87dfe1e11bd",
+  "source": {
+    "provider": "upload",
+    "version": "",
+    "license": ""
+  },
+  "task_type": "classification",
+  "target_column": "y",
+  "rows": 40,
+  "features": 2,
+  "warnings": 0
+}

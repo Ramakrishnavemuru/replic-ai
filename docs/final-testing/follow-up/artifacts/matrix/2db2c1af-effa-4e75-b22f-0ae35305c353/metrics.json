@@ -1,0 +1,1 @@
+{"rmse":{"aggregation":"unweighted fold mean","definition":"rmse","folds":[4.125044009604929],"split":"train_validation_test","status":"measured","value":4.125044009604929}}

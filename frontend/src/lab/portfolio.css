@@ -1,0 +1,189 @@
+.folio {
+  display: grid;
+  gap: 18px;
+  min-width: 0;
+  grid-template-columns: minmax(0, 1fr);
+}
+.folio h2,
+.folio h3,
+.folio button {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.folio h2 svg,
+.folio h3 svg {
+  color: var(--accent);
+  flex: none;
+}
+.folio h3 {
+  margin-top: 0;
+}
+.folio figure {
+  margin: 22px 0;
+}
+.folio a {
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+.folio code {
+  font-size: 11px;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+.statPanels,
+.signalGrid,
+.folioFilters {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+.statPanels .card {
+  padding: 18px;
+}
+.statPanels .card div,
+.folioAction {
+  display: flex;
+  gap: 8px;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  color: var(--muted);
+  padding-top: 11px;
+}
+.statPanels b,
+.signalGrid b {
+  color: var(--text);
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+}
+.folioAction {
+  flex-wrap: wrap;
+  padding: 12px 16px;
+  color: var(--text);
+  background: var(--soft);
+  border-radius: 7px;
+}
+.folio .folioResult {
+  display: grid;
+  text-align: left;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  border-top: 1px solid var(--border);
+  width: 100%;
+  color: var(--text);
+  padding: 14px 0;
+  overflow-wrap: anywhere;
+  gap: 4px;
+}
+.folio .folioResult span {
+  font-weight: 500;
+  color: var(--accent);
+}
+.folio .folioResult:hover {
+  background: var(--soft);
+}
+.signalGrid > div {
+  display: grid;
+  gap: 5px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border);
+  overflow-wrap: anywhere;
+}
+.signalGrid small {
+  text-transform: capitalize;
+}
+.folio .lineItem {
+  flex-wrap: wrap;
+}
+.folioFilters {
+  grid-template-columns: 1fr 1fr 1.6fr;
+}
+.folioFilters label,
+.folio .row > * {
+  min-width: 0;
+}
+.folioRecord {
+  padding: 19px 0;
+  border-top: 1px solid var(--border);
+}
+.folioRecord h3 {
+  font-size: 16px;
+  margin-top: 6px;
+}
+.folioLinks {
+  margin-top: 15px;
+  gap: 18px;
+}
+.folioLinks button {
+  font-size: 12px;
+}
+.folioDetail {
+  padding: 12px 0;
+  display: grid;
+  gap: 8px;
+  grid-template-columns: minmax(0, 1fr);
+}
+.folioDetail .tableWrap {
+  max-height: 420px;
+}
+.scoreLine {
+  display: grid;
+  grid-template-columns: 190px minmax(0, 1fr) 85px;
+  gap: 16px;
+  font-size: 13px;
+  align-items: center;
+  padding: 12px 0;
+}
+.scoreLine small {
+  margin-left: 6px;
+}
+.scoreLine b {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.scoreLine > div {
+  background: var(--soft);
+  border-radius: 3px;
+}
+.scoreLine i {
+  display: block;
+  background: var(--accent);
+  border-radius: 3px;
+  height: 14px;
+}
+.folio th {
+  white-space: nowrap;
+}
+@media (max-width: 1200px) {
+  .statPanels,
+  .signalGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 850px) {
+  .folioFilters {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+  .scoreLine {
+    grid-template-columns: 140px minmax(0, 1fr) 55px;
+    gap: 8px;
+  }
+  .scoreLine small {
+    display: block;
+    margin: 0;
+  }
+}
+@media (max-width: 560px) {
+  .statPanels {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .scoreLine {
+    grid-template-columns: 110px minmax(0, 1fr) 50px;
+  }
+  .folioLinks {
+    gap: 12px;
+  }
+}

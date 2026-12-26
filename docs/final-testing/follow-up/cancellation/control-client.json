@@ -1,0 +1,7 @@
+{
+  "route": "/api/v1/optimization/studies/0a3178a8-9b58-4ee0-bbfe-9f9ff0bc7c57/cancel",
+  "body": null,
+  "http": 200,
+  "status": "cancelled",
+  "scope": "Separate snapshot after both jobs. No running experiment."
+}
